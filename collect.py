@@ -103,6 +103,7 @@ def load_existing():
 def main():
     items = load_existing()
     before = len(items)
+    new_keys = []
     for name, query in PLATFORMS:
         try:
             new = parse_items(fetch_rss(query), name)
@@ -117,6 +118,7 @@ def main():
                     items[key]["platforms"].append(name)
             else:
                 items[key] = n
+                new_keys.append(key)
         time.sleep(1)
 
     # 오래된 기사 정리 + 최신순 정렬
@@ -125,9 +127,25 @@ def main():
     result.sort(key=lambda i: i["date"], reverse=True)
     result = result[:MAX_ITEMS]
 
+    now = datetime.now(KST).isoformat()
+
+    # 이번 실행에서 새로 들어온 소식 요약 (PC 알림용)
+    kept = {norm_key(i["title"]) for i in result}
+    new_items = [items[k] for k in new_keys if k in kept]
+    new_items.sort(key=lambda i: i["date"], reverse=True)
+    new_features = [i for i in new_items if i["feature"]]
+    with open(os.path.join(os.path.dirname(OUT), "latest.json"), "w", encoding="utf-8") as f:
+        json.dump({
+            "updated": now,
+            "total": len(result),
+            "new_total": len(new_items),
+            "new_feature": len(new_features),
+            "top": [{"title": i["title"], "platforms": i["platforms"]} for i in (new_features or new_items)[:3]],
+        }, f, ensure_ascii=False, indent=1)
+
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump({
-            "updated": datetime.now(KST).isoformat(),
+            "updated": now,
             "platforms": [p[0] for p in PLATFORMS],
             "items": result,
         }, f, ensure_ascii=False, indent=1)
