@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>커머스 플랫폼 신기능 소식</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #fff; --text: #1a1d21; --muted: #6b7280; --line: #e5e7eb;
+    --accent: #2563eb; --accent-soft: #eff4ff; --star: #d97706; --star-soft: #fff7e6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1115; --card: #181b21; --text: #e8eaed; --muted: #9aa0a6; --line: #2a2e36;
+      --accent: #6ea0ff; --accent-soft: #1c2638; --star: #f5b44a; --star-soft: #2e2617;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    line-height: 1.5;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  header h1 { margin: 0 0 4px; font-size: 26px; letter-spacing: -0.02em; }
+  header p { margin: 0; color: var(--muted); font-size: 14px; }
+
+  .controls { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 16px 0 12px; margin-top: 16px; }
+  .tabs { display: flex; gap: 6px; margin-bottom: 12px; }
+  .tab {
+    border: 1px solid var(--line); background: var(--card); color: var(--text);
+    padding: 8px 16px; border-radius: 999px; font-size: 14px; font-weight: 600; cursor: pointer;
+  }
+  .tab.on { background: var(--text); color: var(--bg); border-color: var(--text); }
+  .search {
+    width: 100%; padding: 11px 14px; font-size: 15px; border-radius: 10px;
+    border: 1px solid var(--line); background: var(--card); color: var(--text); margin-bottom: 10px;
+  }
+  .chips { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; scrollbar-width: thin; }
+  .chip {
+    flex: none; border: 1px solid var(--line); background: var(--card); color: var(--text);
+    padding: 5px 11px; border-radius: 999px; font-size: 13px; cursor: pointer; white-space: nowrap;
+  }
+  .chip .n { color: var(--muted); margin-left: 3px; font-size: 12px; }
+  .chip.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .chip.on .n { color: rgba(255,255,255,.8); }
+
+  .summary { color: var(--muted); font-size: 13px; margin: 4px 0 10px; }
+  .list { display: flex; flex-direction: column; gap: 8px; }
+  .item {
+    display: block; text-decoration: none; color: inherit;
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px;
+    transition: border-color .15s;
+  }
+  .item:hover { border-color: var(--accent); }
+  .item .title { font-size: 16px; font-weight: 600; margin: 0 0 6px; }
+  .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 12.5px; color: var(--muted); }
+  .tag { padding: 2px 8px; border-radius: 6px; background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+  .tag.star { background: var(--star-soft); color: var(--star); }
+  .more {
+    display: block; margin: 16px auto 0; padding: 10px 22px; border-radius: 10px; cursor: pointer;
+    border: 1px solid var(--line); background: var(--card); color: var(--text); font-size: 14px;
+  }
+  .empty { text-align: center; color: var(--muted); padding: 48px 0; }
+  footer { margin-top: 40px; color: var(--muted); font-size: 12px; text-align: center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>커머스 플랫폼 신기능 소식</h1>
+    <p id="updated">불러오는 중…</p>
+  </header>
+
+  <div class="controls">
+    <div class="tabs">
+      <button class="tab on" data-mode="feature">⭐ 신기능</button>
+      <button class="tab" data-mode="all">전체 소식</button>
+    </div>
+    <input class="search" id="q" type="search" placeholder="키워드 검색 (예: AI, 결제, 배송)">
+    <div class="chips" id="chips"></div>
+  </div>
+
+  <div class="summary" id="summary"></div>
+  <div class="list" id="list"></div>
+  <button class="more" id="more" hidden>더 보기</button>
+
+  <footer>기사 제목과 링크는 Google 뉴스에서 자동 수집되며, 저작권은 각 언론사에 있습니다.</footer>
+</div>
+
+<script>
+const PAGE = 50;
+const state = { mode: "feature", platform: "전체", q: "", shown: PAGE, data: null };
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+function ago(iso) {
+  const m = Math.floor((Date.now() - new Date(iso)) / 60000);
+  if (m < 1) return "방금";
+  if (m < 60) return `${m}분 전`;
+  if (m < 1440) return `${Math.floor(m / 60)}시간 전`;
+  if (m < 10080) return `${Math.floor(m / 1440)}일 전`;
+  const d = new Date(iso);
+  return `${d.getMonth() + 1}월 ${d.getDate()}일`;
+}
+
+function baseItems() {
+  const items = state.data.items;
+  const q = state.q.trim().toLowerCase();
+  return items.filter((i) =>
+    (state.mode === "all" || i.feature) &&
+    (!q || i.title.toLowerCase().includes(q) || (i.source || "").toLowerCase().includes(q))
+  );
+}
+
+function renderChips(base) {
+  const counts = {};
+  base.forEach((i) => i.platforms.forEach((p) => (counts[p] = (counts[p] || 0) + 1)));
+  const names = ["전체", ...state.data.platforms];
+  $("chips").innerHTML = names.map((p) => {
+    const n = p === "전체" ? base.length : counts[p] || 0;
+    return `<button class="chip${p === state.platform ? " on" : ""}" data-p="${esc(p)}">${esc(p)}<span class="n">${n}</span></button>`;
+  }).join("");
+}
+
+function render() {
+  const base = baseItems();
+  renderChips(base);
+  const list = state.platform === "전체" ? base : base.filter((i) => i.platforms.includes(state.platform));
+  const shown = list.slice(0, state.shown);
+
+  $("summary").textContent = `${list.length.toLocaleString()}건`;
+  $("list").innerHTML = shown.length
+    ? shown.map((i) => `
+      <a class="item" href="${esc(i.link)}" target="_blank" rel="noopener">
+        <p class="title">${esc(i.title)}</p>
+        <div class="meta">
+          ${i.feature ? '<span class="tag star">신기능</span>' : ""}
+          ${i.platforms.map((p) => `<span class="tag">${esc(p)}</span>`).join("")}
+          <span>${esc(i.source || "")}</span>
+          <span>· ${ago(i.date)}</span>
+        </div>
+      </a>`).join("")
+    : `<div class="empty">${state.data.updated ? "조건에 맞는 소식이 없어요." : "아직 수집된 소식이 없어요. GitHub Actions에서 첫 수집을 실행해 주세요."}</div>`;
+  $("more").hidden = list.length <= state.shown;
+}
+
+document.querySelectorAll(".tab").forEach((b) => b.addEventListener("click", () => {
+  document.querySelectorAll(".tab").forEach((x) => x.classList.toggle("on", x === b));
+  state.mode = b.dataset.mode; state.shown = PAGE; render();
+}));
+$("chips").addEventListener("click", (e) => {
+  const c = e.target.closest(".chip"); if (!c) return;
+  state.platform = c.dataset.p; state.shown = PAGE; render();
+});
+$("q").addEventListener("input", (e) => { state.q = e.target.value; state.shown = PAGE; render(); });
+$("more").addEventListener("click", () => { state.shown += PAGE; render(); });
+
+fetch("news.json?t=" + Date.now())
+  .then((r) => r.json())
+  .then((data) => {
+    state.data = data;
+    $("updated").textContent = data.updated
+      ? `마지막 업데이트: ${new Date(data.updated).toLocaleString("ko-KR")} · 플랫폼 ${data.platforms.length}곳`
+      : "아직 수집 전입니다";
+    render();
+  })
+  .catch(() => { $("updated").textContent = "news.json을 불러오지 못했어요."; });
+</script>
+</body>
+</html>
