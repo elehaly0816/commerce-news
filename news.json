@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:44:21.051176+09:00",
+ "updated": "2026-12-06T00:32:39.463040+09:00",
  "platforms": [
   "쿠팡",
   "당근",
@@ -24,10 +24,130 @@
  ],
  "items": [
   {
+   "title": "[오늘의 운세] 12월 6일 일요일",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNDRrM1R5bzZFd3RfaDdCcGFyeVlONFlMd04xdVpiNzdBcDYtbTJQa1l1NU9XeGhtTGhBbkM2bklUZ0ZyTXp3TWx5eU9FVmRlclBDN0FlRFZidDlHN3dUUXhjV19xaXpidGJFSXRwWWkyc3Y5VEROTFNJdWZNRzBPZ0lBVURVMWNhbGxBT3N30gGiAUFVX3lxTE9HSXZtLXdCNDBaT0VEYlFMMjYwSC1OWF8xSmhVZW5SazY4cjN2clFoTUpTaDBHbnRraGtpZlJBclVVUWJVTkdxZWRUVzZudzlVT2I2TUZtY2p5dDBkbUMzVFRHZXNGNzZzY3pKc3VPWXJZYUpBN1ZUX3NkSFRqVUlpei1pY2Rma1NzcTZKUjBnSUQ1MWRjSTY1S1R4OTE3YmVtUQ?oc=5",
+   "source": "Chosunbiz",
+   "date": "2026-12-05T23:00:00+09:00",
+   "platforms": [
+    "오늘의집"
+   ],
+   "feature": false
+  },
+  {
+   "title": "3일 차단·4일 신고·5일 통지…11번가 7485명 정보유출 경위와 피해 범위는",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94cUI1Uy1HdTAzWlhFQjFCaVV4czVDVzRiTDdxQUJTLUJKOFNUWTVVYkhVMW1MT2VzR2Q3cEgxZV9fYkxEN3FLUmF6cmVGQTNqaTZiZnFBamYxNmJ3NlFqUWJYQ0Jtc183cjVBT25LVHc2cm10?oc=5",
+   "source": "파이낸셜포스트",
+   "date": "2026-12-05T22:02:13+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "11번가, 비정상 접근으로 판매자·고객 7485명 정보 유출",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE04cGRVWGlqaFd1MkNidzVPT2pQSlVYRmtYdnNZMUlZWEY2Y0hON2tRbGZHRHZKYWc5cGt5Q3ZSYzVVaVZsX0c2TXh4QURQZ0J6Y1lVT3JUNWR2YjVsRmpialVDWm9RSmZyQjFtdzdDeFQ2N3M?oc=5",
+   "source": "스페셜타임스",
+   "date": "2026-12-05T21:59:05+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "11번가, 7485명 개인정보 유출 사고…외부 시스템 침입 정황",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xUGc1ZVFscUVuUHRVb0NXQTl5cVROWGlDOHZua0w5VDluSXYtWGZ5YWdidEJlbElpT05lSGpFTGxWV0pOT1k3c1MtcUkwczR4ZklZaW1CZTBHRHVDNG1pV2phM2E5akcyTVdFdEVFaGxsVVXSAXNBVV95cUxOcVBnNWVRbHFFblB0VW9DV0E5eXFUTlhpQzh2bmtMOVQ5bkl2LVhmeWFnYnRCZWxJaU9OZUhqRUxsVldKTk9ZN3NTLXFJMHM0eGZJWWltQmUwR0R1QzRtaVdqYTNhOWpHMk1XRXRFRWhsbFVV?oc=5",
+   "source": "한국일보",
+   "date": "2026-12-05T21:06:00+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "11번가 판매자·고객 7485명 개인정보 유출…“외부 침입”",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40WmdfVVdmUldoZFR0OG1XaFhneElrZjRiQTMxRDV4b2dHR2hkS1RWbDhnZ0Z5bm9JME05SVJpRExBckNmb0Z1TkNBejFqcVdsYms1bEM4SDk4eXhRYzhRX2hqU1NnVHlj?oc=5",
+   "source": "한겨레",
+   "date": "2026-12-05T20:20:00+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "11번가, 판매자·고객 7485명 개인정보 유출…이름·연락처 등 피해",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XbmN3ZGpvMUpHRGdRTjE0TFVEUW8tTEsyQVQ4aHFtdDRBLWtYNDZfZU1iWU9fbmR5d3NfR3dLMFZNalhnWmpaam94dTRXcWNrRG5VTmYwMTJjUW9PNEs4bNIBeEFVX3lxTFB6OXVWckdJeG1aaUdBNF81TEtuVHZINXZLQ2s3ZWZYSEZZUURBTFRGSHFhZEZkVnZ6NGg3SVVtcXRTREdILWtDc0I0ak10WEZhY25NOHB1YnB0cEx3aDFheUxQS0MtN1ZHcGs0ZGl3enpPckVxSldDbA?oc=5",
+   "source": "뉴시스",
+   "date": "2026-12-05T20:19:58+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "씨티케이, ‘제18회 대한민국코스닥대상’ ESG기업상 수상",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zcUt4RlU3cUl1RnE5cExQbmRyNHZzQVhONDFmbkRfR3BYOWxzQVZNSVBQNFBzS1BTWHhsS3VXZTJKUTBCSUFBSll2OXE2MTdDd3VYNmwxYkYtUHZSSUkwU0tvaGR6U0I2TXhz?oc=5",
+   "source": "주간신문씨엠엔",
+   "date": "2026-12-05T20:14:21+09:00",
+   "platforms": [
+    "에이블리"
+   ],
+   "feature": false
+  },
+  {
+   "title": "[동정] 동국제약, ‘2026 올리브영 어워즈’ 선정",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KU0JzRFVGREFNNzBOV0lGcGNHQTRfeVN1cHVTX1FEVUpNVVhvRUlqVzJVV19nNUFHYXhUT2I2QkFoU19vd1VLOXZaNlJScGQ3OGpMNnliWU40bVRHNVJOQnRfbGhRRFRsWXlN?oc=5",
+   "source": "주간신문씨엠엔",
+   "date": "2026-12-05T20:11:23+09:00",
+   "platforms": [
+    "에이블리"
+   ],
+   "feature": false
+  },
+  {
+   "title": "11번가, 7485명 정보 유출 피해…외부 비정상 접근 확인",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHY204UFgzUVVqZ1EtZmM1RktRMWtDSUtEdkhHOUlHcV95MUdWdFZLT0EzZENXV0E2NzdVc21PNmxta1JmUmxZaEpWOWFUNVNRcUc3eW9BSkxiX00?oc=5",
+   "source": "에너지경제신문",
+   "date": "2026-12-05T20:10:52+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "에스쁘아, 올리브영 어워즈 한정 기획 출시",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rcFliLU9OX2poV1JIcF9VVUlTR09PSDdQcnlsb2NxclVJaUlqNk4wRkhBWmJXcWJyNm5TWDlTVkZadWJPQXd3RXRQMmowVkFCVFF3OEU3QUctVnlNRjQ2ZVdGT2FhX000bFlR?oc=5",
+   "source": "주간신문씨엠엔",
+   "date": "2026-12-05T20:09:59+09:00",
+   "platforms": [
+    "올리브영"
+   ],
+   "feature": true
+  },
+  {
+   "title": "쿠팡 사태 1년, 이번엔 11번가…유통업계 잇단 개인정보 유출",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUVmZDR1F5dkFvbUl0aWFkbnY5V1hQLXdac3R1NEE3UE9DOGMtTW1ZOWFiMVhKbmt6SVJhVDUtT0FuUHA4ZGpSUXJJYktyT0tmM0FDVm54Vm5zRVkyaVhkRGln?oc=5",
+   "source": "디지털데일리",
+   "date": "2026-12-05T20:04:32+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
    "title": "11번가, 7485명 개인정보 유출… 이름·전화번호·메일 빠져나가",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNzNZcFFYbkthcVJDY2xoUjRGNzJ2OXNmeG9rNU9STGJ6ZW9BeExEUkYyUTQ1YndCeUhuTS01S2p6YlJXUWRBVWdZMy1iODVnTmpBYWZnY2xEUDRNMU44ZUJsLVdRYmxnSnVaSlFBUVhxQ1pwN1oyZjRmZUtrb05CbEdTMFTSAZgBQVVfeXFMTlpsX0I1cWw0a1F4cjk0Y3RqN0tLUjNSQWdiNlFXQVI0eC1xR2REOVZyRXF2WU15eS11UHEzN3JGY0V1OS1hQWxkUGNwOW14ZzQyRDFjNEppTXlXLTg4cWVTMGxRSGNsYmx1b1g4VmxFMm1iYVZZWGlHNnpwekExV0dWT3pDdjRPS1lPMWZaeWhRVnd1eFczTmE?oc=5",
    "source": "Chosunbiz",
    "date": "2026-12-05T19:22:00+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "11번가도 개인정보 유출 사고…고객·판매자 7458명 정보 샜다",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxbzBiSGliYm04UHBWaml3Q2Nfb2tLM1ItVmJWUmdKQkJWSHU5VnppeHFoZkx4Zi1CVlpGcFB5THlYTlFiSXRqTUtkWFphLXF5bDFPbG9wdk5RQdIBVEFVX3lxTE1mb3ZQcjVKNjNxRDdqSzJBdGRHWGI0enBDaXhPbWpNVDRsRmMyZ05reVdWNTF0ZDdrRmF3bmpERDN5WFJPWnNHazktNWpmY0tYTU9ERA?oc=5",
+   "source": "더팩트",
+   "date": "2026-12-05T19:05:20+09:00",
    "platforms": [
     "11번가"
    ],
@@ -48,6 +168,16 @@
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE82S2RlTUF6VjNxNUlLTF9GSEE2UHRXenQxeDJEcERrZGZ3cXR6cEhfcWVoUzNHeUV6RV9Ca2lDSUhZVHlkVWlSQzJDUk9lMS1SUGNZQWU0RkpKTzQzRy0wcm5Rbw?oc=5",
    "source": "포쓰저널",
    "date": "2026-12-05T19:04:52+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "11번가도 털렸다…판매자·고객 7485명 개인정보 유출",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fLXpGSXVJSFBlblhUY1E2Ylp1YVpVU2lYd24yTXZnLV92RlpuUHRjcmpjUlM0NGZtT3MyWGEyWFJscURaNVBKNlZuemw2QWxBTjJVQlBBdDJiaGFScGhjNno3UVJGQVE?oc=5",
+   "source": "강원도민일보",
+   "date": "2026-12-05T18:59:31+09:00",
    "platforms": [
     "11번가"
    ],
@@ -144,6 +274,26 @@
    "feature": false
   },
   {
+   "title": "11번가도 뚫렸다….판매자·고객 7,485명 개인정보 유출",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ra1hJX3lfRXZQV0NuZVdNME1sNHRIUHFnTkdla19RTUNuTGpJVE5jMTBGcFE2NW5OajBqc1lfVU5fTmEtRGRtNUk3SVFFRHFFLW42M1hGTURTT1cxU2xLRU8xV01oMWdBaUFYY1MyV3FMXzM5b3Zj?oc=5",
+   "source": "한국경제TV",
+   "date": "2026-12-05T18:28:00+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "11번가, 7485명 개인정보 유출…판매자 이름·연락처",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45dDgwRUtzNDhGMkxiUjBKNklpZzJGVlJ3MGpwUk10ZkZpUkx0NnNib2hUcXNPQXRUVTB6Q01fNWRUSUlQOGxkSTBubkdFZlk4SmfSAVNBVV95cUxPei11RHFEVWJTbXUtSVZmN0lUMHlpWEE0U09Ia1N2NFBXOHY3MXVXbFNOTmlkWFUxSEdLWWpqc1d1cmFCcTBZZEdZNVZ1ZjR5dHBYZw?oc=5",
+   "source": "서울경제",
+   "date": "2026-12-05T18:25:29+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
    "title": "11번가 7485명 개인정보 유출…외부 비정상적 시스템 침입",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ocHFxcFZVRjBvM0JIcTVob3NUMjlHS0hKMWhhNzZiemxNYmE3TEhxMHoxOVQySlIycnNXVFMtSi1VRk02dlBMWkZaMVBtS1Rvc3BvSGVoaGRSckNpZDlIZU8zNA?oc=5",
    "source": "쿠키뉴스",
@@ -234,6 +384,16 @@
    "feature": false
   },
   {
+   "title": "이번엔 11번가 개인정보 유출",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJaV9ZeFNUdU1fVzlMb3pMN2NmVlk5QXFjYmxEYVBjekU2Q3FVSjZqQzZTdGZ5S1VwXzJ4NHZScmRCc2hJd1paSWZrb2txaFpaRkE2R1llclJHbTZ0Ti1PcTJEeXZtcFRqSlh0OHJHYjk?oc=5",
+   "source": "미디어오늘",
+   "date": "2026-12-05T18:13:06+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
    "title": "[속보] 11번가, 고객·판매자 7485명 개인정보 유출",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wREwzZ3RQT2RQN2J5OTk2Q3M5dk5MRWE5MHI1ak1yVVkwMlZrVzFiU0RoY2VjRlUwcW5BQk9iQnNPb0p3SEZpdXY4MA?oc=5",
    "source": "아이뉴스24",
@@ -270,6 +430,16 @@
    "date": "2026-12-05T17:59:00+09:00",
    "platforms": [
     "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "“이 컵 뭐길래, 공짜로 주던 컵이 4만원”…스타벅스 헬로키티 컵 ‘웃돈 거래’",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE54aW9iMWo2MktIZ0t2WGxpdTFrQ2tzdU9zZlJJQ0I1ZTA3QnJ3ZTJYbGlKQl9aLXdyRmhEOHRYWmJScGFkcUE?oc=5",
+   "source": "매일경제",
+   "date": "2026-12-05T17:57:34+09:00",
+   "platforms": [
+    "스타벅스"
    ],
    "feature": false
   },
@@ -401,6 +571,16 @@
    "date": "2026-12-05T13:53:28+09:00",
    "platforms": [
     "에이블리"
+   ],
+   "feature": false
+  },
+  {
+   "title": "\"커피 사면 공짜인데 2만원?\"…스벅 헬로키티컵에 줄서기 대행까지",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pbUR2MjZiWWxNeUJqSHJTX2IzaVctRWlfRWtRYm1YZHF5R0FFRVlieEx5aGpCOWdMUW5RRlhRdVBLa0lWWVRpNElpWGt3NHZ2VHRHQzZiUnVjMTNNWkx1eWtXUXZzMTVSN0HSAW9BVV95cUxNRkdfa184dW5vdUpGRElCQ0hLMVBUZjdOSHM2WlcwdTNMN2lCenFXN1lZTUpReUxxeE1oM1ExOEJzLXVPRTNwUkhHTzN0bnV1UkMwejkyNXRmOGdhWFNmZ2hYYl8wM0dhX2V4amJiUVk?oc=5",
+   "source": "머니투데이",
+   "date": "2026-12-05T13:20:06+09:00",
+   "platforms": [
+    "번개장터"
    ],
    "feature": false
   },
@@ -819,6 +999,16 @@
    "feature": false
   },
   {
+   "title": "몸값 300억 야구 스타들, MLB 시장서 외면받는 배경은",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4YzZYSkpUNWItNUk3MUdCdFZsb3JDVldfb0ZycnFmQ3NiaUtTRzBsNnUxWGVJdWFWbmQ1WEprYW5TVVhYMzNoTE9NVzNXMEtBS0dzNjl6T2RVN2UyejJndUUybzFBQUpqWk5R?oc=5",
+   "source": "Dosya Haber",
+   "date": "2026-12-05T00:30:00+09:00",
+   "platforms": [
+    "번개장터"
+   ],
+   "feature": false
+  },
+  {
    "title": "번개장터, 안전결제 전면 도입으로 사기 96% 감축…공정위원장 표창",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LckI0aE90MkVQaVJZUUVXS2dXUnFsRGZmWHhhQ0QxX0ZJMlFKbzFKN1lVNGJ6X0lvdUZxZDZSR2NLS3pGZDhHRFE4X0djV1FZdWx2VGlEWW84el9oak0tbFlHUXE?oc=5",
    "source": "Dosya Haber",
@@ -827,6 +1017,16 @@
     "번개장터"
    ],
    "feature": true
+  },
+  {
+   "title": "[오늘의 운세] 12월 5일 띠별 운세",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jYmltUWh3Qjl2TklFeGNnMjNsNUpfdlhJME9IWFJmRlpHcVJ4akczLU9NckxrOWFZTjNJclR5NXVteVhVNG42MUVUSFcxRndVaXZvcGtoZWZhUQ?oc=5",
+   "source": "한국경제",
+   "date": "2026-12-05T00:00:05+09:00",
+   "platforms": [
+    "오늘의집"
+   ],
+   "feature": false
   },
   {
    "title": "[오늘의 운세] 12월 5일 띠별-별자리 운세",
@@ -1400,7 +1600,8 @@
    "source": "디지털비즈온",
    "date": "2026-12-04T17:32:48+09:00",
    "platforms": [
-    "쿠팡이츠"
+    "쿠팡이츠",
+    "쿠팡"
    ],
    "feature": true
   },
@@ -1680,6 +1881,16 @@
    "feature": false
   },
   {
+   "title": "쿠팡 검색 순위로 본 제습제 TOP 5, 가격·배송 한눈에 비교",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1TQUoxV3U4WENrb2tHSi1zbzRaOXBiakJjZ0ljSXlSOEJaQ1NCejR5TmlRZk1JUTZYdHJGdzUtOWFmTzY4RnV1TkxNVml0dlNCaHI4?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "date": "2026-12-04T15:53:02+09:00",
+   "platforms": [
+    "쿠팡"
+   ],
+   "feature": false
+  },
+  {
    "title": "키움증권, 무신사와 자립준비청년 지원…의복비·금융교육 제공",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMRU1zREtSc0R2SkdCRTNkdFFhclVLaXEySWx3eGVBcGhlMXI3VXltN1Z2dVBwaHlIcmRTWlBNVkk3RmpwU3dianFBUjFpQ1B6YlFCZWI2SnNtbHpyNnJFV3hHOUFEVXB4Rlp1MjRYTQ?oc=5",
    "source": "이코노미사이언스",
@@ -1920,6 +2131,16 @@
    "platforms": [
     "쿠팡",
     "쿠팡이츠"
+   ],
+   "feature": false
+  },
+  {
+   "title": "무신사 '무진장 겨울 블프' 판매액 첫 4000억원 돌파…역대 최대",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTVkZ6S212VVN1SUU0eHkxakNXNWZobVlhVWNyMW1sdXVack1YYVZpNUhuLU9MdXlvOTZ0RDBXQ0VNLVJFa0NESGdCOA?oc=5",
+   "source": "아이뉴스24",
+   "date": "2026-12-04T14:32:19+09:00",
+   "platforms": [
+    "무신사"
    ],
    "feature": false
   },
@@ -3800,6 +4021,16 @@
    "feature": false
   },
   {
+   "title": "경기도, 창업기업 150명 모여 ‘스타트업 리더스 밋업’ 개최",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SUjh4akZSZlBhYy0tOHlMcU8yb3E3eEczeTRYY1BXNTBaRVg2MkdJRTN6eVkzVDNiaWJHOENRVjhoaV9GbzNWWGVjRlpTOUxMcWlsMjhRQUF5M0d2TVpVMzRnaTNKU2VpT3hwZUxFQQ?oc=5",
+   "source": "굿타임즈",
+   "date": "2026-12-04T09:09:05+09:00",
+   "platforms": [
+    "번개장터"
+   ],
+   "feature": false
+  },
+  {
    "title": "CJ올리브영, 인재개발대상 종합대상…직원 절반이 사내 교육 참여",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByWElXWXNnS2xGckk2bkhrNmFCNUItRnA0Y29KZ1NxeEI4SFJySGVRVWFHVEp1Z2tNQmhFUUNXQkxtQ3U5Rl9uMU5aLUI0QlIzQnZqQnY3dEJ3N1pERng2Sg?oc=5",
    "source": "아시아경제",
@@ -4026,6 +4257,16 @@
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4yTFhCaXJoaGMwZFJVT1FvSTliV2tMVWtXUnVBSy05ZnZUX3RiVFNtWldISXhuSzlSRXRkNkVBc2VncTJDeHZEaklpUTg?oc=5",
    "source": "한국IT산업뉴스",
    "date": "2026-12-04T08:58:21+09:00",
+   "platforms": [
+    "컬리"
+   ],
+   "feature": false
+  },
+  {
+   "title": "더블레싱, 생산·유통·가공·판로 연결하는 올인원 스마트팜 사업모델 구축",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwZnAyRVVMQnVXYjI2a0JFSl80TDh0Rm1CNV9fQkw1YTVfQWY1R1ZQcTNCREp3X1hubVFoZEJwU3phSmlmWkN4UGp2ZGc?oc=5",
+   "source": "한국IT산업뉴스",
+   "date": "2026-12-04T08:56:27+09:00",
    "platforms": [
     "컬리"
    ],
@@ -4472,6 +4713,16 @@
    "date": "2026-12-04T05:00:01+09:00",
    "platforms": [
     "쿠팡"
+   ],
+   "feature": false
+  },
+  {
+   "title": "[오늘의 주요일정] 충북·세종(4일, 금)",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00ZEZVelh3X0V0ZHctejZseUJFR0ZhM1FHcVN5SjZBZDNCaWV5UHRKYUN4bXBpZXBhYzFvTkJ3ZzZaRExhYXFjUVBYdi1YSWUtVEVkVGV2WWs3TFdlaGNF?oc=5",
+   "source": "뉴스1",
+   "date": "2026-12-04T05:00:00+09:00",
+   "platforms": [
+    "오늘의집"
    ],
    "feature": false
   },
@@ -5183,6 +5434,16 @@
    "date": "2026-12-03T16:13:12+09:00",
    "platforms": [
     "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "경기도, 창업기업 성장 잇는다…‘스타트업 리더스 밋업’ 개최",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5teUY3Z19KRUdpTk9DbEFLZmh0c3RUY3Bmbmpscm9EYmNYbXp5VE9ERUp3MTJ2dHk2UUxEc3pDckQ3dHhaNVY3NHJoMmItX0RCU2NsUjBKckpBZjBvZDJSNHhNdGIta09ieGl3?oc=5",
+   "source": "성남포커스",
+   "date": "2026-12-03T16:13:00+09:00",
+   "platforms": [
+    "번개장터"
    ],
    "feature": false
   },
@@ -7826,6 +8087,16 @@
    "feature": true
   },
   {
+   "title": "지앤지커머스 ‘K-GOODS’, 역직구 거래액 연초 대비 6배 증가",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NdHNLMm94LUdyM3J2TUVnSm1QQzFuSGpzR2hCR283SFRiVXdaS0J1eUdDbmh1aXhwVS05dGplNHRXcXdUV0JXRWdoOXlSNmY0RnFKSHZ4X21BUzJyWkhoMXViWmI?oc=5",
+   "source": "서울경제TV",
+   "date": "2026-12-03T09:00:05+09:00",
+   "platforms": [
+    "번개장터"
+   ],
+   "feature": false
+  },
+  {
    "title": "비플레인, 2026 올리브영 어워즈 클렌징 1위 기념 단독 기획세트 출시",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE05MzA4OUFBYU9YQ1RkR1BjZXNXQUxSaDJ1MVBQZ042V2dxRkhvZ3dtTko1RERzR3pPNVhDVjl2RWp2Z1dCMDByUEF3UUJrcVhOSHRGeG9XLVVua2FVM3lLRExNWGN0Z3dRQlJTOEdHNkZUb1UtLXZCeEd4dw?oc=5",
    "source": "비욘드포스트",
@@ -8332,6 +8603,26 @@
    "feature": false
   },
   {
+   "title": "럭셔리 브랜드의 씁쓸한 색깔놀이 (IWC 인제니어)",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBRUG5zSVZ6RDdpRWxwNUVqNE5aNDBCUFZFellJQkE1MkRuNHFTTzlKN0tqX2xoNnpEMUFzVksxVVpaVS10R251STdR?oc=5",
+   "source": "브런치",
+   "date": "2026-12-03T00:00:47+09:00",
+   "platforms": [
+    "에이블리"
+   ],
+   "feature": false
+  },
+  {
+   "title": "[오늘의 운세] 12월 3일 띠별 운세",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96SkdrMjRWell6TFJXV1U0WnFnaFZkVml5NFBtbHczMVZsbGlnY0JsTFctdFRteHV5VXJPcFp1Q0RzeWFwX1NkaFkySWI1azREUU5ZeDhVT1NmUQ?oc=5",
+   "source": "한국경제",
+   "date": "2026-12-03T00:00:08+09:00",
+   "platforms": [
+    "오늘의집"
+   ],
+   "feature": false
+  },
+  {
    "title": "오늘의 운세 - 2026년 12월 3일 목요일(음력 10월 25일)",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9RQlJDUnpJYWJ4Zm4zZzJWUW9yQnhMZ09BOHpOajhiWjVxeHhYb25Nc0IzNmZXZ0VnMWIzd2w2cFJxc1Ezc1BRc2gzd255NWxyQ0IxczJhUl83Y2hBMm9zaGFHMXljc3Mtb2FIem9TaHVMTG8?oc=5",
    "source": "울산종합일보",
@@ -8540,6 +8831,16 @@
    "date": "2026-12-02T19:20:38+09:00",
    "platforms": [
     "쿠팡이츠"
+   ],
+   "feature": false
+  },
+  {
+   "title": "가칭 사단법인 이주민공동체협회, 창립총회 가져",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01bXkxNXllVlU2eHpvb0NrUEhJYVFJSThxb3pYQzY4X1Y0eTBGX2U1VGJjendHS1IyZXJWaUNHWXoxNDE1anZwSnFKODQ?oc=5",
+   "source": "한국IT산업뉴스",
+   "date": "2026-12-02T19:02:33+09:00",
+   "platforms": [
+    "컬리"
    ],
    "feature": false
   },
@@ -12679,6 +12980,16 @@
    "feature": false
   },
   {
+   "title": "쿠팡, 로켓직구 상품군 3만개…해외 직구 시장 공략",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FN3JNMl9qcVdjanpfSzJaSDdFdEcxTUYxZXpUbkprQlVBMmhmVG5ZWGZlZmJkUkZBWkdoWEFJa2hMemRYVnQ1NWVaZXhaSFYzV3oySXVkSzRxb1Zza3h5dG0yN25NLTVFblJN?oc=5",
+   "source": "라이센스뉴스",
+   "date": "2026-12-01T17:00:00+09:00",
+   "platforms": [
+    "AliExpress"
+   ],
+   "feature": false
+  },
+  {
    "title": "상장 앞둔 무신사, 자회사 정리 속도…기준도 청산",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uTUtZejRIaG1mMlkyTTYzM0FrbmVBMHZjcWxDOXBnWlA2UVRfdGhKam44VDdxaFJVNmFNT210VWlieWxkNkN5dklKVC1BU2hDMno0TW04X3huaDd2Y1pIVjdCSFQ4eFpGbEtuLQ?oc=5",
    "source": "뉴스락",
@@ -15872,6 +16183,16 @@
    "feature": true
   },
   {
+   "title": "CJ, 올리브영 실적 부진으로 주가 조정...\"저가매수\"",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RbzNiajI5NlI5eExqakxuNHp2QzliblJOVmN3THJ2OE9BOGJNclBPTFVZZ3lPUVRRUndHY2ktNU5WV1ZJc0lSRmMtanE4dUM0dVlMYlpPXzBMcGZWUUFCalFqLS1lVng5WGQyMg?oc=5",
+   "source": "메디컬투데이",
+   "date": "2026-12-01T08:41:54+09:00",
+   "platforms": [
+    "올리브영"
+   ],
+   "feature": false
+  },
+  {
    "title": "11번가, ‘월간 십일절’ 특가 행사",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TZWZiZlYtbE1wcnlKZERIVl8yX2haNjlNWmhQWmpBcEVmWmFYMjNkR1E5NlpRcTVLbHpoMWhGdk9nQUdwUnRScWVwRVJXMmY0Wi1ZOGRZcmRZUGIteXo4cDBKSTFJTG9PWEc2Vg?oc=5",
    "source": "뉴스웰",
@@ -18224,7 +18545,8 @@
    "source": "경인뷰",
    "date": "2026-11-30T11:43:06+09:00",
    "platforms": [
-    "올리브영"
+    "올리브영",
+    "에이블리"
    ],
    "feature": false
   },
