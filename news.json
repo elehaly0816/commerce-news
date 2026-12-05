@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:47:19.448023+09:00",
+ "updated": "2026-12-05T19:44:21.051176+09:00",
  "platforms": [
   "쿠팡",
   "당근",
@@ -23,6 +23,367 @@
   "오늘의집"
  ],
  "items": [
+  {
+   "title": "11번가, 7485명 개인정보 유출… 이름·전화번호·메일 빠져나가",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNzNZcFFYbkthcVJDY2xoUjRGNzJ2OXNmeG9rNU9STGJ6ZW9BeExEUkYyUTQ1YndCeUhuTS01S2p6YlJXUWRBVWdZMy1iODVnTmpBYWZnY2xEUDRNMU44ZUJsLVdRYmxnSnVaSlFBUVhxQ1pwN1oyZjRmZUtrb05CbEdTMFTSAZgBQVVfeXFMTlpsX0I1cWw0a1F4cjk0Y3RqN0tLUjNSQWdiNlFXQVI0eC1xR2REOVZyRXF2WU15eS11UHEzN3JGY0V1OS1hQWxkUGNwOW14ZzQyRDFjNEppTXlXLTg4cWVTMGxRSGNsYmx1b1g4VmxFMm1iYVZZWGlHNnpwekExV0dWT3pDdjRPS1lPMWZaeWhRVnd1eFczTmE?oc=5",
+   "source": "Chosunbiz",
+   "date": "2026-12-05T19:22:00+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "테무에서 4500원? 신민아 ‘재혼황후’ 왕관, 알고보니 ‘30억’이었다 [Oh!쎈 이슈]",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1raWl3bUtfaVc1Rk9LLUxqcEV4VmhTWG1MWHMyUFc1aUtqNzNmZ2lPcDJqLWFBWm9QcUJBdFIwNzJsUkpob0ZhRk9kQmJqbG1nRTU4?oc=5",
+   "source": "OSEN",
+   "date": "2026-12-05T19:05:00+09:00",
+   "platforms": [
+    "Temu"
+   ],
+   "feature": false
+  },
+  {
+   "title": "11번가, 외부 비정상 접근에 7485명 개인정보 유출",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE82S2RlTUF6VjNxNUlLTF9GSEE2UHRXenQxeDJEcERrZGZ3cXR6cEhfcWVoUzNHeUV6RV9Ca2lDSUhZVHlkVWlSQzJDUk9lMS1SUGNZQWU0RkpKTzQzRy0wcm5Rbw?oc=5",
+   "source": "포쓰저널",
+   "date": "2026-12-05T19:04:52+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "11번가도 고객 정보 유출…판매자 7485명 번호·메일 털렸다",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DMzhBRGJsVjl6ZnVlN2NUVzZRSUZQcXBCWXdCX3FNWmNlSE1UR3JrZktwejhnMVU3TklQUlFfMHRSOU0yZGJxemR1Tm5yd2VIN2JVVjEySlc0d9IBX0FVX3lxTFBLLXo3cUVwYU9jVlcySnMxRzA5aUNKLVl0YUFiU005RWFPN3g1SXR0b0lLR3FZMkszZC1TODdxV0ZSZzIzbWVYSTdOUHhScjJwajFlaWVEd3VwNlFhVXJv?oc=5",
+   "source": "경향신문",
+   "date": "2026-12-05T18:48:00+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "'테무산 논란' 억울했네…신민아, '재혼 황후'서 30억 루이비통 왕관 썼다",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSjRWQmc0bjdyb0gwTEVnR2FLMnJyckJnbWhvSTdMelZsMnFVOE9TYXB4emVPVVhnRms0cGdjX2RnSXhUd0cxRjJmR2xyV3Z4bWoyUmFFc1FMUno1UUpkSzN3VEh0SlRqTWVvTTJKeHAxWjhmdl8zMVBEVnE4ODlVVHh1Z3U?oc=5",
+   "source": "스포츠조선",
+   "date": "2026-12-05T18:43:12+09:00",
+   "platforms": [
+    "Temu"
+   ],
+   "feature": false
+  },
+  {
+   "title": "11번가, 판매자·고객 개인정보 7000여 건 유출",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HNHNhd29CZHhnT3RaNk5RR3B4N3JfWW9ucl9TdnBmUms0bUt6U2sxcmkwaE9pMm1CVE00NEZUTndsZXRRS0V0Yk5aQXBkb3g1cFlhUE1R?oc=5",
+   "source": "지디넷코리아",
+   "date": "2026-12-05T18:40:12+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "11번가도 개인정보 유출...권태섭 신임 대표 취임 전부터 '보안 시험대'",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qUlBJUU1xZ2NrX0VNMDhWbjVEeTlvMzl3QTZDVmJ2UkRCb19SNFBHTVV3dVlqcEdMZURVdjd4a2RDR0M3eEppNUJjdm1KNEZMbmxsUDdDaVZ3bXk2dlZjcDBURzhXVTc1OVE?oc=5",
+   "source": "월요신문",
+   "date": "2026-12-05T18:38:10+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "[속보] 11번가서도 개인정보 유출 사고 발생…7485명 정보 유출",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaEl2VnEzd1p0THBrUGI1bTVacFF0ZDFSQ0E4dzgxVU9maXdxcDNaMTBMYWhId29tUkk2VlZadURzQml0SGs3c0RRNWdyMWh1RExKdjhTS1N4a2g3NTkwbDJpVURYbUhPSmNvdWJSTVVhVmFaZnRUalg4dVoyc1hVbTE4MWp0elpSYkU2dnFhMW1WblMwdFBGMkZ3?oc=5",
+   "source": "프레시안",
+   "date": "2026-12-05T18:35:38+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "11번가도 뚫렸다... 판매자·고객 개인정보 7485명 유출",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NWW1KSnpnZ1l6SnA1dDZaTzZaeHF4anlIMm9PZU9BLVdSS2VmaWRCeE1uMkhqbkxVUkFrY3lYaHVEYWdXaGtBM3FfWERVWDBFTkxLdTBaVHFZaXNZOGJ3XzlJeUI4YV9ldUE?oc=5",
+   "source": "경북도민일보",
+   "date": "2026-12-05T18:33:06+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "11번가, 외부 시스템 침입으로 7천485명 개인정보 유출",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJZ0dwb2FwNUlCS1JPTUFCR09Fb1FsRWRyaV8wSXpMQlNyaDlCRnV3RGhrYW1qWmFVUHZGRURfcl9mbURHSWx0OVIzUWhPOXJIWlZaYVVHRF82N0IxQzhDbDMxS1JnVGFoYVRibnVfVFVrNWY50gF0QVVfeXFMTnIzSVBLbDhkbzV0eUY0RXoxVHJBd3J6dmtXdmxubDJ6Sk8yWm9SSThpMWZxYUNTMzZGVUVYVERrR3lsQ0ljQWhBRlV3WFliRmVaNVJkWmoxeVVrZjExVHlwSjNvLVU1NUhfLU0xV2tpSi0ySXo?oc=5",
+   "source": "MBC 뉴스",
+   "date": "2026-12-05T18:28:21+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "`11번가` 외부 시스템 침입으로 7485명 개인정보 유출",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rOU5YUm8ySXBLRVRTc0R0bWJYbUQ0dDdyN2tiVUJSYTRMVE5tNDBuMWc3SUJ2cGpNVmhHOTlCcWZMeUZwV0gtSmg1d2dPUHBmWlc3emdkd3o2bXRKTURLWUtHcWlsZ1NkREsyRnI4TW0zRUl2QXJ0TWRTMA?oc=5",
+   "source": "부산일보",
+   "date": "2026-12-05T18:28:18+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "이커머스 보안 불안 확산…11번가 판매자·고객 정보 7485명분 유출",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOSU5yNG1ZTmMyWlM3MWFuS21LNF9VbmJpMGxPYjFBd3QxUktHU1lZZ2V0bEVXWmthblJjSlR0Z1ItRFRaRGdTY3BNRUw4WF9yaDA1MEJkN1VpbU9qZ2RjR0RtTjdrNWl4QjZGemJWTk9KVU5wSXZZZjY3aXhhLS1CMF9GaW9WTjRzd0NSQTU5TllYTWRxZkx1NkhRQ2lwbU53ZVZISTNlLVNlN3BnNHc4OWRsQzlLQlNTSXQ1VmZIQ3RjalZaQ015Z2k3cXlRcjlKeWNjWHpSWE9jelp2UVdqbWcyTVhBd3E0VjNWV3hRYkJqdXNyMjBxcW0ydGJTanNEVFFTT05KNV9nekUyZkE?oc=5",
+   "source": "데일리안",
+   "date": "2026-12-05T18:28:00+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "11번가 7485명 개인정보 유출…외부 비정상적 시스템 침입",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ocHFxcFZVRjBvM0JIcTVob3NUMjlHS0hKMWhhNzZiemxNYmE3TEhxMHoxOVQySlIycnNXVFMtSi1VRk02dlBMWkZaMVBtS1Rvc3BvSGVoaGRSckNpZDlIZU8zNA?oc=5",
+   "source": "쿠키뉴스",
+   "date": "2026-12-05T18:22:36+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "11번가 “외부 시스템 침입으로 7천여 명 정보 유출…대부분 판매자”",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0czJsbl9CcUc2R1owcVNyUzFMZVczZ3c4RzB2VDNvZGlROGVBMEd0NmRORjJ2SzF0TWhSZmZ3VGlYNml6NjBtYjRjOTVfVWxncEJqbU1vRmtBVnc?oc=5",
+   "source": "KBS 뉴스",
+   "date": "2026-12-05T18:22:00+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "11번가, 외부 침입으로 7485명 개인정보 유출…\"재발 방지에 만전\"",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWDNsN0lVbEc4OF9NRXBOcjFKOVdBcm9JekptQnJjUlhmQUx2YXNEUnhMbTg1ZWhZaWZuMVJFeXpvUDZpY05SSndvUFVFMS1HaldvLWtsX1FlWThvY1ZMNVpLZkFOQzgtVG54bERqUEc4ajFRaFdyaktaRlpjaXNNN0xYTmo?oc=5",
+   "source": "글로벌이코노믹",
+   "date": "2026-12-05T18:21:35+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "11번가도 개인정보 유출…고객·판매자 7485명 피해",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2QkJmVnFveUpWcTVZODdNWmxBYXZGN1RlN0pLZk1jTnNkMzkxTUtUZjc3YVBOemlMcUo1TkdId1Y4NDRuc0hsa3lwanVqUFJhblVaZGNFX241Q2xL?oc=5",
+   "source": "뉴스핌",
+   "date": "2026-12-05T18:19:00+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "11번가 '7천 명' 넘게 개인정보 유출…외부 시스템 침입에 이름·번호 털려",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6bDAtbDVpY0VKSzZfSUcxWGZIUlNlS2g4QUgweFVIbFlKZ2NVZzZCM1NIemJmemxCOWl5dFpXS1FiRDIxQzY4SFhyOVNsaUphWC1Ia2s2NEZ0dVBud3BKQmlTelp1VlJXbUE?oc=5",
+   "source": "SBS 뉴스",
+   "date": "2026-12-05T18:17:01+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "송파구, 마을경영지도사 맞춤형 컨설팅 호응",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16cXZiZEltcnEwSmhwZlc5aDhCcGhOdURJd1VVaFZDV0NiUm5sQ3FLVnRmZlhTclNTT2F4bWYzOXAwWWREeWNhcUVMbWg4dnJ6Vkc0YXB5cDdWNExZOTdsMDAtUHBEUC11SF9jTEM0bk02aWVW?oc=5",
+   "source": "글로벌뉴스통신GNA",
+   "date": "2026-12-05T18:16:33+09:00",
+   "platforms": [
+    "오늘의집"
+   ],
+   "feature": false
+  },
+  {
+   "title": "11번가 개인정보 7485명분 유출…피해자 대부분 판매자",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03Ump5RHpaRGtCdkFjV2dfd1JhVzM4dENreWd3ampvUFZfM3EzaWhBcTNVTXlDYWkySjNjZjhxemg2VEZoSDR4VFdvVHNxUUFsQ2pacEt1cjFvUQ?oc=5",
+   "source": "한국경제",
+   "date": "2026-12-05T18:15:54+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "[속보] 11번가 7485명 개인정보 유출…대부분 판매자",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4N3FUeU03bEZsQWkyNktqRTh1dXI0Zl9mMnBuWWR1Q1NveTE4OS1kN19RZWdGUFhPMWVjLWFyU09WVW1sZ2draDBrY25PZlRyUS0ybDY0OW1zVEFkNDY0aldMT1YxamJRSnfSAVRBVV95cUxPSTkwQW9HNlMtQnZsVlNoamt3Y2RNOXppbnlOd1JaUWpYd0R3dWwtMG1oWm5QN0FIUE9iQUpmOHh0VVlEd1R2ZzI0dFdOTDN2VEhHQW8?oc=5",
+   "source": "세계일보",
+   "date": "2026-12-05T18:14:17+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "11번가, 외부 시스템 침입에 개인정보 유출… 7485명 피해",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NbnhuQmpRRWFGemZ3VE43a3Btcnp2YVVEb0xpT1BFQTN5dDZMWHcwbmxyRGNzOU00Y01reVBrVU1CVHZMMG5icWpzSkg0UEZqR1dYZ2o3Z1JfM2FPYlBNVndUMEZiUGVmZUE?oc=5",
+   "source": "천지일보",
+   "date": "2026-12-05T18:14:16+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "[속보] 11번가, 고객·판매자 7485명 개인정보 유출",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wREwzZ3RQT2RQN2J5OTk2Q3M5dk5MRWE5MHI1ak1yVVkwMlZrVzFiU0RoY2VjRlUwcW5BQk9iQnNPb0p3SEZpdXY4MA?oc=5",
+   "source": "아이뉴스24",
+   "date": "2026-12-05T18:10:42+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "11번가, 7485명 개인정보 유출…외부 비정상 접근 확인",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Da1V6R0ZQMzc5aWZqUXFKSzhySFBzbXRaNlpLQ2dNTEV6enVlUTQ2eXBGbVNMcmRBZkF5clFfREFpaGhCR180TENrbnptam81cG9sempJcjBkUdIBWEFVX3lxTE15VUstVmZyYVlVQUpNVUFBY0pVMTBVbG1nNXh0THV0LXJWME1KRFlaa0FBMklkeDlQSXluWWR4WXFmalNkZ3lkV2dzSkRIcl9Ka3FLdG1MSVc?oc=5",
+   "source": "아주경제",
+   "date": "2026-12-05T18:07:08+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "11번가 개인정보 유출…7485명 피해 확인",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YX04tMmxwbkx2NzlxM19XZlM1ZnZSSERKNEpzb2ZFVnJOYVpYQkRaU19aOV96MmRnbi12bzhIR0FBWXMtZEJzb3dNS2NIeHByZERB?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "date": "2026-12-05T18:06:59+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "11번가 외부 침입에 개인정보 유출…7,485명 피해",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqZTlSa3dhS3c2R3g3RGR1RUV2RUhuNTdWRFNfRXdwSVJpUHFNTnJIM1AzZVBoLWJOanlRSWhZYlRJUWlMc0hDeXlXVWdKTVFqdlpWTVBkbzV0M0NPbDRsQ3REZWlISHM?oc=5",
+   "source": "연합뉴스TV",
+   "date": "2026-12-05T17:59:00+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "11번가 외부 시스템 침입…7485명 개인정보 유출",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TQzNPN3FBY1RqT2tyQWhuMmRSRlVUMUVacUw5aFNabFFPTkgwbDZzcTZidDd4RVp2TlJVQk9USE9FYVhhbEd3OXhHeDZCVVdKcFJyX3d6MXRqZUxtTjY4d1JZSG5WdWZMOXZDa0k5RdIBc0FVX3lxTE9GRzZwQUl3YmEtTlhfU1Q0NU1QLWE3R3h2MnRfM1NrOTg1TVlfX0xfYmJqNm9QMGx4YXVhRzVqOGFKRFZWM2FFWmFyQmZ1UG9TMktUb0szUE1CcFVBVmhYdVVWRG9qaGVaMkZEQUJZRWF4N28?oc=5",
+   "source": "대전일보",
+   "date": "2026-12-05T17:53:00+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "이 기사는 RIVF 2026에서 UIT 학생들이 Tiki에 남긴 의심스러운 리뷰들을 폭로합니다.",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeENibmlrSk9EVDc1ZTdqVHY1dTlWVUZUN0lKQTlEOFN0V0Fabjh5MGJLampRa1plVjBzbXhTMDVVUXJiUWh2d2hndmJuWFJDUngxdmdfemtpSHlUUEpael9OY0twX2Q5MmViXzVfUDJmdWJDbFFVSkREb1Y2RF82RVN5aVRUNUdJUlZZLVZZUm1mcGRjbmczYWlZNC1PS05nWTV2Yk9B?oc=5",
+   "source": "Vietnam.vn",
+   "date": "2026-12-05T17:35:57+09:00",
+   "platforms": [
+    "Temu"
+   ],
+   "feature": false
+  },
+  {
+   "title": "\"음료 사면 주던 컵이 4만원\"…스타벅스 헬로키티컵, 중고장터서 웃돈",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BR3lNQkRtRmZnWXR1QjE1TG1Zemp2d2ljazVrSzBId0lSNTZuQUc5OXFxUGU2SDRKT3gtZlpGbzNFdHhVNTBJSS1MY09CeERLdk13TnJIdkktclA1dU41TNIBeEFVX3lxTE1hZnl4N20zT1hPQmVkenBZemVheV9ZNmxnb0tYLXA3aXVGVVVBM19BNkpNa2YwTU11NmlDV1gyM0hUVk4weG1vYnVWUEZuN3ZGeHpNLTRyM0JEcGExZ3o3SmUtZjFXM1Q2N3dLczdxVFVKY25pV3BVWg?oc=5",
+   "source": "뉴시스",
+   "date": "2026-12-05T17:11:00+09:00",
+   "platforms": [
+    "스타벅스"
+   ],
+   "feature": false
+  },
+  {
+   "title": "[단독] 11번가, 개인정보 유출 사고…개인정보위·KISA 신고 완료",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sUWVhdWlzdWJKT1llU2VObDVkOVBUdjdpWFJ0b3pvU3B3SHN2N05NU2Y1X3dPZ3B1cnV3QmJ2M1VKMkkyaURLVkg2T3RVZw?oc=5",
+   "source": "전자신문",
+   "date": "2026-12-05T17:08:02+09:00",
+   "platforms": [
+    "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "[오늘의 운세] 12월 6일 일요일 (음력 10월 28일 甲寅)",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTndId1pTN2xNMEZ4dnZtSWItUHZXcFVBb181aWF0aTBqOUNTeE1ERWNaZnR0Z3pOSURaa1NTYnhTOVRycWM0bUczQXJoN2k3T0xfWktRYTdTRFoybU1EWEI3ZllrTjAyQ2F4ZmtSRlNrLVRPMU9WbHRiMWVtMXlKZ1p5dnFXREtrU24yQVVMZWM?oc=5",
+   "source": "조선일보",
+   "date": "2026-12-05T17:02:11+09:00",
+   "platforms": [
+    "오늘의집"
+   ],
+   "feature": false
+  },
+  {
+   "title": "배민 배달로봇 ‘딜리’, 자율주행률 99.2%… 월 7000㎞ 달린다",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rbm52TGdxNmF1eUhZR19HS25KZl9aU3lhMWJ2eXpNckpDVlZ5eWtRUC11RzdSNkZoMTNYR242bVd2OEgzai0zQ2dIa0w1VklUZW54Q0ozVzZDZHV6UXpLbDgtRE95RUFERHc?oc=5",
+   "source": "금강일보",
+   "date": "2026-12-05T16:55:00+09:00",
+   "platforms": [
+    "배달의민족"
+   ],
+   "feature": false
+  },
+  {
+   "title": "쿠팡 검색 순위로 본 정수기 필터 TOP 5, 가격·배송 한눈에 비교",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wLXJLdW9ndXNsaHQwMFZGQVZQY2YxMEdNMW16TUlfRkVFdThBMzhpZVlMUDNWWkp0UnY2eVFiS3FvMk9jMS13SXBRX2VZUnNfLU5R?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "date": "2026-12-05T15:55:05+09:00",
+   "platforms": [
+    "쿠팡"
+   ],
+   "feature": false
+  },
+  {
+   "title": "정영주 \"신민아 '30억 왕관' 루이비통 제작\"…가드 5명이 가져왔다",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JbVlpTmxBaGx2OXVPa01vRWEzS1FmZjBaWmpWSnBjWlVNeDREb1VlQkVPNFRucmRJZ19ZVW14YUx1cjJDdC0wX0p6TXJTVi1VTTRzV0J2NHVFdm5kVm5vRFFuUndwcVd4bVE?oc=5",
+   "source": "OBC 뉴스",
+   "date": "2026-12-05T15:43:59+09:00",
+   "platforms": [
+    "Temu"
+   ],
+   "feature": false
+  },
+  {
+   "title": "공짜로 받은 컵을 2만원에?…줄서기 알바 등장한 스타벅스",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16TzNySTVqQUZoQnhIUUw3NUZ4TjhEMnFaM2NDOTRYOFF3UGNCa0VXWnFTVWlWLXdUbVZScC13TWI4Y2w5R1l4X29HcklJalF6a3p6eHZBZmxZdw?oc=5",
+   "source": "한국경제",
+   "date": "2026-12-05T15:30:48+09:00",
+   "platforms": [
+    "당근",
+    "스타벅스"
+   ],
+   "feature": false
+  },
+  {
+   "title": "광화문광장의 쉼터는 왜 ‘스타벅스’였나",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12X3oyeHpYeWtPNHRIYm5KZU94aThIX2FwUUR6dmMwU196c0V4cEduVnlhT0kycDZrNWhZRmw3eUxKdTQ4a1hDeEtLbjlpRFFMZEZn?oc=5",
+   "source": "더칼럼니스트",
+   "date": "2026-12-05T15:27:26+09:00",
+   "platforms": [
+    "스타벅스"
+   ],
+   "feature": false
+  },
+  {
+   "title": "G마켓, 스윙스와 손잡고 솔로 공략…MZ세대 겨냥 연말 마케팅 강화",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE41dHU5c0l3TGFvQlFab2Uxdy12X1NaRmVnWHd3XzN6STJyNmRHQ3ZWRDFmOFRualA0Yks1SlNaaFZNQ2UxZ2piWVl3YXd4SDBxMkQ0cWsxaHZmOHhiYTRyeUM0Yng3TTVoeE9wZWRud291QdIBckFVX3lxTE41dHU5c0l3TGFvQlFab2Uxdy12X1NaRmVnWHd3XzN6STJyNmRHQ3ZWRDFmOFRualA0Yks1SlNaaFZNQ2UxZ2piWVl3YXd4SDBxMkQ0cWsxaHZmOHhiYTRyeUM0Yng3TTVoeE9wZWRud291QQ?oc=5",
+   "source": "메가경제",
+   "date": "2026-12-05T15:06:18+09:00",
+   "platforms": [
+    "G마켓"
+   ],
+   "feature": false
+  },
   {
    "title": "쿠팡 검색 순위로 본 원두커피 TOP 5, 가격·배송 한눈에 비교",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DTDJoNWhtcVBFZnFvMXp0LVZrbDFpSXBubjl2T2hlbUN2UUg5MnAzZVpkZUloa1RUVW1NUldmbC1icF9VeHVzS2RpMDRUbWtrRGFN?oc=5",
@@ -99,7 +460,8 @@
    "source": "헤럴드경제",
    "date": "2026-12-05T11:55:54+09:00",
    "platforms": [
-    "스타벅스"
+    "스타벅스",
+    "번개장터"
    ],
    "feature": false
   },
@@ -143,6 +505,16 @@
     "쿠팡이츠"
    ],
    "feature": true
+  },
+  {
+   "title": "라쿠텐 1198만 계좌·쿠팡 3000만 명 이상 노출…보상 검토와 가치 평가 교차",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeW5CaDRYdVBkM1NQRUF1U1NxS3czTVprbVBVdUxoM3hoalVVTE1DaXJFc0tMLVY1ZW51XzZSY3J4RDFVb2pVSi02YXJYQk5wWVJvYTkzR1N3YnVPR284dHBBb1BudklGNGlaZ2FTQTRFdzJ0bjNORUNfN1hjOFNJWnln?oc=5",
+   "source": "글로벌이코노믹",
+   "date": "2026-12-05T11:03:19+09:00",
+   "platforms": [
+    "쿠팡"
+   ],
+   "feature": false
   },
   {
    "title": "안와르: 말레이시아, 미국과 우호국으로서 관세 협상 진행할 것",
@@ -191,6 +563,16 @@
    "date": "2026-12-05T10:40:00+09:00",
    "platforms": [
     "G마켓"
+   ],
+   "feature": false
+  },
+  {
+   "title": "로레알 선정 ‘2026 지속가능성 부문 최우수 파트너’",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93NXd6N3JqemVpY25kWXA3ODZBbV9YT0VCY2czYmZaaGoxcVhlV0NiNXJ4bjFDcjlIN1c5ak1Bb2FKajgxNFZUUXFkcVpES0QzX2lvRloxQWdodjBwVzlLUVZ3NDlueGdxZnVB?oc=5",
+   "source": "주간신문씨엠엔",
+   "date": "2026-12-05T10:36:16+09:00",
+   "platforms": [
+    "에이블리"
    ],
    "feature": false
   },
@@ -367,6 +749,16 @@
    "feature": false
   },
   {
+   "title": "학벌·연줄, 그걸 어디다 쓰죠? 쿠팡에만 있는 ‘잡레벨’ 실체",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtVkZEVm1ZTzdhQ285ejZ1dFBldGFkbWFTY00tYUhMUHp0STNFM01CaXZ2bkR0eGpOWVNGT2lmWFk1emU2UTJEbjliUlhSNlJUUWlLVkpn?oc=5",
+   "source": "중앙일보",
+   "date": "2026-12-05T06:00:01+09:00",
+   "platforms": [
+    "쿠팡"
+   ],
+   "feature": false
+  },
+  {
    "title": "[OTT레이더] 오마하의 현인을 기억하며…쿠팡플레이 `워런 버핏이 된다는 것`",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xMHVrNy1vUFF6M1hBbC10dXBRZ3JhTW1PVTBHMk1kbzdXOTI4N09lckpwbTcydzdqT1l2eGJtbFNjOGJDVU1OV3lxd0M1Y1lxUzA4WnlDYUtTdUtRRTRnR0F6NTA?oc=5",
    "source": "디지털데일리",
@@ -383,6 +775,16 @@
    "date": "2026-12-05T03:00:00+09:00",
    "platforms": [
     "네이버플러스 스토어"
+   ],
+   "feature": false
+  },
+  {
+   "title": "GS25, 1만원대 케이크·와인 390여종 할인으로 연말 특수 공략",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1cy1BZi1KeE9kc1V0R0JVYW9IWURmUFB3eFRoQmRCSExqQ1hEMElCazd0a0Z2RVNtSVpGV2pUWFllVUJOVkNXSzNDQ0JMLVFEWjZncF94Q3pKYllzUDRlZmRkZE9GWGZmR01nb0lHdw?oc=5",
+   "source": "Dosya Haber",
+   "date": "2026-12-05T02:22:00+09:00",
+   "platforms": [
+    "우리동네GS"
    ],
    "feature": false
   },
@@ -861,6 +1263,16 @@
     "네이버플러스 스토어"
    ],
    "feature": true
+  },
+  {
+   "title": "고위 당국자 \"쿠팡 이슈, 한 번에 정리 어려워…美 디지털 규제 확산 조짐\"",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LYUt5TkVqSzZFb1lZYjJ0YTFUZElYbXU0Y1Z5Q0llRHk4WTBfdWV6Tmc2ZlRvWW51T2w2S0tucmdISllydFZfeDR3R2ZNWUUzdE93TUc0U29Pamp4MWtpZjdZaEd1T0k?oc=5",
+   "source": "뉴스1",
+   "date": "2026-12-04T18:09:27+09:00",
+   "platforms": [
+    "쿠팡"
+   ],
+   "feature": false
   },
   {
    "title": "[바이오ABC] 많이 본 기사(11월 30일~12월 4일)",
@@ -1619,6 +2031,16 @@
    "date": "2026-12-04T14:02:30+09:00",
    "platforms": [
     "번개장터"
+   ],
+   "feature": false
+  },
+  {
+   "title": "[오늘의 신상품] 980원 프로틴에 해장 와퍼까지",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tbWJsOVhCaVYwYUFZZjR2ejRlLTJjaWhaWjRxSU40U2VrMkxJdjBEWk5zMDVrX3BtRGtPMjJOd3QwMGdZbXBPcVlXQzVpTHpYYjlFcm9wX2pUUmYxMlFpSDBPWlFkemRUZ3R3UdIBbEFVX3lxTE0tbWJsOVhCaVYwYUFZZjR2ejRlLTJjaWhaWjRxSU40U2VrMkxJdjBEWk5zMDVrX3BtRGtPMjJOd3QwMGdZbXBPcVlXQzVpTHpYYjlFcm9wX2pUUmYxMlFpSDBPWlFkemRUZ3R3UQ?oc=5",
+   "source": "뉴스W",
+   "date": "2026-12-04T14:01:29+09:00",
+   "platforms": [
+    "우리동네GS"
    ],
    "feature": false
   },
@@ -3902,6 +4324,16 @@
    "feature": false
   },
   {
+   "title": "크리스마스 파티 준비도 편의점에서…GS25, 케이크·와인 할인전",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUHp2SGhQTkZIY0VJRGtIY0JWV3dSR1NENzRwOHNYdmRtZ0t6SHhQVURNZzFXM21XRTk1S29YS1YwQjkwOTQ4eXJ5b2xYMU1tSGx3djFNU2JYM0xKTG5ZVHUxclFURmhMc28zWTd0US01N0RISTBmTWR2Y0VqaWlsZXhn?oc=5",
+   "source": "아시아경제",
+   "date": "2026-12-04T07:56:00+09:00",
+   "platforms": [
+    "우리동네GS"
+   ],
+   "feature": false
+  },
+  {
    "title": "“편의점 '가성비 홈파티' 수요 공략”…GS25, 1만 원대 홀케이크·와인 390여 종 할인 진행",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLT2FvRjNrVnVHelA0bzNuVVVGaUZLaFBvQkpISXRxLWxoLVhwTFJrWFo4YWl6QW83MzF5WWRQbUs4NGhTNnFtUWw4TTNaRngxOE5SMzd2dTRlNmwzcWFWNHB1eDNxVXQ4OVdmQUNQV1ZBd9IBckFVX3lxTFBLT2FvRjNrVnVHelA0bzNuVVVGaUZLaFBvQkpISXRxLWxoLVhwTFJrWFo4YWl6QW83MzF5WWRQbUs4NGhTNnFtUWw4TTNaRngxOE5SMzd2dTRlNmwzcWFWNHB1eDNxVXQ4OVdmQUNQV1ZBdw?oc=5",
    "source": "팝콘뉴스",
@@ -4690,6 +5122,16 @@
    "date": "2026-12-03T16:47:05+09:00",
    "platforms": [
     "컬리"
+   ],
+   "feature": false
+  },
+  {
+   "title": "신발 상자에 햄버거 담았더니…롯데리아·무신사 협업 버거 50만개 불티",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kN3JnU3haRjV4Y3hUYUotV2JlanNEbEltQkNTZ01yVm9BbjNPbUF0cWtQMmZrWTdpWFZnelJOWHVOZ2pZMTVkLV96M0JtaHJaRGp2V04zbEx2Z9IBWEFVX3lxTE5GMURwTmtwQlRsYk45SXkySW82UjFGXzVYR0RybmhrVDd0aW9YZHJ3RDM3VjVtd0lvWThjRWJnd3FsZ0Z6cGM2VzdQMUgtdnVTajZtcEVCZXY?oc=5",
+   "source": "아주경제",
+   "date": "2026-12-03T16:40:19+09:00",
+   "platforms": [
+    "무신사"
    ],
    "feature": false
   },
@@ -6475,6 +6917,16 @@
    "feature": false
   },
   {
+   "title": "에이블리 디스플레이 광고, 최근 3개월 매출 164% 성장...재집행 비율 40%",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NOWVFdXlfd04yMFNaVGtxVUxGTDNSYllYeGcwaXFNMnJFY1J3Z1NONnBRclI0cGVWSGVjOFM2eUpEN01RUDVpY29ldFlsNnpOclhfaFJMcUZwWGxNeDZHek84azdBSVFyUlVtcWkxMFcwLWpMWWJHZjh4OHI?oc=5",
+   "source": "글로벌에픽",
+   "date": "2026-12-03T10:25:00+09:00",
+   "platforms": [
+    "에이블리"
+   ],
+   "feature": false
+  },
+  {
    "title": "[Weekly 쇼핑] 홈앤쇼핑·롯데홈쇼핑·쿠팡·컬리·11번가",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DQjlEZ3ZtYXNTNjlmYUlCT3V6YzFKdi1raWNuamZzZW5Nd2hSNTdpTTRTY1ZteDNUeGFlbEZJTzh4eExaTEZWaXl3eVRobUIyWDhISXNFa3hFQW5SWjQ0TC0tbmdscFFqaHdtU2puSXYyVXM?oc=5",
    "source": "오늘경제",
@@ -7766,6 +8218,16 @@
    "date": "2026-12-03T06:00:00+09:00",
    "platforms": [
     "배달의민족"
+   ],
+   "feature": false
+  },
+  {
+   "title": "당국 '상생' 주문에도…배민·11번가·티머니, 영세 가맹점 배려 없었다",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oSS02Wm1oV3lubV9GaDRZNVJTbU8yYllPR2xES2lGLXpEM0FzMzNrMGNHMktnZ3BvLVhWaG4yeGF6WVI1NndqTHJBN1hYQjVQZTRlQUlYTjJIcWlLYVNmbjBjcE9wbXJjNThj0gFwQVVfeXFMTzA4QkdvRXZOUVplMFNmR214M2E4bll4NjN2WnpWbDcxdzgzdUZieUpTbXo0UVpzYzJ5eWRNSjRReTdWRW0xNjJQY2V3Qm9zVFBMY1JYbVZOcWhnclFjakJjV0YwQnk2RVFIY2lDRGhIOQ?oc=5",
+   "source": "머니투데이",
+   "date": "2026-12-03T06:00:00+09:00",
+   "platforms": [
+    "11번가"
    ],
    "feature": false
   },
@@ -16439,6 +16901,16 @@
    "date": "2026-11-30T17:00:00+09:00",
    "platforms": [
     "오늘의집"
+   ],
+   "feature": false
+  },
+  {
+   "title": "스타벅스에 자아의탁하는 극우···해결책은 일베금지 아닌 ‘차별금지’",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rMllsdTNPTm5QRkpDQngyWXRvQlptTzFkN1JaRXBRQ3F6NXh6ZE5hRENJUkRaa2ItVU5YSmdEbE13SGE0c0NackxZT25TdDlnemRkRmRMX1FYbnlZRUg3UUFaQUl2a2NQUVHSAW5BVV95cUxOel9wczJOUk8yLTk5eXFwd05tSXZtWTJJT09zV0NybTdLQ1dHc0FJa09oZ2tlcHhadXROVzRhekhKNWdMRDVJYjNieFVEd1pZbTFINVZ1TmJfbmlBTEYya3ZDU1gxMFFva3JUTEI4Zw?oc=5",
+   "source": "이대학보",
+   "date": "2026-11-30T17:00:00+09:00",
+   "platforms": [
+    "스타벅스"
    ],
    "feature": false
   },
