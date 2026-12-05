@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:38:22.254823+09:00",
+ "updated": "2026-12-05T14:47:19.448023+09:00",
  "platforms": [
   "쿠팡",
   "당근",
@@ -23,6 +23,26 @@
   "오늘의집"
  ],
  "items": [
+  {
+   "title": "쿠팡 검색 순위로 본 원두커피 TOP 5, 가격·배송 한눈에 비교",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DTDJoNWhtcVBFZnFvMXp0LVZrbDFpSXBubjl2T2hlbUN2UUg5MnAzZVpkZUloa1RUVW1NUldmbC1icF9VeHVzS2RpMDRUbWtrRGFN?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "date": "2026-12-05T13:54:59+09:00",
+   "platforms": [
+    "쿠팡"
+   ],
+   "feature": false
+  },
+  {
+   "title": "수출 1조 달러 시대, K뷰티 ‘더 높은 탑’ 쌓았다",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lTDZoNmVXMF83a25IX2tGQkZfOGpNSmFJdGRhTmZ4TlFCVE1Ib20yY01zTkRadzFhbnhqTFhaT1Zsem5fTUdFMjNCMjR2VmVkUldTLUppNmtSZWY5OE1lZ09Ydzl0T01JSzRn?oc=5",
+   "source": "주간신문씨엠엔",
+   "date": "2026-12-05T13:53:28+09:00",
+   "platforms": [
+    "에이블리"
+   ],
+   "feature": false
+  },
   {
    "title": "“RGB 메모리부터 완제품 PC까지”…서린씨앤아이, 클레브 사업 넓힌다",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoZXFBU0h3VnRocUdranNjNVUyWms1N2J1ZjdDaS1vME81VGdVY0VTRmpfWEUzTE5uM2plM3p0ejJtdURNeGtsazFQU1RoYlZJZU5sa1E0NXNUcnpTd2xUMmJvLWdybXg1MC1DNQ?oc=5",
@@ -60,6 +80,16 @@
    "date": "2026-12-05T12:14:59+09:00",
    "platforms": [
     "스타벅스"
+   ],
+   "feature": false
+  },
+  {
+   "title": "사는 곳 따라 다른 배달비···쿠팡이츠, 한집배달 최대 49% 인상",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5IbXZCVHlZOG10WVRQU19BajZPRjFzUkl6TDZpQjVEdkt0Sk1QUElVWnQxd2dyaFhZWmNEQmJ3UGdaX3pzNkZwRlBCa3JqWEtIQ2dRUndHLWhZWGpKWUVLRmxzbGNqSDRqTkJuVzN0bjFuZXPSAXdBVV95cUxQOGI5U24ybDlkZlEtUGNUbFJ1Mkx0TUpCYXVTUlgtb2l0REVybUp3VDZwRUQ0VGRLdl9ncGlteThTM0J5ZXd2VEw0NjU1MTIzVE9KZHZKQi1MbEJKbXhac2YycmNKd3RucG1DdjNuZEI1S2RwUFhmTQ?oc=5",
+   "source": "여성경제신문",
+   "date": "2026-12-05T12:09:57+09:00",
+   "platforms": [
+    "쿠팡이츠"
    ],
    "feature": false
   },
@@ -215,6 +245,16 @@
    "feature": false
   },
   {
+   "title": "쏘내추럴, '올 데이 타이트 메이크업 세팅 픽서' 올리브영 어워즈 1위 기념 기획세트 출시",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zVExab0dZVWxhTDNZNVBfb0hlREUwLXpXdzRHQ2FoM0FBWHRkRDVWN3F0cU51Vk5iR3VqZlJqYkh3Qmx1bEtjTUQwWWVOMXplWVJaRUhQRnR5OE5sQnR6MjJxT2lYMmdRS1VaOFh3?oc=5",
+   "source": "국제뉴스",
+   "date": "2026-12-05T09:00:00+09:00",
+   "platforms": [
+    "올리브영"
+   ],
+   "feature": true
+  },
+  {
    "title": "'쇼핑의 계절' 11월...국경 넘나든 할인전에 소비자 지갑 열렸다",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xeDhrZmFNc09xRTdzb3l3d0hRUmVGTlBtaE9FZVNPLTF0WVg0anVyTkZtcmJESUtXNHNQQzlzdnFiRnZ6cHdsdlpfVVFfNENuQ0pQMXNn?oc=5",
    "source": "지디넷코리아",
@@ -353,6 +393,16 @@
    "date": "2026-12-05T01:38:25+09:00",
    "platforms": [
     "스타벅스"
+   ],
+   "feature": false
+  },
+  {
+   "title": "쿠팡 '현장조사 거부'에 여야 질타…국내 제재 실효성 도마",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sVzdhNGpFSXd6cVgzdzhYRUdqclhES3VIMEFWQ0RoMzcxYWNiNXZtaU82YTlEOEpuVXpNZTc4QTFFamtsNkNoakQ4bnNPYThHc3R5ZG8wMFc4dGhyQUVIMTJjVERWVTBmMEYw?oc=5",
+   "source": "대한데일리",
+   "date": "2026-12-05T00:55:04+09:00",
+   "platforms": [
+    "쿠팡"
    ],
    "feature": false
   },
@@ -8975,6 +9025,16 @@
    "date": "2026-12-02T15:09:06+09:00",
    "platforms": [
     "네이버플러스 스토어"
+   ],
+   "feature": false
+  },
+  {
+   "title": "노르웨이수산물위원회, 김호윤 셰프 명예 홍보대사 위촉",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBMVJPQ0pfSkRUaldWQXZGT2tHUjNOTzBHRlFfNU5fRTZnaFNkVkxRNkJOVkx3LXVZcXM4WjBUS0FONjVBTHFVTlRlZkU2aG5OWmlCV0tuX1F0Y0RUeVFjQ3NKeWpoalhNWVBWcA?oc=5",
+   "source": "식품외식경제",
+   "date": "2026-12-02T15:08:30+09:00",
+   "platforms": [
+    "컬리"
    ],
    "feature": false
   },
@@ -20190,6 +20250,16 @@
     "쿠팡"
    ],
    "feature": false
+  },
+  {
+   "title": "CJ올리브영 '올영 어워즈' 공개…내달 5일까지 '올영세일'도",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcTBWTWpmUWdpcVJEalpFNC1rdTdKeHJyZXloU252aDZMZ3IzMzUtbXFCZktRNHRBV2d2ZXk5Wi1DZ0RVRXNXMndOcGJCMjJ4aENBQ1VZVVU0MDdkZl9JUVlPdFhSV0NZblgxVzF4Qk56ZGdYWjBoeXJUSGU0RXdtSg?oc=5",
+   "source": "이데일리",
+   "date": "2026-11-29T09:54:01+09:00",
+   "platforms": [
+    "올리브영"
+   ],
+   "feature": true
   },
   {
    "title": "한국선 '아재 등산복'이 러시아선 40만원대…동묘까지 찾아왔다 - 머니투데이",
