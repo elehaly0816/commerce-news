@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:33:15.220333+09:00",
+ "updated": "2026-12-06T14:46:29.501844+09:00",
  "platforms": [
   "쿠팡",
   "당근",
@@ -23,6 +23,99 @@
   "오늘의집"
  ],
  "items": [
+  {
+   "title": "다이소 어드벤트 캘린더 품절대란, 5000원짜리 왜 벌써 동났나 확인하세요 > 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBueFpGNF9DN3FmTmw1Nmxld3VtN29YVzZvampWRjhIT0N6UENVbkY5S0oxSG1WbzVORmtsaXRxSDFHVEhYUTQ2dER6UUxEMzZWTmxBWEhkUGl0WFhFWHpHYW5Xc2V2Nm9LQ3QwQUJ3U1prc3VtR3VGYVFMYXo?oc=5",
+   "source": "진해신문",
+   "date": "2026-12-06T14:33:00+09:00",
+   "platforms": [
+    "다이소몰"
+   ],
+   "feature": false
+  },
+  {
+   "title": "쿠팡이츠, ‘도착보장’ 전국 도입⋯ 1분만 늦어도 1000원 보상",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WVjA0aUpuZE1pZlFhc3FBUXZoS0VlSkpKNU12M0xudkM1eUcyc1g2UXNpclJQX18tQW14d1NwQUlWS2tQdU1XTWFHWjRGOEFhMmxRcHM2b1gtUQ?oc=5",
+   "source": "브릿지경제",
+   "date": "2026-12-06T14:21:00+09:00",
+   "platforms": [
+    "쿠팡이츠"
+   ],
+   "feature": true
+  },
+  {
+   "title": "쿠팡이츠, ‘도착보장’ 전국 확대…1분만 늦어도 1000원 보상",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYzNmYzJOS1N2STAwRGRtbTVCRFZzVnRVdGFxWW1tQTJoY0lfYTFLYU05aFlhMWRpOWdzUFNhOFIybzV1cHlid2kxcGVHMGxHcWo1Uzd5MnZzdDB4MUJHVlhieTljZHhuQkZLYktaMjk2SjllaXRLQnFpTDhuTWtWU09Dc2VFRVNwR2fSAZ4BQVVfeXFMTzhCSVdYNWF3U3pDS2dUQ0FCNm0yWnV1cXp1dHlCb0E2Z085SW1fY1BUNGwwS3F3WFBkMEtFem96X19TeUJPVVRGLVd3UFA3ZlctRG5OTGZuN01td0FUMVRndlRHR0pheFhEdkVtZ3VpNDFDVF9pNUozbi1sdE9lVXozV2d4TzVzeEFVX0pMM0dpTVJWVVNoSzdRV3dkN0E?oc=5",
+   "source": "Chosunbiz",
+   "date": "2026-12-06T13:51:00+09:00",
+   "platforms": [
+    "쿠팡",
+    "쿠팡이츠"
+   ],
+   "feature": false
+  },
+  {
+   "title": "G마켓, 18년간 중소셀러 성장 지원…누적 거래액 1.3조 돌파",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oenZYWjNCbENRMFdSMWVLdTZ4LUxMYjRyYVF6NzZHUXFMWllkVDQwVERBRmgxYl8taXZhbkFMLVFmQzNxY0ZpSDZURHMwVXNWWTl6elhhMFVGQW1iaTBVd2Q2V3BQOFFPaXfSAW9BVV95cUxOREo3T3AxaEdnU0pUSHZoVXZvQjd0Y0tfWTVnZ0xOR0lDcHFIakkwV1ZMZGNCSW9HZFBXaGJXUW5pSHdRdFBlZW81UnVEcHk1VE5xUFZlamZ1V1ZMdnZ0UE1xa3ZRVk1nekh4RmFQbUU?oc=5",
+   "source": "머니투데이",
+   "date": "2026-12-06T13:45:32+09:00",
+   "platforms": [
+    "G마켓"
+   ],
+   "feature": false
+  },
+  {
+   "title": "G마켓 상생페스티벌 누적 거래액 1조3000억원 돌파...역대 최다 셀러 참여",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15QmtfNXBFeWZjRS1CUlJtTGl1SzJkYU9sQUYyeXJ3cXFGV3FzT1pmcmwxNS1jcmkyUENzcWdnYmUxODdoN2JjRW4tc2ZUR3d2Qi1zSDhZM21uZw?oc=5",
+   "source": "파이낸셜뉴스",
+   "date": "2026-12-06T13:39:00+09:00",
+   "platforms": [
+    "G마켓"
+   ],
+   "feature": false
+  },
+  {
+   "title": "쿠팡이츠 ‘도착보장’ 전국 확대…1분 늦어도 1000원 쿠폰",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwa1RqYjhfSkNpc3J5T1k0cjhvTUFHRDJ5NmdfXzNRZDhPVE1qcmNvYUFaaTJCM1A5QVFudkJVNXVCVHY0NThzaFluVlJYeWlaaG40M2tudHdrbkltRHpDYlkyVlpva1BkMmZHeGpDbXFVNzBta0HSAWZBVV95cUxNTEhsckdqRGtvVlJsekQ5T29td09nQzg5WDVpSmh0N1N3T2RvRmROV0dBdjZsb1p0X1VEc0Uyc2tQWmJxXzJQOXptNnRqaVdOMVpkUnlVSV8tZmY3eUsyNkIzUjlKOEE?oc=5",
+   "source": "동아일보",
+   "date": "2026-12-06T13:28:22+09:00",
+   "platforms": [
+    "쿠팡",
+    "쿠팡이츠"
+   ],
+   "feature": false
+  },
+  {
+   "title": "GS리테일, 김선우·김물길 작가 협업 아트 라벨 와인 2종 선보여",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVNm9IbHFreGc4RHl6aFoyRWw1dmpuTm1Ia1NmY2FncEFfYzBKcXNJR3hzTHpqeGlCSVFyRzljcndoY1hqelMtdlYzdmVPUnRYMkl4VUJoOWtyQkdMNnhqREFfWlRpSHFLYUNnSXhib9IBb0FVX3lxTFBVNm9IbHFreGc4RHl6aFoyRWw1dmpuTm1Ia1NmY2FncEFfYzBKcXNJR3hzTHpqeGlCSVFyRzljcndoY1hqelMtdlYzdmVPUnRYMkl4VUJoOWtyQkdMNnhqREFfWlRpSHFLYUNnSXhibw?oc=5",
+   "source": "머니투데이",
+   "date": "2026-12-06T13:19:49+09:00",
+   "platforms": [
+    "우리동네GS"
+   ],
+   "feature": true
+  },
+  {
+   "title": "G마켓, '상생페스티벌' 누적 거래액 1조3000억 돌파",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSQjU0c2RXbDYtNFp3aVRONEFxTkdUNktKTnNDOW9rOFFNdnFRYXY5eV9NQUFzMkNXcDlpN2h4X0F1Yk1XZ3VJRGhCV3dDQzJINjRqRmJRYjUxX2t2aXNmT3F0cERiMHZnVVhycTgxbVU?oc=5",
+   "source": "신아일보",
+   "date": "2026-12-06T12:41:25+09:00",
+   "platforms": [
+    "G마켓"
+   ],
+   "feature": false
+  },
+  {
+   "title": "'무신사 무진장 버거' 2주 50만개…스팸·새우깡도 협업",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oMWhUWDB4M2V2bG5NaDFlbU83UG5ZSDVpWTZQWXRmbVY0NGh1b3hrVzN1M3hWZFZ6eE03MGpOZUNrUE9wQl93WWJBRDdQTU5WSFRWTGxuLV9scTJBWk9YYWFIZEdFRjg?oc=5",
+   "source": "자본시장뉴스",
+   "date": "2026-12-06T12:30:00+09:00",
+   "platforms": [
+    "에이블리",
+    "무신사"
+   ],
+   "feature": false
+  },
   {
    "title": "GS리테일 와인25플러스, 김선우·김물길 협업 와인 120병 한정 판매",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XSWp3TDRWWGVLMWdzdVFUbWc4VzZoNkhsR2U2NmtuZ0FFcTN6UThJLUQ0bXV4dDNFNktLcDVqTzVGenpWQndxSUN5NFEyeGk1Nm9sSHFBNHgwUVRoMDhyMEUzbU9DV3hXcW1mQmFYc1lMSWtQ?oc=5",
@@ -54,6 +147,16 @@
    "feature": true
   },
   {
+   "title": "편하게 놀고 먹는 12월을 원한다면?🎄 🍽️ #트리니티항공 #공차 #컬리 #신세계몰 [이 주의 할인 행사]",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15aHNUR3hOWGIya21xMGU2ams4Mm0tMmI4QkdGTE9rQUdYU09vdF9qZjJIbGFOampiSXdoOFNMUnRpOUlPc3Jkc29OS1Q4Uzh5WUlSRTNR?oc=5",
+   "source": "뉴닉",
+   "date": "2026-12-06T12:00:00+09:00",
+   "platforms": [
+    "컬리"
+   ],
+   "feature": false
+  },
+  {
    "title": "\"1분만 늦어도 1천원 보상\"…쿠팡이츠, '도착 보장' 전국 확대",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82S1BmSDFRSjhYeFYwZW8wNmlBSUJwWUtTZXRWWU9IMGFYaWRjbUc4THJQSURDREtXQmtkajVHVVdrTW04ZUtpRG9RUFEwSl8zTkE?oc=5",
    "source": "매일경제 마켓",
@@ -76,6 +179,16 @@
    "feature": false
   },
   {
+   "title": "스타벅스 기프티콘, 가격 인상에 ‘카톡 선물하기’ 랭킹 싹쓸이",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KTGVCQTduektMN29LQjNaMk1ERDItbGx2OW5LT0ticGp1d0pCZ1F2UUZEMl9OLUVjQ1VSeDB0dUpGQnFweDNPUEd5VjU5SS1pdFp3UA?oc=5",
+   "source": "JTBC",
+   "date": "2026-12-06T11:39:57+09:00",
+   "platforms": [
+    "스타벅스"
+   ],
+   "feature": false
+  },
+  {
    "title": "쿠팡이츠, 더 나은 배송 경험 제공..‘도착보장 프로그램’ 전국 확대",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hdV9MMU5YaXgxS1QxQVZKcUlNMWZmQmRVcHB4eTNFaWcydTJ4ZHR0WVNNbmFDQXpiejJGOHlZbTBKX3kyRDNJaU9ORWJJY0hnNEE?oc=5",
    "source": "한국정경신문",
@@ -89,6 +202,16 @@
    "title": "[게시판] 와인25플러스, 한정판 '아트라벨 와인' 2탄 출시",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fLTc1b2VReGVxNXdjQk5TMWlMWnQxdFIyM1ZzV2JPUGJZUDFSX3huX0VIZVpLY01VbFA2TkFEcFZoZ0xOVkhTWVBaamJfTlNkdmpvN2IxSmdjaE3SAWBBVV95cUxOWHprU0V1MEpNa0ZRWnVuNkw5MTUyRHcxNkxLMVdDZHp0VGlOWUlWNFg4QVZSQVA2WWRfVUlKcFRCbDVsdFRSWTUxM3FwaTNPMC01Z3RIQjhEdkFtSGp6Mlc?oc=5",
    "source": "연합뉴스",
+   "date": "2026-12-06T11:33:13+09:00",
+   "platforms": [
+    "우리동네GS"
+   ],
+   "feature": true
+  },
+  {
+   "title": "와인25플러스, 협업 한정판 와인 2탄 출시",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORlhhVVl0MU1qOGdXS3dpQmZxcmpidUZENWd3Zk9lRVAxYm9tSDN2QXFyeUVYaWwxUl9ZUHo1cVJFYUpNMUtKVEFzaVF0TGJvNjZBb1R3UHFmOUs0aG44ZElidGstUE1VU0hreEpqZWsxdU5fUTBBdlNoZnU2S0pzX0dsZ0w3UXN4czRKYWZhWWJWYm5YSUE?oc=5",
+   "source": "데일리바이트(DAILY BYTE)",
    "date": "2026-12-06T11:33:13+09:00",
    "platforms": [
     "우리동네GS"
@@ -147,6 +270,17 @@
    "feature": false
   },
   {
+   "title": "쿠팡이츠, ‘도착보장’ 전국 확대…“1분 늦으면 1000원 쿠폰”",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBwb3g4X2NtdmUwLUJpbmdtMWxYSDU1bTRHV203LU1IekxVZlphS25PXzJ4STRwdVR5MmpNUTNEbzMtbmJoajJMWmEtRllfUG5vX2ZhQw?oc=5",
+   "source": "이투데이",
+   "date": "2026-12-06T11:17:00+09:00",
+   "platforms": [
+    "쿠팡",
+    "쿠팡이츠"
+   ],
+   "feature": false
+  },
+  {
    "title": "쿠팡이츠, '도착보장' 전국 확대…지연 시 최대 5000원 보상",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GcWVZTDR4RnAzQWZmTEFVQ0xxWlVUaDIyY3hGcDNRYzAzUzN6VTFRUDQyNXdVUWdyc3k2TWsyZlVvZ1VaWTRtNmRJbUpFQWJ5ckFCLUpMU18zemtLLWNR?oc=5",
    "source": "뉴스1",
@@ -182,7 +316,8 @@
    "source": "뉴데일리 경제",
    "date": "2026-12-06T11:02:00+09:00",
    "platforms": [
-    "11번가"
+    "11번가",
+    "컬리"
    ],
    "feature": false
   },
@@ -257,12 +392,32 @@
    "feature": false
   },
   {
+   "title": "쿠팡의 찾아가는 건강검진, 8개월 만에 전국 8도 3800여명 지원",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEMEwyeEUxQUlhT0ZQY0NLOXRMTmVHNks3cTVMYjY4cWJ5UGNZNy1NeGYxMENZUUl0TXRJbjZWZEQtNTQyNmlDWUtGOHRyNHRXUkpDOVEza09ldGJkZzJlekJqRXVWNlNtM2tDSg?oc=5",
+   "source": "ER 이코노믹리뷰",
+   "date": "2026-12-06T10:01:16+09:00",
+   "platforms": [
+    "쿠팡"
+   ],
+   "feature": false
+  },
+  {
    "title": "G마켓 상생페스티벌 거래액 1조3000억원 돌파… 올해 최다 참가",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wQzZtY01YemVSM2NEVHhLT0dRZHZBWlQzeElVUnRMeE1sZU8zTHJicmQxdndHeEhtaDdlVzg5NW1nc2FYWWJVZGN1d1k4VnF3NDVlcmZ1MzFVZw?oc=5",
    "source": "브릿지경제",
    "date": "2026-12-06T09:59:00+09:00",
    "platforms": [
     "G마켓"
+   ],
+   "feature": false
+  },
+  {
+   "title": "무신사 남자 '리버시블 아우터' 추천 7",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZWEJYLXZnaDNkTFNZZWNPTGFwZ092WFQ2cDRPV3pfMG0yYnRORlN4elhsNFBmMm1RbW5wVmZnOTBwN2tLUzZ6bW5VNVJkOXJ5eVloTmVvR0owUQ?oc=5",
+   "source": "에스콰이어 코리아",
+   "date": "2026-12-06T09:52:36+09:00",
+   "platforms": [
+    "무신사"
    ],
    "feature": false
   },
@@ -283,6 +438,16 @@
    "date": "2026-12-06T09:48:25+09:00",
    "platforms": [
     "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "G마켓 중소셀러 지원 ‘상생페스티벌’…누적 거래액 1.3조 돌파",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Dc2VfQWx1MUFkMzNOWjRWS2xGejNoRWg5dTlBa1BqVjNoMnI5WFF5T1ZhcVNxd0QybnVkY2hFRTQ1R1QwclZnRk1KU2dDbXJHRDlr0gFTQVVfeXFMT0NzZV9BbHUxQWQzM05aNFZLbEZ6M2hFaDl1OUFrUGpWM2gycjlYUXlPVmFxU3F3RDJudWRjaEVFNDVHVDByVmdGTUpTZ0NtckdEOWs?oc=5",
+   "source": "서울경제",
+   "date": "2026-12-06T09:46:11+09:00",
+   "platforms": [
+    "G마켓"
    ],
    "feature": false
   },
@@ -2612,6 +2777,16 @@
    "date": "2026-12-04T16:29:49+09:00",
    "platforms": [
     "배달의민족"
+   ],
+   "feature": false
+  },
+  {
+   "title": "[더밸류 브리핑] 오늘의 금융계 소식...삼성화재·토스플레이스· 네이버페이",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14bUE4TkU3MkVXRzNISTVfcTlRdmM4MC1xMms1SVBFb3JuRE50ZDhkTkpubWhmcEJIQkloS0tGbFhCeXdZb1dXZnhjcUloaWdFeVNrbA?oc=5",
+   "source": "더밸류뉴스",
+   "date": "2026-12-04T16:27:59+09:00",
+   "platforms": [
+    "오늘의집"
    ],
    "feature": false
   },
@@ -6264,6 +6439,16 @@
     "컬리"
    ],
    "feature": false
+  },
+  {
+   "title": "아이지에이웍스, 11월 앱 현황 공개",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRQTRUaWMtd2Vxbko5MXQtR1dfRmc3ZkhGbFFaYXpLYmV1cUYtbHZsLU9DQ29IY2sybXRmdHVQcVhRdTE2Wlk4d3ZkS1VXWXA0NXFYNlcxeWJLdW9FcE1PRENwTDJpUjdGUlB3?oc=5",
+   "source": "한스경제",
+   "date": "2026-12-03T16:50:58+09:00",
+   "platforms": [
+    "오늘의집"
+   ],
+   "feature": true
   },
   {
    "title": "스타벅스, 티 라떼 메뉴 확대… 차이 재출시·살구 티 라떼 신규 출시",
@@ -10185,6 +10370,16 @@
     "올리브영"
    ],
    "feature": true
+  },
+  {
+   "title": "\"교촌치킨 최대 9천원 할인\" 요기요, 단독 프로모션",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82a2NYZjJESXEtY3lTdmFXSkdNMXNKQk5GVWFReGpBNHE2d3N2ZE1ybE1vMTd6QkFjUTQ0ZHo0UGg4emdvS0g4UnptNGVUcXBMMm5kT1BTd1FZTGxrLTVQYzVfMzFPbmw5dWMw?oc=5",
+   "source": "https://www.catchnews.kr/",
+   "date": "2026-12-02T17:00:00+09:00",
+   "platforms": [
+    "요기요"
+   ],
+   "feature": false
   },
   {
    "title": "무신사, 日 도쿄서 '역대 최대 규모' 팝업 연다",
@@ -15835,6 +16030,16 @@
    "date": "2026-12-01T11:03:40+09:00",
    "platforms": [
     "컬리"
+   ],
+   "feature": false
+  },
+  {
+   "title": "[제약 인사이트] 동국제약, ‘2026 올리브영 어워즈’ 트렌드·글로벌 부문 선정...外",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5kZXBTTVRkdWI3bXNRcVFDV0hYOFVHUkxjRm16U0JzWlhIbWNySmxTcWNtLVZORExPVXlxR2tjVGp5cHdST3FFeUJTcHJ1dDE0WHREaUFkcTZMb29mZDlaY2QwWTRPWEhMdFdZb0piOA?oc=5",
+   "source": "데일리e뉴스",
+   "date": "2026-12-01T11:03:12+09:00",
+   "platforms": [
+    "올리브영"
    ],
    "feature": false
   },
