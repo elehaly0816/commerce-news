@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:28:14.149534+09:00",
+ "updated": "2026-12-10T05:56:18.424882+09:00",
  "platforms": [
   "쿠팡",
   "당근",
@@ -24,6 +24,26 @@
  ],
  "items": [
   {
+   "title": "[오늘의 주요일정] 충북·세종(10일, 목)",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWQUttdXVwdXNYSGVydXZuSlRWS1NkOVFHNkZ0VG1Oc3kzZHB0NDdudTJodmUtbG5rbkg1T1ZaWk1tYlBOTkNOcW1LZkxSTm92dUJkVlZYZEk5M1hlUlhz?oc=5",
+   "source": "뉴스1",
+   "date": "2026-12-10T05:00:00+09:00",
+   "platforms": [
+    "오늘의집"
+   ],
+   "feature": false
+  },
+  {
+   "title": "스타벅스 해외사업 CEO, 보통주 24만4,788달러어치 매도",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aTTlqVlBEcDBUZ2h1WnktZ1JIQW1wc3NwUGtnT2dYYVFkQWdpeEVKZHR2VnlOSDdmM0pCb29uZmFlT0dDVXc0cmNsVE9JeWlMblg2SU04cU04QXR3Mlg1Q0RwSTN0Q0FYVDhMeXhsNU5JMXp1c1FsYjBZSQ?oc=5",
+   "source": "Investing.com 한국어",
+   "date": "2026-12-10T02:01:00+09:00",
+   "platforms": [
+    "스타벅스"
+   ],
+   "feature": false
+  },
+  {
    "title": "사라지는 스타벅스 광화문점",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ndnJxMDJYQTU4OFR5Q0h5TGdtcHYyR1pBWHZfbnduV1lsbW9GMllTZmJRbW5rRnJlX1NoZTJPLVpGMWRvMC1YWlNsMW8zWkhRUHdQUDlWbG1qV2xadC1rNGlsWTFwWDVrRUFEeHB1RQ?oc=5",
    "source": "서울신문",
@@ -40,6 +60,37 @@
    "date": "2026-12-10T00:31:41+09:00",
    "platforms": [
     "무신사"
+   ],
+   "feature": false
+  },
+  {
+   "title": "“입점 방해” vs “일방 주장”… 무신사-올리브영 충돌",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sRWJaUEtMVmFoVlNVRU5EaTIxNVhhQ2MxS2l0UU12RDNJUGxwTmU1UUpKMlZVcTJTTlR6R1F2bTZKaG50VFJUX3VxeXYzM3VUZHBDaW9idlVnWURKaWVZeXhjNjNUODZ3aWgwbkFFbXI2WUJmdWfSAWZBVV95cUxPOEVHanFrT2kwdjlRRU0zazJ1WGJjVGRjcXdHREpUeW1xNy1zemNpa2NsZGtoV0pEX20tZUo4bHpndzE4SC1WYXhMeHB3c0hvSlJTUF83TjF0M19LV0Y5c1FCRnBIbnc?oc=5",
+   "source": "동아일보",
+   "date": "2026-12-10T00:30:00+09:00",
+   "platforms": [
+    "올리브영",
+    "무신사"
+   ],
+   "feature": false
+  },
+  {
+   "title": "靑 “한준호, 장관 임명되면 리더십 발휘할 분…대통령이 역량 높이 사”",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tdElhOUw4SjhBNkxudERiX0Y3bERES2NpU2VTSUpNLTRieWl5ZmpRdWlUMEVFaGszQWZxeHJNQVZSaDI1X1V4Q3J4Y3g2UjJ5?oc=5",
+   "source": "문화일보",
+   "date": "2026-12-10T00:23:54+09:00",
+   "platforms": [
+    "Temu"
+   ],
+   "feature": false
+  },
+  {
+   "title": "[속보]철도노조 총파업 유보…노사 교섭 타결",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9IMmFRNFNyaVlwdHk2WUQ3TG53RjdOQ01KQjBaZUpCenNaQW4xVGEtT2w4a3JwX25SZVFFR2l5V2VRc0NKRHNLWG11a3JWLUEx?oc=5",
+   "source": "문화일보",
+   "date": "2026-12-10T00:09:07+09:00",
+   "platforms": [
+    "Temu"
    ],
    "feature": false
   },
@@ -79,7 +130,8 @@
    "source": "천지일보",
    "date": "2026-12-09T23:17:14+09:00",
    "platforms": [
-    "무신사"
+    "무신사",
+    "올리브영"
    ],
    "feature": false
   },
@@ -130,6 +182,16 @@
    "date": "2026-12-09T21:37:54+09:00",
    "platforms": [
     "AliExpress"
+   ],
+   "feature": false
+  },
+  {
+   "title": "컬리, ‘홈 간식’ 수요 확산에 겨울 간식 판매 급증…호떡 거래액 168%↑",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xcHhkMXpKUG1FcmNkZV9LTWpsMU1qSTlEVlh1ZlN6ZzZDZERpSEduQl9GUXNZN3p2M0dtQkdyRThsUEJ3LS1xYkNxWVk3ZzZ5TlhQSnh3Nkk2eVZFYlVQdV9hYjZHcndXb00zNGZpY9IBc0FVX3lxTE9kOTdETl9ndHdPM0lmTW5BeHBvN3pvOE9kVHhtQjZDZjJtUFZoLXlHR2RheHdtUVBIN2JtblUweDZGT1Q0ZURESUk5eW1Eai1oU0xkWWIzekl4UXRVeDVvU1dMX2RYZTVOREdzVWtwZUdNTmc?oc=5",
+   "source": "데일리포스트",
+   "date": "2026-12-09T21:33:39+09:00",
+   "platforms": [
+    "컬리"
    ],
    "feature": false
   },
@@ -190,6 +252,16 @@
    "date": "2026-12-09T19:48:27+09:00",
    "platforms": [
     "요기요"
+   ],
+   "feature": false
+  },
+  {
+   "title": "스타벅스 광화문점 10일 오후 5시 문 닫는다…개점 24년 만",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1UTNQMUZuY1NkZ3A0Wm15bzNqLTVxaTE4Znc3eERISm5KM2ZaMHBranJJdmlQWHVDcHRyUk4xN2NvT0l0alJmMFM1NFF0cE5uTHdfUmh6QURIRUFnMjdtWlhBYVFkUQ?oc=5",
+   "source": "제민일보",
+   "date": "2026-12-09T19:32:11+09:00",
+   "platforms": [
+    "스타벅스"
    ],
    "feature": false
   },
@@ -322,7 +394,8 @@
    "source": "경인방송 뉴스",
    "date": "2026-12-09T18:35:14+09:00",
    "platforms": [
-    "올리브영"
+    "올리브영",
+    "무신사"
    ],
    "feature": false
   },
@@ -455,6 +528,16 @@
    "date": "2026-12-09T18:06:00+09:00",
    "platforms": [
     "스타벅스"
+   ],
+   "feature": false
+  },
+  {
+   "title": "요기요·동반성장위원회, 배달 플랫폼 상생 협약… 소상공인 경영 부담 완화",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10QV9zYkZCZHF2VnNSZHBvTHMxWlRlTk5BQm50d1VaektPY1R4T2JFNzUtYzJ2bHZyN0NOOUxUQ05PeXM2aVAweTNKY2hDdDNja2lwZGdsQlcwb29Ca2psSEQteFNRd3B2OHhya3RPONIBc0FVX3lxTE1paU1vYk5hTm5KUHkwV3BSTThVSlRzeV9wWUg0WUNrVmVTQnY3MUNQdUFkbVEwQ3ROd2xTdUp6ZTFWN2dYZm9WdXgyYlZIU3NxN240NGZDcWxIeWdzb0ZKREFiQzg4a3hJMUtDWFNLWHdrN0k?oc=5",
+   "source": "여성신문",
+   "date": "2026-12-09T18:04:16+09:00",
+   "platforms": [
+    "요기요"
    ],
    "feature": false
   },
@@ -1122,6 +1205,16 @@
    "feature": false
   },
   {
+   "title": "컬리, 11월 중순 호떡 거래액 전년 比 168%↑",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aMmlrd2JyMWpUbFgyRUZ6aWxYUFpnT1Z6LTQzc2RURU5ZaVBJNlFoR20wWXY5eFJBZHRMclRNcV9yWE9NbkZ4bWxWU3c2YU5yVVdsczJ2T0t0SDYwS3VqTWFoeENrM1pWMlVOeDNpZFg?oc=5",
+   "source": "투데이코리아",
+   "date": "2026-12-09T16:41:19+09:00",
+   "platforms": [
+    "컬리"
+   ],
+   "feature": false
+  },
+  {
    "title": "멤버십 해지했더니 쿠폰으로 환불…방미통위, 中알리에 과징금 13억원",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wY09YWE1sa2FESDhQODE3aV9HOGV5bVpiV1ZST2NfbVBLMDlhMGJfNjY2MGpLaHlXdUREX3lvak5HZVdteFB1MEVKSkRfTWt2dkVoVW5XSlZMWnd5dElLZ1g5NHM?oc=5",
    "source": "디지털데일리",
@@ -1579,6 +1672,16 @@
    "date": "2026-12-09T15:10:43+09:00",
    "platforms": [
     "오늘의집"
+   ],
+   "feature": false
+  },
+  {
+   "title": "스타벅스 노조 \"구자욱 308억 주고 노동자엔 탱크데이 줘\" 정용진 비난",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5SZzJrX0ZhQlgwQTZGVGplN1Z4cVk0M0tOeW1Mcm13elBMT3owU3pydTJuMDNRaXJtWXljRjBDZXRSNU0?oc=5",
+   "source": "브레이크뉴스",
+   "date": "2026-12-09T15:03:00+09:00",
+   "platforms": [
+    "스타벅스"
    ],
    "feature": false
   },
@@ -2571,6 +2674,16 @@
    "feature": false
   },
   {
+   "title": "우아한형제들, 배민방학도시락으로 따뜻한 겨울 나기",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2OTlyak84TUNnTjdrNTY3V01laHhDaWZnS21KcTVSMkU3b3FZOS12ZGhsS3NPdHJZekcxZ3MzempjclJRTEl6bkhIOVpINW1STEUzUE5tSkhFaTE4ZzREWF9vWS05S1AxdXFv?oc=5",
+   "source": "내외경제TV",
+   "date": "2026-12-09T12:27:30+09:00",
+   "platforms": [
+    "배달의민족"
+   ],
+   "feature": false
+  },
+  {
    "title": "광화문 24년 지킨 ‘초기 스타벅스’ 퇴장… 광화문점, 10일 마지막 영업",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb2JWbjZ4Y2NQejhrTnZ0VlpzQ0xaX3ktR2hhbXBHdE5Lb045MWtqZkZzVXdlbDY5ZUJLY0xid0EwQWFvT0w0dVg5Q0ZCejJLaHpRcTNsU1lJUUFlWDlSNEktX1hXd0t2dWFnV3B5SzA2SUY5MnIxR1lPUWlkU05GdkU0VlQzQkZFWVBHTGdTNWtOT0E?oc=5",
    "source": "국제신문",
@@ -3239,6 +3352,16 @@
    "platforms": [
     "올리브영",
     "무신사"
+   ],
+   "feature": false
+  },
+  {
+   "title": "배민, '배민방학도시락' 겨울 모금 캠페인 진행",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPUjZrd2xfS0J2emhxYUxBZVRmc1BHSngxdEkzMGpRRDlocnVoMzhPVkhSTmU4NWx6bjIySTN2aHNJUTNJcjRTbXMyeG5OVE1ja1BFeHFrSFlGaHJqc296YUJhOF9sOVdaVzJkSGZCd2VjU25ZNkw1djhCWXFpTWNrczRUZTZzblh0RTdtVTI1a0sxbVlwdnE4eDVCMHFLX29TME80UTM4OXJtX2JpaGU2My1uS2djem8ybGFDaDBLYzN4VHlYeEwxNlRoYnRMWjF0YVlCVlM3WV9zSnJQaU5oUTFOak5PY2tVQkEtQzFwb1l1cmJEc1RJX1h5MlBOSnR0Zm1XbThEeGdtOUlFZjc0V2pFQkVCMWo4Q2VnZUlKUFB2SWM?oc=5",
+   "source": "데일리안",
+   "date": "2026-12-09T10:45:00+09:00",
+   "platforms": [
+    "배달의민족"
    ],
    "feature": false
   },
@@ -5462,6 +5585,16 @@
    "feature": false
   },
   {
+   "title": "G마켓, 겨울 과자 세트 ‘G 막힌 윈터박스’ 단독 출시",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51NFV3S2FseFM0S1R3MHFhVkpOOW51d0R5eUNSWjZ5a1RVSnNoRjVQOHdibXY3b01ReXBFa2NDNGVPU185SXJCOUFUbEMtbEh3MVpvRy1rRDdxSHhCWlkxNVNuNUlRYjlhYnUzX01Ma3NpTGo2?oc=5",
+   "source": "글로벌뉴스통신GNA",
+   "date": "2026-12-08T15:56:48+09:00",
+   "platforms": [
+    "G마켓"
+   ],
+   "feature": true
+  },
+  {
    "title": "[똑똑한유통] G마켓, SK스토아, 쿠팡, 롯데면세점, 신세계백화점, 쿠팡풀필먼트서비스",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14Ni1JbEZKZ18xMEtpcFNNZjFTcldxTTVSLW9sRlBvcHlDS0ZXQ2JTUDZqZlZMbm9ncl9WbC1ZZXJxRE9EZ0VieTJYanYxRnFhQ3JXem5rVG9sY2M?oc=5",
    "source": "에너지경제신문",
@@ -5616,6 +5749,16 @@
   {
    "title": "쿠팡 착한상점, 180여 개사 참여 전국 소상공인 기획전… 18일까지",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EN0N1ZUlKaERzVEpSZG9xM1p2NGNGSGlpekw4dlZxWjdNd0toRHZra1ZoS2tXcGZhMkVOUmpKZjBIR25SYXJTd1NVYV9Odjgtbm5HYTJFaU9PRDVSVlNHbUJ1U3RRV0dJT042aEc2NTJIYXBaTXRxUWJ1MnNnOU3SAYQBQVVfeXFMTmpjSDVvcFUtNTZJbWxvdHJ5S0dGdTlmNlMxaV9tY2xGTHU4UHA4VzlIWGIxbUt2ZExWQWZ6QXVHQXIyZTZUN3RlZ2lLa1lCYUhMYUZGeEM2bl9tRXhSaGZVNjktTk9OMElIdi1OM1I3NlF1bG81YmswemY5YThMZkt2dkxo?oc=5",
+   "source": "테크수다",
+   "date": "2026-12-08T15:07:00+09:00",
+   "platforms": [
+    "쿠팡"
+   ],
+   "feature": false
+  },
+  {
+   "title": "쿠팡, 하반기 마지막 대규모 패션 기획전 '쿠팡 패션 세일' 진행",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tUTRxcXlOUXlVTG03WFNUZTBOV0R1VFV6WXBFUkYzc21SdW1HeF9OaTBzNklLdWdEZWNKWE4yM2JieHhpLWVab0VlSktUVENBd2RXMkxmOHI5UXQzdXUwLXJTRFBUR2ZuR1HSAW9BVV95cUxNZDI3cERvMnA0YkhTM0ZsdFg3WXU0V3JJN0ZRTWVZYW1vakd5RGY5am1yNk4zNmtqRV9LNmZiTVdCZVBmZ182al9EV2k0UlVHWWpvRTRmblRXemRsUzhIdkpVOG5tUGRKZE5kRjQ0UVU?oc=5",
    "source": "테크수다",
    "date": "2026-12-08T15:07:00+09:00",
    "platforms": [
@@ -6006,6 +6149,16 @@
    "feature": false
   },
   {
+   "title": "[뉴스워커_G마켓] 과자 상자에 100만원 여행상품권이?…‘G 막힌 윈터박스’ 5000개 한정 판매",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aRHBJYlNUM3pYQVZxUHRMQTI4UkE1M2xJMGxKVHlxT0JITUQyWDlxd0JlTGU3Y1pwaWRHelZIWkJfUTh1bGJTbUNJUW5pWlNBWEtjS3EwQ2U5NVRZMW8wbGo3ZEx2enAyaFZ5dXhqLUnSAXRBVV95cUxNUkdLekJoVkdyMGNJVnVIVnpwcjRERS13cFJ6THVSVS1ncjN0QVdybWFnbkFpOXJDX0NvZTc0djV0TjRyQTVZWmJDLTBlaDUwY2IxUG9jR2Q1UjhYQ1laYnNuc1FSUHNHM0hOR1p2aVRSZFhYcw?oc=5",
+   "source": "뉴스워커",
+   "date": "2026-12-08T11:43:17+09:00",
+   "platforms": [
+    "G마켓"
+   ],
+   "feature": false
+  },
+  {
    "title": "스마트핀, 스타벅스 e카드 매입 사전 확인 기준 정비 및 비대면 거래 절차 고도화",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1wb0Q3T1BVUDF4NUhWS2Q5NVRfUUpYMFBDbXM5Rl80bmR4d2NtOGJxV1NMT3VoaUpXelNoNHNhcWlPZ3BZNkd4Yzc1MHhDQ3c?oc=5",
    "source": "CCBS뉴스",
@@ -6345,6 +6498,16 @@
     "다이소몰",
     "지그재그",
     "에이블리"
+   ],
+   "feature": false
+  },
+  {
+   "title": "배달의민족, 외식업 파트너 커뮤니티 ‘배민프렌즈의 밤’ 개최",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNeXlyWkZSSmtsNGQxUlZ4X2NJcWpMcW0tMHloSXVTMl9lbDVzQ1ppZmFWX2xxM0h4ZWE0RWs5cENnaFFKZnlYUkc0WF93c0FoWlBxeEtQcW1SdkxvcWhLREF4b0hPeVo3S0hWbWdCNDk0OHBobmt1ZlZKQ0FLM3NZcDl4STlZcURDRm9lUlJtcDc1OC0zMFlJTktJT0VBVzlMdmJrZXMxTXBZZVFpVGNDSnJ4V2lXU2xvQk90TmtDWW9HQTVldFBSaWdBZTN0RkVuMkQwM0hCSDBIbjgtb0M3eWdzMUh1MUZ2dlBocXZVTzd0MUk5OFo4a3o4UzBPbEF4OUhmV3FLWGlXQk5PcldjaHNYSDBlNUJoTmM3YXRnRU10X1E?oc=5",
+   "source": "데일리안",
+   "date": "2026-12-08T10:30:00+09:00",
+   "platforms": [
+    "배달의민족"
    ],
    "feature": false
   },
@@ -6791,6 +6954,16 @@
    "feature": false
   },
   {
+   "title": "G마켓, 해태제과 신상 5종 담은 ‘G 막힌 윈터박스’ 단독 출시",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LQ1dxc2t3WjdteGRoYlRIbU95eTM3UGMxZWRyeDQ0clhHNDVxSHNXY2Y5Z0lwV1ByMmxBcWJLbE92UEpiYll0dnpVYVFaQ01CeHNBWW5QZ2lTLWg5WHBPYTItTG8?oc=5",
+   "source": "인더뉴스",
+   "date": "2026-12-08T09:16:11+09:00",
+   "platforms": [
+    "G마켓"
+   ],
+   "feature": true
+  },
+  {
    "title": "코웨이 월 1만원 렌탈·SK매직 경품 응모…아모레몰, 다이소몰 연말 쇼핑 혜택 집중",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9EeUN3THBLRS1jSDNJOEJvU0J3M3RwdWNjaXA1U29nVmJQZTAzTUNzeUtzdk1KSHdIZmU3TDZHMDh1SzFrZG9DT090S3lsNGU0bi1yM3FRUmU5WmNmNFVHRkJfb1h6WHpu?oc=5",
    "source": "데일리팝",
@@ -7173,6 +7346,16 @@
     "올리브영"
    ],
    "feature": false
+  },
+  {
+   "title": "G마켓, ‘G막힌 윈터박스’ 출시...\"과자 먹고 겨울여행\"",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wcUM5UXJ6OE5iWG1oMHhPY1p1amhveHBoTGZnbU16TVFDakNtT3UtTjhCYmg0UWl2UVJoWVpZalFiX3FQek54TzBBVXVrNjY2N1BNVWc3WmVUUTFxMTdKd0IzQnBCdw?oc=5",
+   "source": "싱글리스트",
+   "date": "2026-12-08T07:18:20+09:00",
+   "platforms": [
+    "G마켓"
+   ],
+   "feature": true
   },
   {
    "title": "구직자가 가고 싶은 기업 5년 새 달라졌다…IT 플랫폼 독주 깨고 반도체·K뷰티 부상",
@@ -9456,6 +9639,16 @@
    "feature": false
   },
   {
+   "title": "다이소몰, 올해 구매 리뷰 992만건…지난해보다 8배 늘었다",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iSFRWRkpVT2s2UFVzdTZvLTFKa3B1al83emtTMHA4eU9GZ1phR1BKQW1KVHVlaGl0ZVNlVWN2MjB1S2hVS3hDbWRoRFRncjMyWThKM1hlNk5uSElacnFXUE02aEpFLWhmSl9kLTMxa0xhQQ?oc=5",
+   "source": "인더스트리뉴스",
+   "date": "2026-12-07T10:34:03+09:00",
+   "platforms": [
+    "다이소몰"
+   ],
+   "feature": false
+  },
+  {
    "title": "무신사 보이그룹 '롱샷'과 화보 공개, 국내외 채널에서 겨울 상품 소개",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5acVZwcFBZd0E1RGRUU2xiNUtPb1hWenlJY1JXWHozYVFwWlQ0RG9pQ0tlVXVLbWI1dVhiSzJsRGFteTM0T1NTUGFfRUdnNGxBQ2ozZmtvMzJ3VDY1S2FFRXFFUFk1OEx5ZDF0MjkwMElyQzg?oc=5",
    "source": "비즈니스포스트",
@@ -11610,6 +11803,16 @@
     "쿠팡이츠"
    ],
    "feature": false
+  },
+  {
+   "title": "GS리테일 한정판 아트 와인 출시…총 120병 예약 판매",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1VWDFVTkxqak5sTlZjLWlnS0VsUUxwOTdIMXVFbmQtWXZnS2JUSlU1V1RsZkdhUFoyaDh2cWplQ0xKUndubXV4RkVLWQ?oc=5",
+   "source": "재경일보",
+   "date": "2026-12-06T12:08:22+09:00",
+   "platforms": [
+    "우리동네GS"
+   ],
+   "feature": true
   },
   {
    "title": "G마켓, 중소셀러 지원 온라인박람회 누적거래액 1조원 돌파",
@@ -30148,206 +30351,6 @@
     "11번가",
     "컬리",
     "요기요"
-   ],
-   "feature": false
-  },
-  {
-   "title": "[이커머스 톺아보기⑤]지마켓, K-뷰티로 차별화 집중...글로벌 확장 '투트랙' 가동",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFWXIxYTA4S2FJNlB0aklxRFdCOU5EbktwZ25nYVFKTmU4cnliVjNLVGNsUFdhallCMzNCc3pJaUJyR2ZJUkpUUzJfeDY3dXB4b0lqSkVNTm5aUFR4dm5vU0RXZHdfSzZNS2FKbmR2UXZrQThkeW1rYTFxZHA?oc=5",
-   "source": "빅데이터뉴스",
-   "date": "2026-12-01T09:00:00+09:00",
-   "platforms": [
-    "G마켓"
-   ],
-   "feature": false
-  },
-  {
-   "title": "오늘의집, 선물하기 기능 업그레이드…연말 선물 수요 공략",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1IOEpmQTVMTEdKVnUtS2IyZkpacGdkbnFwUFlRQ0Y3VTdHbW9hTmFyM1ZNMWdOTW1TbE9qTzVTdlpNclgxeVdBU0lkdnp0dnU5M2ZaLVo0YXRoeFUwZExtUHZEX0ZZTkhBLW0tVGp30gFuQVVfeXFMTUg4SmZBNUxMR0pWdS1LYjJmSlpwZ2RucXBQWVFDRjdVN0dtb2FOYXIzVk0xZ05NbVNsT2pPNVN2Wk1yWDF5V0FTSWR2enR2dTkzZlotWjRhdGh4VTBkTG1QdkRfRllOSEEtbS1Uanc?oc=5",
-   "source": "뉴스드림",
-   "date": "2026-12-01T08:59:50+09:00",
-   "platforms": [
-    "오늘의집"
-   ],
-   "feature": true
-  },
-  {
-   "title": "스타벅스 ‘마이 스타 커피’ 참여 늘었다…월요일 커피 주문 78% 증가",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE55NHVxQThUcmM1ZW5tUTJyT3kzNW5VTmhlRlRkZ2lLaE1faWxOeDJMaUJxSHFhS2RiNFdSTVhPTlU1S1NRZjlnY0FKc05lNDdid3FXVV9obGJTTHMtSDQ2aTctZndhdw?oc=5",
-   "source": "PRESS9",
-   "date": "2026-12-01T08:59:33+09:00",
-   "platforms": [
-    "스타벅스"
-   ],
-   "feature": false
-  },
-  {
-   "title": "동국제약 ‘멜라셋’·‘마데카 크림’, 올리브영 어워즈 선정",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52RXotbWNVSFNuQVpRQ05JeDJZSFZLMkpCbHdNSk9jN1Y2R1EtSHZRSnBRc3BmVzlQODV2YzBUeUQtUEo3NWc4TTRBM1dMY3VNUERpczVyN0NmRWM5a1A3Sm40djBGYkhEYmc?oc=5",
-   "source": "THE K BEAUTY SCIENCE",
-   "date": "2026-12-01T08:59:14+09:00",
-   "platforms": [
-    "올리브영"
-   ],
-   "feature": false
-  },
-  {
-   "title": "배민, 크리스마스 케이크 79종 사전예약…\"원하는 날짜에 매장 픽업\"",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zdnJwVHFfVGtZUndDNll3cmJhbnMtM1dzRFlOZmpDQ3VlbGp4WEdNcE5XcGNqZjNnSXJDOXp1RG1fSDJzR2lMOUxtazZuZ3REYVBZ?oc=5",
-   "source": "네이트",
-   "date": "2026-12-01T08:59:00+09:00",
-   "platforms": [
-    "배달의민족"
-   ],
-   "feature": false
-  },
-  {
-   "title": "요기요, 신규 멤버십 '요기패스 Plus' 출시…생활 전반으로 혜택 확대",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lOExZbWRNT0VCaDI4RmVDVHpHUklNNWJrSEdLdFcyUTNNR293VXRPdlVXaG95bVFkWm1LbVFKQ0JKRmlPQ3VKTjU2NkNsbzdieVBlbjR3U2dQMms3RzJn?oc=5",
-   "source": "뉴스1",
-   "date": "2026-12-01T08:57:14+09:00",
-   "platforms": [
-    "요기요"
-   ],
-   "feature": true
-  },
-  {
-   "title": "올리브영 부진에 40% 넘게 떨어진 CJ…키움證 “저가 매수 고려할 시점”",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnhYeTE5ZlJwUEZjX2RTTFhJcFRZODJKX3hlM3ZCVXQ1QnVZYWlQQ1loaU9oVW9PdHFIbENsbW9NeWcxX1BpUFkxckY4b3VNdU5qTFd3bTNQREZ0RFpjcXVIWW1iQTg2TnlMbENKWThGTFhubTVxUE95MVpwY2o0LUF4dngtQjAx0gGcAUFVX3lxTFBMY0lkVEp5T2ZuSXVWNHFzT0djeWVhS2ZzUFRKdDVJS2dXNVMzNGhDWDdwQzB1OU9jcTlMMElqSHA5ellXcHFzNUlrcXVJSUhyQ1QxeDNRNTJlMzAtMXdhSEVvT0dUcW5lU0VxdzNNTGNuSnJOekxtSVJxX3RHV3dXbklQMTNNYnZVVGMyUk9kd2stYjJ2ZzZZeXdaNQ?oc=5",
-   "source": "Chosunbiz",
-   "date": "2026-12-01T08:56:00+09:00",
-   "platforms": [
-    "올리브영"
-   ],
-   "feature": false
-  },
-  {
-   "title": "K뷰티 수출 신기록…올리브영+에이피알 매출 '10조' 눈앞",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4aVUzdFNYcEZzRGNzWlBWTEh2Sk9XRFZSdFEtUE94eklReTlBTGN0MmtrbXZPblZyS2dlUjBLYnRKS0FXY0tZdy1LQmF2cV9PdTlpRk1ZVFpES1pQRTJhMg?oc=5",
-   "source": "아시아경제",
-   "date": "2026-12-01T08:54:22+09:00",
-   "platforms": [
-    "올리브영"
-   ],
-   "feature": false
-  },
-  {
-   "title": "월 2900원에 배달·놀이공원·숙박 혜택…요기요, 신규 멤버십 출시",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9uVklWXzR0V0tQSW9KLUdOWWI2NzJxR2hxUEhjeVRMMVFmYVIwdDhvZUpNdFZIQnBEX296NjdKMDYzSjNpREwtTW9xc1VrUQ?oc=5",
-   "source": "전자신문",
-   "date": "2026-12-01T08:53:53+09:00",
-   "platforms": [
-    "요기요"
-   ],
-   "feature": true
-  },
-  {
-   "title": "쿠팡, 20일까지 '메가뷰티쇼' 할인전…71개 뷰티 브랜드 참여",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tOFlwWlZBMHlHNkZsVHlucHlPdXRqQ1J5M1hTazRXOG1wQXpEM0c0Mzd3YVFUbHVHT1hFSnFZRFRSZDZpNmVTcm44Y29JNFliS0E?oc=5",
-   "source": "매일경제 마켓",
-   "date": "2026-12-01T08:53:34+09:00",
-   "platforms": [
-    "쿠팡"
-   ],
-   "feature": false
-  },
-  {
-   "title": "스타벅스, '마이 스타 커피' 캠페인 공개...\"나눔의 선순환\"",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9yQzNTSnpodWxST1BURmxTUjk2NmRURTdFMUVLNHhHQW1nVjZVVHBxWHI4NW5aaE1BQWdqTkxwTV9NQllRQXlZakotMURYaWw5UnFNekQ1STJPbUdhd0dNVlpaSFVoUQ?oc=5",
-   "source": "싱글리스트",
-   "date": "2026-12-01T08:51:53+09:00",
-   "platforms": [
-    "스타벅스"
-   ],
-   "feature": true
-  },
-  {
-   "title": "동국제약, '2026 올리브영 어워즈' 트렌드·글로벌 부문 선정",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1STUdKREhtMWJOc3piWHQxNk9QSS1LLU9HaEp4bDVJWnBZZVJmMUNOTXg0OWhMVm1GblRmWnNyWXM5a3ZheHJFNnZCXzNvR1hvTDlRaXplTUpYSnlFRGpaekVteEEybDl0?oc=5",
-   "source": "한국NGO신문",
-   "date": "2026-12-01T08:50:52+09:00",
-   "platforms": [
-    "올리브영"
-   ],
-   "feature": false
-  },
-  {
-   "title": "무신사 스탠다드, '힛탠다드' 기능 강화…겨울 이너웨어 시장 공략",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vTE1FNXpQenJvOTBvd2FQeWhNMlU0OVI5czA0M2YxdG11SXZJakZ5el9WYUFvVVNxc3VScFRXeW5RRUhGUDUzeTQ3ekU4QzE1SkxNOEROZEU0WmRDdUlDWNIBeEFVX3lxTE0xS2RFV2xwelBybXBOUm5XZUFKLXN6Z2l1YW5VWHBxeEFsc2FvS0o5MGpmT0VWNzZfdEJ4RU1GMklTX1ZrYlA3c2ZSWUtFZnY1M0pLZExJSHVfU0ZOV2dJMFdsZEIwNEsyM0NGZ0pNZ185UjlNZ01sMQ?oc=5",
-   "source": "뉴시스",
-   "date": "2026-12-01T08:47:11+09:00",
-   "platforms": [
-    "무신사"
-   ],
-   "feature": true
-  },
-  {
-   "title": "올리브영, 뷰티 꿈꾸는 청년 지원 확대…‘마이 퍼스트 미라클’ 2기 출범",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pM2FkbDJ3QTFzMnNzSTVTVXVMWFRlMGlFdlVMSFh6VTZlT2N1Y05RTG1uRkc4Y0ZkMHdHV21DczFiS3RNbUU2dXpYakNuVXpRT055YnVB?oc=5",
-   "source": "헤럴드경제",
-   "date": "2026-12-01T08:46:23+09:00",
-   "platforms": [
-    "올리브영"
-   ],
-   "feature": false
-  },
-  {
-   "title": "스타벅스, 고객 참여 캠페인 '마이 스타 커피' 영상 순차 공개",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPMTcyNzRUM2hMNEsyMmFLRGctMHBqZGxIY2VacDM5OFVITDk3WFJzUDE2RXExUEJrUVZmSVBwUXkzU2dmeElJTHhqVjNYZmIyTkZva2dGOVBNTFdpTkZV?oc=5",
-   "source": "뉴스1",
-   "date": "2026-12-01T08:44:31+09:00",
-   "platforms": [
-    "스타벅스"
-   ],
-   "feature": true
-  },
-  {
-   "title": "요기요, 신규 멤버십 '요기패스 Plus' 출시 구독 혜택 확대",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lZ1ZScTRoRF9LMHBCdkJaLTlOeUVGcHk4YXpzZGhSSzI3S0JiTDNmXzhfZ2JLYjFxRmVRNnh6Z3FrMUU4dWd6ME5LTlQ2YUluY2t6MVZnaS14dVdOcUJsOEx2QlotLS1IbElVNjh3?oc=5",
-   "source": "뉴스후플러스",
-   "date": "2026-12-01T08:43:55+09:00",
-   "platforms": [
-    "요기요"
-   ],
-   "feature": true
-  },
-  {
-   "title": "CJ, 올리브영 실적 부진으로 주가 조정...\"저가매수\"",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RbzNiajI5NlI5eExqakxuNHp2QzliblJOVmN3THJ2OE9BOGJNclBPTFVZZ3lPUVRRUndHY2ktNU5WV1ZJc0lSRmMtanE4dUM0dVlMYlpPXzBMcGZWUUFCalFqLS1lVng5WGQyMg?oc=5",
-   "source": "메디컬투데이",
-   "date": "2026-12-01T08:41:54+09:00",
-   "platforms": [
-    "올리브영"
-   ],
-   "feature": false
-  },
-  {
-   "title": "11번가, ‘월간 십일절’ 특가 행사",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TZWZiZlYtbE1wcnlKZERIVl8yX2haNjlNWmhQWmpBcEVmWmFYMjNkR1E5NlpRcTVLbHpoMWhGdk9nQUdwUnRScWVwRVJXMmY0Wi1ZOGRZcmRZUGIteXo4cDBKSTFJTG9PWEc2Vg?oc=5",
-   "source": "뉴스웰",
-   "date": "2026-12-01T08:41:32+09:00",
-   "platforms": [
-    "11번가"
-   ],
-   "feature": false
-  },
-  {
-   "title": "11번가 '월간 십일절' 연다…패션·뷰티부터 겨울상품 최대 83% 할인",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sY3pQOGFSZTY1WWpYVWE2cXh1Yk1sXzlEVG4wTV93OGhMZkJ2dWpfdzJXdEp6OU82V0lCSzY0TjhzMFJOY3VZTFE2M3V2Q3NIcmQwU0otSllDR00xLVBB?oc=5",
-   "source": "뉴스1",
-   "date": "2026-12-01T08:40:37+09:00",
-   "platforms": [
-    "11번가"
-   ],
-   "feature": false
-  },
-  {
-   "title": "스타벅스, ‘커피 한 잔이 만든 기적’…고객과 함께 나눔의 선순환 확산",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yWl9aYV9mZnluZzRTemVKOXN0SnI0ZWJHU1hYRFdCd0M2REVqRGRvUWVHUmd3YWl1TmR2VVJEYlgzTHRfdWtnM0NjVEVndlg3d2ZhV3luNDk2VGs?oc=5",
-   "source": "위메이크뉴스",
-   "date": "2026-12-01T08:39:07+09:00",
-   "platforms": [
-    "스타벅스"
    ],
    "feature": false
   }
