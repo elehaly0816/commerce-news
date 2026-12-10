@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:25:30.831057+09:00",
+ "updated": "2026-12-11T00:43:31.793880+09:00",
  "platforms": [
   "쿠팡",
   "당근",
@@ -24,6 +24,56 @@
  ],
  "items": [
   {
+   "title": "스타벅스 광화문점, 24년 만에 폐점...\"임대차 계약 만료\"",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUMnpweFAyUEtEM0dkbFpyNFFiRkU4Z2s2NVFTNGhndXh4bl9ObGVYWFJ3ZzNFQU1oY19NdVlQZGc1aF9Pa1Q4WkFndzZkNkxNVTlLeVBoVFN0WngtY1E?oc=5",
+   "source": "YTN",
+   "date": "2026-12-10T23:16:00+09:00",
+   "platforms": [
+    "스타벅스"
+   ],
+   "feature": false
+  },
+  {
+   "title": "[오늘의 유통가] G마켓, 메타 AI 에이전트 ‘뮤즈’ 초기 파트너 참여 外 : 네이버 블로그",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbDgzdmZNWXZxaUpyVGRmQlRSbUZlNjBIN2thSDF2ZHNHQnhDVmg1c3M0Tm5sY1FSX0paRTR1UjRheUs2d05Hc2xDZ2FjUWEzbFhJeVBWZk5PQnZtMnRxalRWSTd5dmNmNGE1Zk41RXNzWDhjMlFKSG9hUjh3RlVVSFlhYjYtMms3QXJ1bDdoaw?oc=5",
+   "source": "Naver Blog",
+   "date": "2026-12-10T22:38:54+09:00",
+   "platforms": [
+    "G마켓"
+   ],
+   "feature": false
+  },
+  {
+   "title": "‘전국 새벽배송’에 1조 쏟는 네이버…쿠팡 ‘로켓’과 정면승부 예고",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JWVhQQ0ZMRDJKakdjZE4zZ2U3NWNITUxRVks4T2pQeE5KQnpqWUN0NGRuZE5UMU5OMzc4MjBKMTRweHVUNHVhajJsbnZiOG5tSmtXaE1GMXZ5RXlRM0todQ?oc=5",
+   "source": "한겨레",
+   "date": "2026-12-10T22:15:00+09:00",
+   "platforms": [
+    "쿠팡"
+   ],
+   "feature": false
+  },
+  {
+   "title": "광화문 스타벅스 24년 만에 문 닫았다…저가 커피 약진",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xWE9JalB6TVRpSG8zSnNTaTBxT001cmU3ZEE3NkFuRjkwLVNObklRQ19kSWdTajI2MVRaUXJySkNkdURDdzZSQ1VDWWxQNHZYRWtlRTRZMFY3WmlGVWZnR3hTT05uaEx6LVHSAWZBVV95cUxQRlVnY29KLWozRDBrdHl0ajFqaEdYdUk3cGNMQWtkUk9vWURBUTdOTjltZk5vNW1sRktiYlhUNFl2WHl0QVlXTE0tUm5aV0tZNFZIOUN3QkZwQlVwTVM5U1pJQkUzTUE?oc=5",
+   "source": "SBS 뉴스",
+   "date": "2026-12-10T21:33:25+09:00",
+   "platforms": [
+    "스타벅스"
+   ],
+   "feature": false
+  },
+  {
+   "title": "현관문 열면 쿠팡과 나란히… 네이버 “서울 전역 새벽배송”",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jV1V1MmJXd3V5WDF4YTZVLU9VZVBNN0VSZnY1S21MbTBoOTlDNTU2UG45RGt5Ymk0UEZFTFZ2NmpRTnRVU2VLcWx5Z19JaHpXTG1DcHJGVEJrUFFub1pR?oc=5",
+   "source": "경향신문",
+   "date": "2026-12-10T20:22:00+09:00",
+   "platforms": [
+    "쿠팡"
+   ],
+   "feature": false
+  },
+  {
    "title": "요기요, 메타 AI 에이전트 ‘뮤즈’와 서비스 연동",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Za2FsOUl1S2ZQYlpMT2JsS0VpWnYtN3Z6YlNZUGZLMjZMaGdQc1pVcXRLc1Bld19idEowalhERlREZWhjbHN3TEdoME95NUdCV3M2cWhsVFFJTF9qb0ZoSlZuakt2SjREZFBsYy0wNGhDVkZhSk9TTjdR?oc=5",
    "source": "로이슈",
@@ -39,7 +89,8 @@
    "source": "동아일보",
    "date": "2026-12-10T18:13:31+09:00",
    "platforms": [
-    "올리브영"
+    "올리브영",
+    "무신사"
    ],
    "feature": false
   },
@@ -84,6 +135,16 @@
    "feature": false
   },
   {
+   "title": "[단독] 무신사 \"올영이 뷰티사업 하지말라 회유\"…올영 \"사실 아냐\"",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02RURZZHpmOUphZ2J2aHdxa2VZRWZNQXJLNVNmR1dkelA5MERwd2tIcThnbEFadUFSdndrb0lwaTNhUGs3b0U1azUxRExINmg3MEhwc21iMXBqQQ?oc=5",
+   "source": "한국경제",
+   "date": "2026-12-10T17:29:02+09:00",
+   "platforms": [
+    "무신사"
+   ],
+   "feature": false
+  },
+  {
    "title": "[K-뷰티 패권경쟁·上] 올리브영 독주 균열낸 무신사···브랜드 확보전 격화",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fU2UwS3Q4NGRhbWI4Sm9mSWNVRlliVld2U283bGZtVWZJekNha1V5c1ZqS0d2Y2FoaENnRHk1azNFaUh0ZXcyclpVSFBLcGJJSkE0d0d2X09YR0d0S3pOekQzU2NfbFotR3dKWDl3b0xSZ9IBdkFVX3lxTE9DWm45dTl3WFZ6R1FuYnVkTEczX1U4c1QxNm9KRnVkT0U4UEF4WHR3cHYySXM3emRVdnZGa0hTVGI3TjF4QlJCMldIRHFKVXJQVmZhbzhSMG1lZXZaTnQtcVZQREpNZGFFSUE2SlZpT2ZZYnQ0U3c?oc=5",
    "source": "시사저널e",
@@ -111,6 +172,16 @@
    "date": "2026-12-10T17:11:26+09:00",
    "platforms": [
     "네이버플러스 스토어"
+   ],
+   "feature": false
+  },
+  {
+   "title": "[오늘의 운세] 12월 11일 금요일 (음력 11월 3일 己未)",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcThvZG01YXFDbDJfNUxpdjFHenlfN0MxZVZqaFNPdlFsOUxtZHQ3djdER2c5VG41RVQ2ellNQ0lSckY2eXdfRXJUQ1U3alRITm9YbmlTYTVYVDB2eXhiX1ZiZ3QycU0zSFZHSDhmMm1NYk8zS2M1NEk4NWhQOXJqQ3RRd25RMEltcHFZaTIwMzA?oc=5",
+   "source": "조선일보",
+   "date": "2026-12-10T17:07:39+09:00",
+   "platforms": [
+    "오늘의집"
    ],
    "feature": false
   },
@@ -145,6 +216,26 @@
    "feature": false
   },
   {
+   "title": "저녁 장보기, 배민에서 롯데슈퍼로",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wSElvUDNWN1BQRXMxdkRObElfMkFNUF9jVXFRaDRnM2lPRmVHSUN6aDlkNXc1OElSTkxTQXpPaG51TzJKY0QtazB5VDNzcWgwSW9peGpVTW9OaEhXUFA4WHFKNGNjMU1OR0ZCbkxTM0R6cWgy?oc=5",
+   "source": "파이낸셜포스트",
+   "date": "2026-12-10T16:57:56+09:00",
+   "platforms": [
+    "배달의민족"
+   ],
+   "feature": false
+  },
+  {
+   "title": "유튜브로 판로 넓히는 G마켓, 토크쇼 만드는 퀸잇…'발견형 쇼핑' 경쟁",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TbGtIdENtS19hWHNlZVZaQXVEVGprN2MxR19qbWI3MnN5THBKODBhWnFtUWhuZ2pqQnV6Q1ZjNzdUb1N1N3FiQ05mMFZaV1ZlOWZSYU1vUktPMnNQenNzLVVCRF9qd0lK?oc=5",
+   "source": "데일리팝",
+   "date": "2026-12-10T16:56:00+09:00",
+   "platforms": [
+    "G마켓"
+   ],
+   "feature": false
+  },
+  {
    "title": "모티프테크놀로지스, AX 프론티어상 수상",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxejlQaTRYVGVLYnlvT2x1ckI4RDB1a1g2Y1B2a2N0WUpHZ1VOaEFLdUNkak9JWU5HWU9EYno0c283by1PcF9jQy1Pbw?oc=5",
    "source": "뉴스1",
@@ -161,6 +252,16 @@
    "date": "2026-12-10T16:41:35+09:00",
    "platforms": [
     "11번가"
+   ],
+   "feature": false
+  },
+  {
+   "title": "\"올리브영 눈치 보느니 다른 데로\"…K뷰티 '탈(脫)올영' 움직임",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1salp1S1lfejUwTjhhcW9TQVVFWTRkWFh0c0djcUVyTVdCbUFkb0xBUzlFNXRsZkx0bDdtWkt5eXF6RWNlUjJuVllxdWhIWjhNdld3OWVvSzRGM0xFbllIMUhxdFhIWGd0U2fSAW9BVV95cUxNUWpXU3lvTjVEOGlXWDFqVFYzU0RwZ3BXa3ZtYkRzQnJQQmF1NUhWUUs0SS1pUnVTZ3Z4QTBCVXpBLVVvU01KVk8taWRIWWE4RWZYSm9PemZ2U3R1TUZYcy10LU1VWG5rLWt0dVVQZzA?oc=5",
+   "source": "머니투데이",
+   "date": "2026-12-10T16:40:00+09:00",
+   "platforms": [
+    "올리브영"
    ],
    "feature": false
   },
@@ -435,6 +536,16 @@
    "date": "2026-12-10T14:50:00+09:00",
    "platforms": [
     "쿠팡"
+   ],
+   "feature": false
+  },
+  {
+   "title": "배민 라이더 300명, 전국 도로 위험요인 9653건 찾아냈다",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5URnA3NGZrS1JndktTV19zWUVrQUdvei1BM05DVzk2b2ZWQVhaWUdHRUN2VnJKNmZvUF9raUlXOGprNEs4dEN0ZXFYMnV3dw?oc=5",
+   "source": "전자신문",
+   "date": "2026-12-10T14:47:50+09:00",
+   "platforms": [
+    "배달의민족"
    ],
    "feature": false
   },
@@ -723,6 +834,17 @@
    "feature": false
   },
   {
+   "title": "G마켓·11번가, 메타 AI 에이전트 뮤즈 커넥터 파트너 참여",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYnVEQ1RRa2hvejhrRlFKeEcxWVJtRHhza0RqVk42T21WUFp0V0I4Vzh0NGk5SUY4SlRIcFE0WHBUTjMtMmF3RlIyUC1yc2RnN3lnaFBuUktfYzg0VjdWSFZXdVozVzVpcmNPSEE5aFFGTXpPUU1mbEhBa1ViUkVLeVBXdUJGUQ?oc=5",
+   "source": "데일리바이트",
+   "date": "2026-12-10T13:50:50+09:00",
+   "platforms": [
+    "11번가",
+    "G마켓"
+   ],
+   "feature": false
+  },
+  {
    "title": "11번가, 메타 AI 에이전트 '뮤즈'에 쇼핑 연동 추진…상품 검색·구매 연결",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlNTB6THphcHZkUExZendvb2FNVUlZbmR0SjhnV0N0MFk3RmN1YXFPbXhIUzdjOHVkYllhaTZwazV2WFVlNHNxZ3BYZFVsS1B0MWttUjBSNVRZUDRr?oc=5",
    "source": "뉴스핌",
@@ -788,7 +910,19 @@
    "source": "전자신문",
    "date": "2026-12-10T13:33:34+09:00",
    "platforms": [
-    "요기요"
+    "요기요",
+    "올리브영",
+    "무신사"
+   ],
+   "feature": false
+  },
+  {
+   "title": "'쿠팡 독주에 제동 걸까?'…네이버, 당일·새벽배송 전국 확대 추진",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zNE9vYW1zcERjdnVBQTd6MkJYZm8tMnBNdWNBTnVMaEVNUmFGYUR4a0UzNVh4MmZnZzRDU0FnQ0o1N2Q1WExNdUlDZ1FUS1JMR0JhSVYzMVRqOENn?oc=5",
+   "source": "티제이비",
+   "date": "2026-12-10T13:30:40+09:00",
+   "platforms": [
+    "쿠팡"
    ],
    "feature": false
   },
@@ -810,6 +944,16 @@
    "platforms": [
     "쿠팡",
     "네이버플러스 스토어"
+   ],
+   "feature": false
+  },
+  {
+   "title": "쿠팡이츠서비스, 배달파트너 겨울철 안전 지원…전국 140곳 쉼터 운영",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LSmlOdDZUdC1FWEszTnZtNGJGdjNoMEtXVDZMU3lOVC0xTXVGa0R6Yk1fSUtuZmNrM2h2R1V1RG5YYVBPTEVmY3FiWVRVNlY0UEFmdldJRXdCb3ZFcXpaOUpNb3ZudlhrUkhjbFNB?oc=5",
+   "source": "이지경제",
+   "date": "2026-12-10T13:22:00+09:00",
+   "platforms": [
+    "쿠팡이츠"
    ],
    "feature": false
   },
@@ -1210,6 +1354,16 @@
    "feature": false
   },
   {
+   "title": "올리브영 \"입점 방해는 일방적 여론몰이…심지어 지분 투자한 토르홉 조차 무신사에 입점\"",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4b3dadDVZNjVsOE5xS2g2REU2c0RhQ3Q2X3dzaGVUOHYzc1RJa3hia0wwa3d5b1hrUmIta1hsSHFyb0w5U0x3Y1NPZ2hvTDktbktWa3FTNjVtbU1xVW9LSUs0a0VqQWM0blQxVnhn?oc=5",
+   "source": "알파경제",
+   "date": "2026-12-10T11:04:29+09:00",
+   "platforms": [
+    "올리브영"
+   ],
+   "feature": false
+  },
+  {
    "title": "당근, 중고차 직거래 안전망 강화…거래 투명성 높인다",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1TQWFDeFlYTEZCZGZEMUc2SDhscDRQVWhZa2dGcko1RWR4UFZwaExaR01NQlB5bV9sbWFfcDNOdHhxWkxUcGM2TE1Rc3FDSWI1TU85cjR1WU5acERXVlBkZlc1SdIBbEFVX3lxTE04TlY2SXg1dTY3TnctaHZXckwtLVVjSnBfcWdlSnRsMlFoejE3RW9qY1F6Y09JbC1Vc0d0NXk4OVpqVXdFamk4VGZUVi1lMENNRE9nQ0lhNTVQb1lJYTZGbmREbnFkUUxhN1lWVQ?oc=5",
    "source": "소셜밸류",
@@ -1226,6 +1380,16 @@
    "date": "2026-12-10T11:01:37+09:00",
    "platforms": [
     "쿠팡"
+   ],
+   "feature": false
+  },
+  {
+   "title": "11번가, 메타 AI 에이전트 ‘뮤즈’와 손잡았다…대화형 쇼핑 환경 구축",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4tLUhWRGJLOVJvU0JTWklJVktmeVF0Wm1qdWtYQWUtSjRCYjBGa09Za0JDUEpZYWhscVd2alZfMWxHM0V1eHNPVXZKeFhLQTJhazdrbFUxTQ?oc=5",
+   "source": "CNET Korea",
+   "date": "2026-12-10T10:59:00+09:00",
+   "platforms": [
+    "11번가"
    ],
    "feature": false
   },
@@ -1400,7 +1564,18 @@
    "source": "위키리크스한국",
    "date": "2026-12-10T10:25:34+09:00",
    "platforms": [
-    "쿠팡이츠"
+    "쿠팡이츠",
+    "배달의민족"
+   ],
+   "feature": false
+  },
+  {
+   "title": "알리 할인코드, 얼마부터 쓸 수 있나? 12월 연말감사대전 쿠폰 14종",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lYkxMV3N2WHJpXzNaVWJxMF84VHI0Zk9SaTFXTHVvUHR2MmZpMzVlc2plYWdKVHN4Y0hNdUF3cHFPUmE3eXlHeWlSRWUtU1R1bmFUYTJ3SVRaQ0pMTHA0aFk3S3h1T21LQU56SUJR?oc=5",
+   "source": "민심뉴스",
+   "date": "2026-12-10T10:25:02+09:00",
+   "platforms": [
+    "AliExpress"
    ],
    "feature": false
   },
@@ -1461,6 +1636,16 @@
    "date": "2026-12-10T10:16:09+09:00",
    "platforms": [
     "G마켓"
+   ],
+   "feature": false
+  },
+  {
+   "title": "[동정] 올리브영 인적자원개발대상 종합대상",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wc0oyOE1zUmlPLWh5S2VfdUhmWE1qeVJNVkdpVVR0RXFLVHZmTGVUMy1FckpSVl9tRXJmQ21MX3RWWUpseWJQQkhSRGZDRzA3NUxNMFVGLWRTeEtGWWhtb0phR1E3T2QxcHk0?oc=5",
+   "source": "주간신문씨엠엔",
+   "date": "2026-12-10T10:13:41+09:00",
+   "platforms": [
+    "올리브영"
    ],
    "feature": false
   },
@@ -1605,6 +1790,16 @@
    "platforms": [
     "11번가",
     "G마켓"
+   ],
+   "feature": false
+  },
+  {
+   "title": "쿠팡 로켓배송에 도전장 낸 네이버…서울 전역 ‘자정 주문’ 잡는다",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02SGlMOU9FYm9DWG5FQ0wtRGNzSmljeE1YMXBQODZUWUhjcTBkNUZZWHY4aFNQb1RJWWxldW9jVEY4NnNqZFRDa0NPcXp2R0NKMVlWNA?oc=5",
+   "source": "이투데이",
+   "date": "2026-12-10T10:00:00+09:00",
+   "platforms": [
+    "쿠팡"
    ],
    "feature": false
   },
@@ -2145,6 +2340,16 @@
    "feature": true
   },
   {
+   "title": "에이블리, 스타일로 생태계를 만들어가다",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwXzBJSXdXc1hOMjJuNHdSWmZfWHZqMkRBS3VOUDlLOGNobWVEcEhSWkRtenFtS1lsV045QkJJUzNWTnBJQTJGQ1B5QmQ4RWcwZGlN?oc=5",
+   "source": "브런치",
+   "date": "2026-12-10T09:00:16+09:00",
+   "platforms": [
+    "에이블리"
+   ],
+   "feature": false
+  },
+  {
    "title": "“쿠팡·컬리 최저가 비교해 식단표까지 뚝딱”⋯ 국내 상륙 메타 ‘뮤즈’ 써보니",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJNUJoUGkzakVNT0ZhSjI1SGdFQ0xDRDFKeGpBNXlMVDNzeXJ6TUNwb3g3Ry05WUtrVE9pNE1aNm5QLTJHeDM1bWJ2d1NEWEt1NkJNemFKeTM?oc=5",
    "source": "국민일보",
@@ -2384,6 +2589,16 @@
    "date": "2026-12-10T06:25:19+09:00",
    "platforms": [
     "컬리"
+   ],
+   "feature": false
+  },
+  {
+   "title": "롯데슈퍼, 배민 입점…전국 150곳서 한 시간 내 배송",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSVk5jSWNEOHJwcVliV050bFJWUTB0WWZJbktfMExIZlZMdElSSWlkZXA1X2FwUzcyRnVUTDlNOEF3dnBoUC1DZndmcw?oc=5",
+   "source": "재경일보",
+   "date": "2026-12-10T06:17:00+09:00",
+   "platforms": [
+    "배달의민족"
    ],
    "feature": false
   },
@@ -2709,6 +2924,16 @@
    "date": "2026-12-09T20:15:00+09:00",
    "platforms": [
     "에이블리"
+   ],
+   "feature": false
+  },
+  {
+   "title": "[인천뉴스 TV] 26년 12월 9일 (수) 오늘의 주요뉴스",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tbUVfQmZxb0w5a0h0OS10d21paUNMaEN2NFJvd2hLVTJZeF9aT2V2V2JxV0pzaHAwRjdJVFpuNjFDbjJRQjN6VEVERVFWWTlkVGVXR2tOeFlkR05LRndhTjFaWHdIN1pCMS1jOUVXaw?oc=5",
+   "source": "인천뉴스",
+   "date": "2026-12-09T20:07:44+09:00",
+   "platforms": [
+    "오늘의집"
    ],
    "feature": false
   },
@@ -3807,6 +4032,16 @@
    "feature": false
   },
   {
+   "title": "알리익스프레스, 과징금 13억1400만원 철퇴…유도중도해지 시 현금 대신 '자사 쿠폰' 환불",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tTllTZDlGWWNZXy1nR0FmRHQ4a3FoalE5d3E0RmoyWlhXMnJiWkRiMlBSTklaQjNQcksyTi1VRkMtX19xVjNTRVpnWlVVcWpJa0pqUkdyTXlvNERjOGdSOU5ObGdGZw?oc=5",
+   "source": "참수리소식",
+   "date": "2026-12-09T16:31:55+09:00",
+   "platforms": [
+    "AliExpress"
+   ],
+   "feature": false
+  },
+  {
    "title": "구자욱 308억 계약에 스타벅스 노조 \"참담한 박탈감과 분노\"",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5Z1p3ME8zOFNmMWZpQUswS21saW4wenBhV3dnU3pldmJsOTlzWkxTc0V0b0ZidnhSR09KdWdueENzNElCT01IaEtwM1JERVplYnVnWA?oc=5",
    "source": "JTBC",
@@ -4164,6 +4399,16 @@
    "platforms": [
     "올리브영",
     "무신사"
+   ],
+   "feature": false
+  },
+  {
+   "title": "컬리, 겨울 간식 수요 증가에 호떡 거래액 168% ‘껑충’…붕어빵은 전년比 77% 증가",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zQ3JuOWNId0RqS3RpYTFRZWtnSmtNTWhIRGk4cjVFczh1ejRIMGt6VkJUb1QwSlVmMEt6TWlqQllsLVFmaGVOVTE4YW9vang2NV9KYS1Xdnh3UVpVTmVTM3pNY9IBbEFVX3lxTE5POENiQWJRUHNxQjdVcUsyejhxdHFzZHc2d1NWWFVTMGdxcVFMWkhsZTY3SVNSV3dGSHUwekhjdVItTjItb2piQy1XMGg1b1l1ZzFTTXpqZ205NS1aa044UGlkcjdHN2dITzYtUA?oc=5",
+   "source": "소셜밸류",
+   "date": "2026-12-09T15:29:45+09:00",
+   "platforms": [
+    "컬리"
    ],
    "feature": false
   },
@@ -5206,6 +5451,16 @@
    "date": "2026-12-09T13:15:24+09:00",
    "platforms": [
     "올리브영"
+   ],
+   "feature": false
+  },
+  {
+   "title": "갈릴레오도 빠진 11번가 ‘그랜드십일절’ AI 광고, 대한민국 디지털 광고 대상 수상",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42ZEZZQzNzenlvenUyb3Izem1tTTJPeURpVEFwaThrbVA4elItY3BtazlWWVVEYndNWG1CWHVYOW5SUHFzak94WWYwdGt6cUFZLUxnSVU2OW9lelJWTVdabjhEQW0?oc=5",
+   "source": "인더뉴스",
+   "date": "2026-12-09T13:14:44+09:00",
+   "platforms": [
+    "11번가"
    ],
    "feature": false
   },
@@ -10483,6 +10738,16 @@
    "feature": false
   },
   {
+   "title": "마켓경기, ‘플래티넘 등급’ 재달성ㆍ ‘우수 온라인 스토어’ 선정 겹경사:시대일보",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YanhzVTRtRHNGX0ZURVdhR3J4RTNfYjgxOGJqVVVJU21uOU9uZnc0aUJRdlVScEdHU09pSFJxRFZoMUVYRW5PUl9rb2ZUcTFVZGhabjBRY1JBT0E5amExXzlRSHhDelHSAWdBVV95cUxNWGp4c1U0bURzRl9GVEVXYUdyeEUzX2I4MThialVVSVNtbjlPbmZ3NGlCUXZVUnBHR1NPaUhScURWaDFFWEVuT1Jfa29mVHExVWRoWm4wUWNSQU9BOWphMV85UUh4Q3pR?oc=5",
+   "source": "시대일보",
+   "date": "2026-12-07T22:30:22+09:00",
+   "platforms": [
+    "네이버플러스 스토어"
+   ],
+   "feature": false
+  },
+  {
    "title": "다이소몰, 고객들의 사랑으로 채운 특별한 1년! ‘2026 다이소몰 연말결산’ 진행",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOQXJDMnU0cUs5Y2duZjh1WnY4Y3haNW9iei1JaUFsSmZZNWZId1FoWjhyLVE0cjhjZnNrYlZPd29wdWtSbGUyUWJNbUQ1MkpLbUhxNjFqbkRUcWRsMndjYllJSV82TE9objlZ?oc=5",
    "source": "마일드경제",
@@ -10933,6 +11198,16 @@
    "date": "2026-12-07T17:00:00+09:00",
    "platforms": [
     "오늘의집"
+   ],
+   "feature": false
+  },
+  {
+   "title": "[배민 미션 보상과 현실①] 1포인트 부족해 보너스 놓쳤다…배달 현장 흔드는 ‘콜락’ 논란",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ONFJFWlhzYWlwcWlxaW15OXowOXFoMmhveWh5SUZHZE52OEYwUFhmdVpENFFoZU9uNkt4b2lscS0xaV9ub0xyYzNsQXZnLURYbHdCXw?oc=5",
+   "source": ":: 위즈경제 ::",
+   "date": "2026-12-07T17:00:00+09:00",
+   "platforms": [
+    "배달의민족"
    ],
    "feature": false
   },
@@ -16877,6 +17152,16 @@
    "date": "2026-12-05T06:00:00+09:00",
    "platforms": [
     "오늘의집"
+   ],
+   "feature": false
+  },
+  {
+   "title": "커피부터 캐시미어 양말까지…한파에 '겨울 쇼핑' 활짝[주말e커머스]",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sWXRnc0g4OWhucEJfVDNRblVKc2tmeVd4clpNMkltYWItVjdIVmJ4UmpSbFVmWk9OS3NFNWd6NldJN3lmODVKdDFjeUk2ZVRjUTd1ZktsOGFLNXJnd1lodNIBeEFVX3lxTE5aZ0J0X202NkFEYlRiUlZEVXZwcjRMQUdvNkNiVnRzbFE3TkhBWGtvZWhxNlpicEtQUGhYN2xYSnlEbkRKUnhXUnBSZm1aeWtDU19KRUJnLWpJaTY4X2xGNmZXQTY4STh3eTVnRkt1VEQ0cmhVNmM1RA?oc=5",
+   "source": "뉴시스",
+   "date": "2026-12-05T06:00:00+09:00",
+   "platforms": [
+    "11번가"
    ],
    "feature": false
   },
@@ -30112,287 +30397,6 @@
    "date": "2026-12-01T17:15:22+09:00",
    "platforms": [
     "스타벅스"
-   ],
-   "feature": false
-  },
-  {
-   "title": "GS리테일, 편의점 신선식품 확대···한우 육회까지 판매 품목 다변화",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16THJoY0U4WWp1dVpsRC1CZmZmUk8zSHhxcUdvVmhBVlRnZGVJNzh6TFM0WHAzdEdLemJidzNWeEM4OXFUQmJrSVZucmZ0dTcxaXJ1Q2E5WlhhLW1FNzFHUUZZdWQzQWRoWTdPU2dn?oc=5",
-   "source": "폴리뉴스 Polinews",
-   "date": "2026-12-01T17:14:52+09:00",
-   "platforms": [
-    "우리동네GS"
-   ],
-   "feature": false
-  },
-  {
-   "title": "배달종사자 이륜차 안전교육 확대… 도로교통공단·쿠팡이츠서비스 민관 협력",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43RWRJRW9BQ1NuSlpLbjJBRTl5UFJzbHdIWTJ3OVE5cHlrTlNlM2xFenJqUVByUzZDLVpxNUNuX3A1NF9nakZveFhaWkM5eVhnUXBPTXhBOHFkRTcxWlRJdGxGR1czOHVlMGlfWjRfZi1OVlNBWkpFOUI5cw?oc=5",
-   "source": "미디어원",
-   "date": "2026-12-01T17:14:13+09:00",
-   "platforms": [
-    "쿠팡이츠"
-   ],
-   "feature": false
-  },
-  {
-   "title": "스타벅스, 고객 참여형 사회공헌 확대…최대 100만잔 나눈다",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtREhBTTFmMEV1a1NrdUUwYTQ3SWNjM09wcXZkS0Z3a0UyOEJQVGtUZ1BwLU9IODRNNmZKRTZNa25mU1pockhCWmJqZnR6bGM0dC1vQVdodHhYdmppZzI1aThuMDhFNDdVTDBuVmxrTlTSAXRBVV95cUxPRkFJS3JEY0gzMzJ6TEV1a0pPVFNYTUtSV21lRVJtRXl1bEQ5MjlVTF80LXZwcGVIWHhjbnMtWFZCcDBoaXJ4VFM1ZklhdTNHNVpzbTdiaFJUNGhCNXk2ajZ1VGRtME1WS1pnWU4yNzJidzZXMg?oc=5",
-   "source": "주간한국",
-   "date": "2026-12-01T17:12:43+09:00",
-   "platforms": [
-    "스타벅스"
-   ],
-   "feature": false
-  },
-  {
-   "title": "무신사, 프로야구 유니폼 시장 진출하나…키움 새 후원사 유력",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fZTRoTnZoZEJzWDN0NnUxaTBjQWFkVHR3WFNUb095bmFTSU0yNlp0Vmx2c0xRenRzNVlEcVY4RG5zWUFuX2w0VFJGczhVVmtsZGx6VThDdFVkeVdTcHZ2c9IBeEFVX3lxTE1XcGdvNzkwVmZJTVhvd2ZXekNLSVBlYlBtQXRrcW1JZ1BWSUFiSlpKbWp6ejBKYkdpUUZxMjU3Vm1Wcms4dUtMRG5jb2o3UVZZRFlBeVQxREhDMXlUcVRwTDBtY3hBbnhScDJ2bXF0YzFKWDZZNWJQeQ?oc=5",
-   "source": "뉴시스",
-   "date": "2026-12-01T17:10:55+09:00",
-   "platforms": [
-    "무신사"
-   ],
-   "feature": false
-  },
-  {
-   "title": "컬리, 25일까지 연말 선물·홈파티 기획전…최대 74% 할인",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WLWxsbXNIeXpEXy1QZ0dYSVJnTUxpNFpZdU5Nc3pEbTBUWEtRUFExQnlUcWZ1c043UkwxaDR6TlBzd20tR0lFSTN4OERpWmRuSFRPWFN3YUhSZjVCMUhNMmdUc29aNWxyZDlNZw?oc=5",
-   "source": "뉴스락",
-   "date": "2026-12-01T17:05:53+09:00",
-   "platforms": [
-    "컬리"
-   ],
-   "feature": false
-  },
-  {
-   "title": "요기요, 구독 멤버십 경쟁력 강화…혜택 더한 ‘요기패스 플러스’ 출시",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHVmtSQnh5elFYT2dCcGRJQzV0VVBHekxicEFBVVNnUUFNbEVDR1dWWEx1WXFuUl9tN0lwNnJ1YkJrY0E2TFpsVkU3UUJEOXRNckZpRExnV0gzbXVhZzdDU0JCb9IBbEFVX3lxTE1LUFk5bS1LM3NydGV0MFV2SS1YNFBtdDFybUxSSklFdkxoUzhjd25Vc2w5Y1pxeklZYWNkTHFzbG5VMnYyMjBKeWJsN2p1NEZWNXU2cmNoalk4SGFSWXM3NEFJYTBRamR6VDBjSw?oc=5",
-   "source": "소셜밸류",
-   "date": "2026-12-01T17:05:13+09:00",
-   "platforms": [
-    "요기요"
-   ],
-   "feature": true
-  },
-  {
-   "title": "배민, 크리스마스 케이크 79종 사전예약…최대 1만3000원 할인",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pU3Y2N3VRWkdGNWtsNndHYmNST2ZGWjZPaHlxcVhNNGNHVmtfNzlHdG1TM3lSaTRjNV80eFl6Q3RaYXNIZmVoMVVEbUxYX0lydVFBNzF1OHdqZw?oc=5",
-   "source": "파이낸셜뉴스",
-   "date": "2026-12-01T17:04:01+09:00",
-   "platforms": [
-    "배달의민족"
-   ],
-   "feature": false
-  },
-  {
-   "title": "쿠팡 물류 자회사, 12월 전국 11곳서 현장 채용 행사",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4tOGNmcVFVV21LTnl0N3hsU2RnM0lBcnU0UnhoUVF3OEtaQndQX1VwR0RxNTBSYnlmX3JsZTRYLXlWb3VRYjNGeXZ4YVZOWkVZZ1o4?oc=5",
-   "source": "شبكة تواصل الإخبارية",
-   "date": "2026-12-01T17:01:01+09:00",
-   "platforms": [
-    "쿠팡"
-   ],
-   "feature": false
-  },
-  {
-   "title": "MSI, G마켓·옥션 '월첫세일'서 게이밍 데스크탑 할인",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tVGp4ZTA2aFEtMThaSTQtMWlhZDh4Wmg3bnhka3JoWmk3RmpXaS10WnluTjFJU2owaU5EOVVzY2hrX090bEFyWG5LMkRKMWl6cTFPV0dNZ3nSAVtBVV95cUxQenNRd0EyX3FULW5nZnRkS0U1SDNMRmlzM3pkV25LaHg0RjdERkxMSi0xRlNGLVN4NktiaFJCcU1mT2h6b3dXaWhNdDRJRi05ajZkYTVpeDVIVmFF?oc=5",
-   "source": "게임메카",
-   "date": "2026-12-01T17:00:36+09:00",
-   "platforms": [
-    "G마켓"
-   ],
-   "feature": false
-  },
-  {
-   "title": "쿠팡, 로켓직구 블랙프라이데이 개막…해외직구 상품 3만개 할인",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE13cFpWaGZ1S3RTVmlZYkdVSUdQYzZmTGpiR0NaYjdrenh3NWlWZmFJN2pLbnZUUHVGZmR0ekh3UzQ4alpVSElzVXJERzhXX0Q3eDJUUHg5UE16azBxMW95ajVpODhTZldnTjQ2ZHlpWXRoZw?oc=5",
-   "source": "인더스트리뉴스",
-   "date": "2026-12-01T17:00:00+09:00",
-   "platforms": [
-    "쿠팡"
-   ],
-   "feature": false
-  },
-  {
-   "title": "쿠팡, 로켓직구 상품군 3만개…해외 직구 시장 공략",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FN3JNMl9qcVdjanpfSzJaSDdFdEcxTUYxZXpUbkprQlVBMmhmVG5ZWGZlZmJkUkZBWkdoWEFJa2hMemRYVnQ1NWVaZXhaSFYzV3oySXVkSzRxb1Zza3h5dG0yN25NLTVFblJN?oc=5",
-   "source": "라이센스뉴스",
-   "date": "2026-12-01T17:00:00+09:00",
-   "platforms": [
-    "AliExpress"
-   ],
-   "feature": false
-  },
-  {
-   "title": "상장 앞둔 무신사, 자회사 정리 속도…기준도 청산",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uTUtZejRIaG1mMlkyTTYzM0FrbmVBMHZjcWxDOXBnWlA2UVRfdGhKam44VDdxaFJVNmFNT210VWlieWxkNkN5dklKVC1BU2hDMno0TW04X3huaDd2Y1pIVjdCSFQ4eFpGbEtuLQ?oc=5",
-   "source": "뉴스락",
-   "date": "2026-12-01T16:59:15+09:00",
-   "platforms": [
-    "무신사"
-   ],
-   "feature": false
-  },
-  {
-   "title": "코스맥스, 압타머·리포좀 결합 신규 전달체 ‘압타좀’ 개발",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHTjBRVDQzeDZwaFpna1B2SWRXeTM1VDJxTUExNS0zS3gxZkcxMG41V08teWxkTWZkVHhxQUUzUnF6UWpsRVhBYU5qc3gzMkg2cm1ObEdwMVNfb1lWamJDNGZ6S3lSQU5kVnkw?oc=5",
-   "source": "주간신문씨엠엔",
-   "date": "2026-12-01T16:58:55+09:00",
-   "platforms": [
-    "에이블리"
-   ],
-   "feature": true
-  },
-  {
-   "title": "오늘의집, ‘선물하기’ 서비스 확대…모음전 상품도 선물 가능",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzZ0xPby1jUVdYdEowLUp3dVRUQ3pyX2xmTTdQd09menJPZWFjcGRrNk5va2w2TEVyNnhfa1Y2YXRoVmExUU82aTA4WG1ZRGctYncw?oc=5",
-   "source": "바이라인네트워크",
-   "date": "2026-12-01T16:57:33+09:00",
-   "platforms": [
-    "오늘의집"
-   ],
-   "feature": false
-  },
-  {
-   "title": "더샘, ‘12월 올영세일’ 참여 최대 43% 할인",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tUzdmeDRLa2t2RUsxdEg0OWxWTlBqZk9GYkxQZlpYM0dOWlQ5a3pjTlFMUmpRQ01iME8zczQ0UGFvbjBhSl9mSmNJWmNfbmo3VEFySjVZaDdmOFl0VUJrUlN6aG84UDNmeS04?oc=5",
-   "source": "주간신문씨엠엔",
-   "date": "2026-12-01T16:57:28+09:00",
-   "platforms": [
-    "에이블리"
-   ],
-   "feature": false
-  },
-  {
-   "title": "안산시, 네이버 스마트스토어 활용 마케팅 교육",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tSEM0WGFMaTRKSmx5WURZR2VUMlExa2FuR0RQMHU0SzNLSURUbXRhYTV5RVZYNlNRa21wQklUbkVJVzBmV215Vzd4QVp2VWFkWHFYUkdkcXIzQ3dYMFNveVYwNVh2MlJJ0gFrQVVfeXFMT3o0YjU1NG9aWnJRSUdHMDhjWmxHLWw1SHZuN0t4ZVpURkVaRXVuUG12M3d3NG83TXNPeFN2Z1pibkZJaENsUlMzOXpiN1RLQjl5TkVoVS1Xdk5jcV93eW9HTEtMY2owdFVKOTQ?oc=5",
-   "source": "서울매일신문",
-   "date": "2026-12-01T16:57:04+09:00",
-   "platforms": [
-    "네이버플러스 스토어"
-   ],
-   "feature": false
-  },
-  {
-   "title": "스타벅스 광화문점, 24년 만에 문 닫는다",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSmN3dEZBSG9fcGYzS0FiQjJzY2ZBSV9oaUViVFA3TFhxUE16ZXRFTjNRNDNaeG5FUFpYWVdRMnh3Rnoza3RRREtnQmktalJsRVdyeFg1YlZmVmt4MXVCeDdpdGdWTmxLLUNpdzhGeXBoTk9BYWtPY2sycl96clI4Uw?oc=5",
-   "source": "이데일리",
-   "date": "2026-12-01T16:56:24+09:00",
-   "platforms": [
-    "스타벅스"
-   ],
-   "feature": false
-  },
-  {
-   "title": "콜마그룹, 전 관계사 동참 ‘2026 콜마 커넥트 위크’",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NNTN2QVR6SFpBei1TUkV3X29ld2Rwd2puSFFVQ2RKYW4tN2Z0bWJOTGlhcHpkRVNOeE9yQ1JPdTk4a2lWU3V2UnpZQklmOTU0WFl0eEJCazJfc3hMTXVHZGVMd3RpOU1vQWI0?oc=5",
-   "source": "주간신문씨엠엔",
-   "date": "2026-12-01T16:55:56+09:00",
-   "platforms": [
-    "에이블리"
-   ],
-   "feature": false
-  },
-  {
-   "title": "[오늘의 유통가] 컬리, 홀리데이마켓 기획전 진행 外 : 네이버 블로그",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORlpkbElfOS1nWURtQTRPd05PNlZ2TEJMc0JiVXFISXgydFBCRzFCRUlvYlQtdF9tY1ZVTTlMUVhnX3pYdHdZYTVzLS1EbHdraWZVRW9kNHlfc0dqcHVXQk9Pdmw3NjhOcDh5aVZpYk5obnBha3d5UW1hSHkySHRiSVh0TDlZb2QwVTlWTFEwZw?oc=5",
-   "source": "Naver Blog",
-   "date": "2026-12-01T16:50:34+09:00",
-   "platforms": [
-    "컬리",
-    "오늘의집"
-   ],
-   "feature": false
-  },
-  {
-   "title": "신동우의 스타벅스코리아, 하반기 들어 실적 회복세 뚜렷",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kWDg5eFVaU2NWM0tIdWhBWGl5S19IUGFTVE1VdkVkekVTS0x2SzFFV3JMS3k3WHpDcFpJSjdTRzZsRS00aUwxN182R2lRczdHdE5JakgxSW55TmVyT0RlZnpfTXdqcnRJcGc?oc=5",
-   "source": "월요신문",
-   "date": "2026-12-01T16:49:01+09:00",
-   "platforms": [
-    "스타벅스"
-   ],
-   "feature": false
-  },
-  {
-   "title": "여주·고양·대구·창원 순회…쿠팡풀필먼트서비스, 12월 채용 페스타",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01SGNTSmthWGpUNDltakdEOE9maEhjNmYyd0JhdjJDYUxtcmkyWGowREZWa3lBSWxwYlQxb0l0Nzk1Q3ZZMmMyaFdFcnpxSmhBeHpQV1pR?oc=5",
-   "source": "지디넷코리아",
-   "date": "2026-12-01T16:46:18+09:00",
-   "platforms": [
-    "쿠팡"
-   ],
-   "feature": false
-  },
-  {
-   "title": "성분 따지고 두피까지 관리…유통가가 주목한 ‘홈 셀프케어’",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mWVFjVnRETUtqMWx2MjhrM3g3MnVYZzFfdUR0RVpSTUVRbkFqeG8yY3NILVhfRUpZcXVKaDFxS2J6ZDN2VGhkYlBzemhxQzJkcE0xUkRJM3V0U0dMTGh1NFZqRnR3YlhXN2lUbA?oc=5",
-   "source": "뉴시안",
-   "date": "2026-12-01T16:43:44+09:00",
-   "platforms": [
-    "에이블리"
-   ],
-   "feature": false
-  },
-  {
-   "title": "11번가, 12월 '월간 십일절' 돌입…패션·뷰티 중심 연말 할인",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9INXFXS2VySk83TUViS0lMUVlVenBwMDJvZXR3Ni1GZ0VORTJOMTJ3aGc1ajBfQWV6SUVWcTVLa3hkeER3MURvQXhxeGNsSmZIZ1N5aEluSWcyUDhNeUp4ZGJGT2RENlZ2d0JEOFNlOERPOU0?oc=5",
-   "source": "스페셜타임스",
-   "date": "2026-12-01T16:38:57+09:00",
-   "platforms": [
-    "11번가"
-   ],
-   "feature": false
-  },
-  {
-   "title": "동국제약, 2026 올리브영 어워즈 트렌드·글로벌 부문 2관왕",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13bU9HbzZYYWRYU3dMeWNUQTVjSU5qdHV2b3VyNDV5ZkhvbUt0cDFDYzYydnhCVVQzNWNNX3VZR0lPNVBDQXd5OUo3MWpmal93NFlzeWtiZmdTcmNiNkJza1ktSl93eTBJYVQ1WTZfNzY5TDA?oc=5",
-   "source": "스페셜타임스",
-   "date": "2026-12-01T16:37:57+09:00",
-   "platforms": [
-    "올리브영"
-   ],
-   "feature": false
-  },
-  {
-   "title": "컴포즈커피, 디즈니코리아 협업 굿즈 세트 배달의민족 할인 행사 열어",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFByVUxhR2F6bktUR3JqM3J4ejl4NXJienkzeXdpNkhhQi16UUNpangtb2ZEZDRMcHVDc0JSOXlfUlRQb0lack9VNFQtdWxVRFpmYzExN2JXNlV6N2lCazB5VWN2emtJZHRaNEQzMTQ5cUo5Z3M?oc=5",
-   "source": "스페셜타임스",
-   "date": "2026-12-01T16:35:41+09:00",
-   "platforms": [
-    "배달의민족"
-   ],
-   "feature": false
-  },
-  {
-   "title": "노르웨이수산물위원회, 셰프 김호윤 노르웨이 연어 명예 홍보대사 위촉",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE51ejN2SGVfdGJIaEVLbFNFRElaVExmOHRJd0FuXzlYLTlLcjg3UEtMRTJNR2tpNEg0Y3R4TkM0TzRfZklrdFRTNHhlaXFrYmdKclVvUmlVRG5NRlZTbjBWWGlGWXFNLVFFUWJJQldsalN6dw?oc=5",
-   "source": "스페셜타임스",
-   "date": "2026-12-01T16:32:10+09:00",
-   "platforms": [
-    "컬리"
-   ],
-   "feature": false
-  },
-  {
-   "title": "자담치킨, 요기요 12월 프로모션… 맵슐랭·치폴레치킨 최대 30% 적립",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nemVZUGYwVnU4RDFOa0hLNEU0Y2xuSUR1WVpTSGU4bW5hbFdRR0otYWxfMTg0X08yZ25zNDVNbElnTlJwWG44RUhLd0pmeDd2NGhKRnF6SVZyNk1FT1RMOGktejZMZnc5?oc=5",
-   "source": "더쎈뉴스",
-   "date": "2026-12-01T16:30:00+09:00",
-   "platforms": [
-    "요기요"
-   ],
-   "feature": false
-  },
-  {
-   "title": "자담치킨, 연말 맞아 요기요 할인 프로모션… 포인트 적립 및 메뉴 할인 혜택 제공",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nSmFDWG9CTVFBUVh2XzZUWVNJd1pOYXRNdVVhLU1wSW5wUk1oaFpvdHo1SE5Lem9VVk5uXzZIQ1d5QUlmUVRtSTJ6VFJOOWhFY2VlWWFxUmJLLUQ1OFZ4eDZueU0?oc=5",
-   "source": "https://www.ppss.kr/",
-   "date": "2026-12-01T16:30:00+09:00",
-   "platforms": [
-    "요기요"
    ],
    "feature": false
   }
