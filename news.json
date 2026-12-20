@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:26:10.023374+09:00",
+ "updated": "2026-12-21T00:49:30.321747+09:00",
  "platforms": [
   "쿠팡",
   "당근",
@@ -23,6 +23,26 @@
   "오늘의집"
  ],
  "items": [
+  {
+   "title": "시애틀 명물 스타벅스 세계 최초 로스터리 자리에 10층 아파트 추진 > 시애틀 뉴스/핫이슈",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1XYWt5em1RdnoycXMzWF94N0RYdjhoYTlrZ2I2RFJOOTVZcjRaODVVUVNDcVdJVy1WdVRpUnlFQ1ZmTG42RlJ4c200QQ?oc=5",
+   "source": "SeattleN",
+   "date": "2026-12-21T00:26:46+09:00",
+   "platforms": [
+    "스타벅스"
+   ],
+   "feature": false
+  },
+  {
+   "title": "[오늘의 운세] 12월 21일 띠별 운세",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KR2NfU2xuVW5SM1c5c1JEWlkyNGRPeTJab2s4TkY2dHBNOTM3clpiMThfWElYeG1hWW9JTUIwRmxGWjlUN3pPaGZPM3M5QlFldURnUkRJOV9BUQ?oc=5",
+   "source": "한국경제",
+   "date": "2026-12-21T00:00:05+09:00",
+   "platforms": [
+    "오늘의집"
+   ],
+   "feature": false
+  },
   {
    "title": "쿠팡 딸기 트레이 무게 15% 줄이고 적재량은 40% 늘려",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1lT2Y1c2t2UGcxbTAteEItc0UyMDJhWWhhYmlaU2dqNWZrYzF6Z1pDY3B3dU9SQXJoR0g2QUlST2VzRVhBblhFQ092VQ?oc=5",
@@ -50,6 +70,16 @@
    "date": "2026-12-20T21:19:59+09:00",
    "platforms": [
     "Temu"
+   ],
+   "feature": false
+  },
+  {
+   "title": "요기요 요기패스 멤버십 라인업 〈자료 위대한상상〉",
+   "link": "https://news.google.com/rss/articles/CBMihwZBVV95cUxNYlJmdTZnSlBESk00andobHJBVDFZQkhLYVlVQjVBQUh0UmJ4VS1WQ1E2Y3BIQk5KSXdpMXoxaF9EQ0t1TzBHRmFyWV9yTVRhVEp6bFRLckIzeTZTTXV4X3pIZ1g3R28yZ3VVLUxSMm1JTU44TnNTZkpFOVp0aU9ZT0phcEZ4WVlVaUFlMkxXNkRsYTlWdkc0NzJQRlRSM0xZYUdreHRBcU9ZdWtIZDEzUjQ2VEh1OEswM3J2aHdhTFM0Q3UzN21YdUZZb3lrYmFGZElqU1RvNmE3M1daRm1Ma1FXWC1yMi1rNUFXNmtQdWxBcTA5XzBYdzB6LWdtRHllM2dVWXBaM2VDSDc0ZkIzYXFzeWRzU3ZiZmpXdjF6aFpkcW9HX3FmMGo1M1hHdGNWU3RWbTdqVTFBbE00OG0xZTA4WWxzVVlxWVJTQVZMellnMW05VVFsMUc0ZzR4QWQxSzdGVzNzeUI2djFCRnRWYllqdXo0aTRGNDIwYXBJSnBJOHNYQUJFSlZUdFBwZ0NsSVFxcW4xcjlFX3FxaFE5QUhRMWNwcTBQTXJFWDdrSGRDV2lsbEhuckswN2tOWXJHdFhGelRtMzhNeUl1QWlLLXgySHU5WDNIQklLeksxV1ZodGoxRzZrOW5IcFFzZmRTS0x1RElNbVlfWi1NZWxoSjRRYTN2ZmMySkhvdUEyLVo5V3AzMkFqMVIwcVBXUS1oejlvdUhncFRSbFYxcUFyYm84amduQlFwa3lXWG9fcjZfaGMtOEk5NE9NZUV5X3dvbGw4RlZYLXo2WUhPc2RfUlpoV0ZpbDU1N2JUUk1LbTlyQWFES25PYU80S2J4NzdRandSR2xzTWlEN2FGeEFfem5vZUZNaTdza3BMUVJzZ0NHY0ZRazE3aHhTb1lKNjNyQ3RRc0hvT0YzLVkyRDA1eE84X3JMTHlFZGpqeDQ5TUd4U2I0Nm5HbkJ5UjNsRGotbndwT3VNdlBDUmxXQ3E2Z1RERzhDRU1Vb3FSbUREeGpMMzNSMkw0?oc=5",
+   "source": "전자신문",
+   "date": "2026-12-20T20:49:42+09:00",
+   "platforms": [
+    "요기요"
    ],
    "feature": false
   },
@@ -224,6 +254,16 @@
    "feature": false
   },
   {
+   "title": "네이버, N배송 새벽·일요배송 확대…FBN 도입",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5HeWhqZ3hnRGdIenoxNVdBNjd4LXFUeHZPT0VXMUxMWjl2cE9CVG9rUFFRRXRvX0tNSmU0UDlweTF1OXF0bzhLbTQ1bF9MTXRvVUE?oc=5",
+   "source": "매일경제 마켓",
+   "date": "2026-12-20T15:53:48+09:00",
+   "platforms": [
+    "네이버플러스 스토어"
+   ],
+   "feature": true
+  },
+  {
    "title": "공급망 ESG부터 배달앱·골목상권까지…‘현장형 동반성장’ 전선 넓힌다",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13WW9lel8yZmdmTk9KeDl1OVNxZFNobzR0OUszZ183TVNmSjRPa1dIN3BFWU5falg3Y1Zicm85N09COHNWMnVHSU0zZ1JFeGlYNkVVbGUzdzZRYnhhTHViNnEtSElQN05DUzJzZGhn?oc=5",
    "source": "아시아투데이",
@@ -310,6 +350,16 @@
    "date": "2026-12-20T15:04:25+09:00",
    "platforms": [
     "쿠팡"
+   ],
+   "feature": false
+  },
+  {
+   "title": "네이버 물류는 왜 ‘배민1’의 길을 가나",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORzBnZDU0TFhOd2tiZDlPbmw1UG1SS0xzcVJXTXZ5eEl2TW0yOWU4eFZ4SUxuUlB4aXpjRVNaSEtXaGJncElvYURsRTRMMzNrRmtwOFdwZWJ6RGVzRlk5YjhjU0ZRTEdfbHVuRDU0OXRpMDgwREJnbTBWTXp4NDNhVGw1aTZWdw?oc=5",
+   "source": "네이버 프리미엄콘텐츠",
+   "date": "2026-12-20T14:54:00+09:00",
+   "platforms": [
+    "배달의민족"
    ],
    "feature": false
   },
@@ -1734,6 +1784,16 @@
    "feature": true
   },
   {
+   "title": "[2026 플랫폼 10대 뉴스] 배민 품으려는 우버…배달시장 주도권 경쟁 격화 By FinancialPost",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zeW5CZzVfdy1lalRXcFVQV0dWemJiNlNqeUhxR2NBVmUxTnVXMGFIeHdZaFR4dDBsRDlZdXR2bTF5OVlILU91N3Q0QjR3Q0hhdG5LZFJUcWpYMTc4SUFOWnE3VU02cE5kX1RPQm12eDc?oc=5",
+   "source": "Investing.com 한국어",
+   "date": "2026-12-19T06:43:00+09:00",
+   "platforms": [
+    "배달의민족"
+   ],
+   "feature": false
+  },
+  {
    "title": "내년부터 초등 1~2학년 예체능 학원비도 연말정산 세액공제, 주말부부 각각 월세 공제 받는다",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UMjVkdUtwa29iRmJDS21vNUUwd0w1TlVkN1FrMWpMY09FY1B2WFlCQW9XcWxwMFFpeFFaUjAyWG5tb091Y21nTUlrVQ?oc=5",
    "source": "분당신문",
@@ -2346,6 +2406,16 @@
    "feature": false
   },
   {
+   "title": "배달서비스 인증제 시행 5년... 안전·상생 문화 확산",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oTWpOOGdmY21IZk5sVnFocXAwX1I2SlFxRWl4NWV6bk5vbnZFRHBBVXlmeWpwTndoNjVhNlluYkIwUEF6UlBaMngyNzdhdFBFTEhyVjVVUVRsckxvUXg1dGFoTHBvT3k0eFEybDZsV093STA?oc=5",
+   "source": "충남일보",
+   "date": "2026-12-18T17:00:00+09:00",
+   "platforms": [
+    "쿠팡이츠"
+   ],
+   "feature": false
+  },
+  {
    "title": "쿠팡, 택배기사 혹한기 건강관리 캠페인 제주까지 확대...쿠팡이츠 ‘장보기·쇼핑’에 노브랜드 합류",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QS1NjeGVEdWlxT1FpSy1LTVZjWDBjazVtUWhEVmM5OGdGTnJqczVfUmx1dUtEWFdhS3owMzUxcFgtZDVmT0c0R25HQ0JhUVQyM0J5UEx5WDQ5OVhjTHpaMUpGOFpjX0U?oc=5",
    "source": "여성소비자신문",
@@ -2552,6 +2622,16 @@
    "date": "2026-12-18T15:58:27+09:00",
    "platforms": [
     "쿠팡"
+   ],
+   "feature": false
+  },
+  {
+   "title": "[2026 VC 수상] 배민·토스 발굴한 김창규 우리벤처 대표, 산업포장 수상",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81RHc1b3dmNDB3WkhCQ2VjY1hWajBsWGhWUDNBQi1WU3VPaTRJX205NTlaeHY0TFdHaXU1UHRtQ2FZVUhKbUtOQTRDWjJDbDNtUWtENUFNZDNIdlY0bjRYY1lvb3FldXpYOTJj?oc=5",
+   "source": "넘버스",
+   "date": "2026-12-18T15:52:58+09:00",
+   "platforms": [
+    "배달의민족"
    ],
    "feature": false
   },
@@ -3219,6 +3299,16 @@
    "feature": false
   },
   {
+   "title": "아누아, 글로벌 아마존 블랙프라이데이 매출 고성장",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GTkg4aHcySkJ0ZFNYZ2pTdm9BR3ZEZTdTV1lrd2JwbFB1TmhRNHlScEl5ZHZ4Z1BmWjhrUVlsTHpfM0RzcXQ2X2ZPWUxFSHpRajdjQ3hKZGdqS19EUHA2TnZ3QUllb0E2MWxz?oc=5",
+   "source": "주간신문씨엠엔",
+   "date": "2026-12-18T11:49:13+09:00",
+   "platforms": [
+    "에이블리"
+   ],
+   "feature": false
+  },
+  {
    "title": "쿠팡, 크리스마스 맞아 장난감 1만5천여개 특가 판매",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYTGdpa1RXakZ5SjJCTmtIa2FhN1ZQa1FiaFNPUS1ubldUMjJhOEh4bWREUUJucWQ3YmFRRzVWekFHc01GVHB2Tms4YWtZclVOOEsxX1hHb0NUaWPSAWBBVV95cUxPUVRUaXE5U2VXR2RWZGpnZTZQMzNFdWFuMkIwd1QydnhacWNYcTBZU0c2NnRxNGgyQTYxR3g5aHJZWWI0Z2ItTm5LUW4yMFBLOEJET2hEOXZlRGJNS015TkQ?oc=5",
    "source": "연합뉴스",
@@ -3297,6 +3387,16 @@
     "쿠팡"
    ],
    "feature": false
+  },
+  {
+   "title": "내가 배달한 음식값은 얼마? 배민커넥트 연말결산서 주문액·라이더 유형 공개",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Val9Ed2dERGg2ZUZIYWRyV0l3LVZ3YUdiVmt4d3BTNVlfVmhEWXFMU2MxWmxpWEV6TDFyR1pIQ0xSMmY3cTlMeUZ4Q1RCaHI2WVVETzh3OXJRcFcxellmUnJOTDRCU3F4VXBZUA?oc=5",
+   "source": "뉴스탭",
+   "date": "2026-12-18T11:17:23+09:00",
+   "platforms": [
+    "배달의민족"
+   ],
+   "feature": true
   },
   {
    "title": "[현장] \"30~40대 등 다 모였다\" 그 이유는?…컬리푸드페스타 가보니",
@@ -4410,6 +4510,16 @@
    "date": "2026-12-18T06:00:00+09:00",
    "platforms": [
     "컬리"
+   ],
+   "feature": false
+  },
+  {
+   "title": "美 뉴욕시 ‘배송보호법’ 통과 임박… 쿠팡·배민·CJ대한통운 韓 물류·유통업계 ‘초긴장’",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsb3k1OEN5dTZyX0hPYkdhNlRVOEdBZkQ0STgtcmRaZVU2RmpEUVVRUHd1V1M5QWJVTVVwVEJ1VkhhQU1uX0xjZEtmeXVSblFXTFh2b002U3lVQ1MyazJEVFRGb0xiMEpp?oc=5",
+   "source": "공정뉴스",
+   "date": "2026-12-18T05:50:58+09:00",
+   "platforms": [
+    "배달의민족"
    ],
    "feature": false
   },
@@ -7007,6 +7117,16 @@
    "feature": false
   },
   {
+   "title": "청담르엘 \"배달 갈등, 플랫폼도 책임져라\"…배민·쿠팡에 중재 요청",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PeGhxenMtWHNjcUpnZ3lqWHN6YWdBN2dab255RUpPdnlRdDZpLXhueVR2TXpFOWlOczlIS3ptR1ZsQmJicjF1OUNkT2lCb2hKZjdoR05PWlFTTmpNdVBBdzl5R3hFYy0wV2NRVEktZlRFWHIw?oc=5",
+   "source": "조세일보",
+   "date": "2026-12-17T11:15:21+09:00",
+   "platforms": [
+    "배달의민족"
+   ],
+   "feature": false
+  },
+  {
    "title": "요기요, 카카오 AI ‘카나나’와 협력…카톡서 포장 주문한다",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWW4wZFdjQzZEblE5SHhMN1pOaXlkUXM0S3FyM04wYmNmSnQ1emJRcWVUYzcyZzUyMVV4ZmFGTlRUVFo5YmpkdGxZRjJfdWNnaG9vZWJMUFRZZWR3cWJ4X0JVeGJZd1FFQUtWbEEydWpxSmRXOHRIWHBqMk5ldnhCNA?oc=5",
    "source": "이데일리",
@@ -9112,6 +9232,16 @@
    "feature": false
   },
   {
+   "title": "우아한형제들, 내년 1월 '배민'으로 사명 변경…자회사는 '배민커넥트'",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53NWUyTlV1YjduZzdIaEFScENaX21TVWFCQng3eURTZXF6d0NEVFlCdHBEdzJ2UnlTellXOW1FTXpUN1Z5bDlja0Fkak5vYVlvSkhJRVh1TkIzWmtNdmxTYzk3LUdzcjdNQnln?oc=5",
+   "source": "퍼블릭뉴스통신",
+   "date": "2026-12-16T19:22:47+09:00",
+   "platforms": [
+    "배달의민족"
+   ],
+   "feature": false
+  },
+  {
    "title": "'오토바이 출입금지 고수' 청담동 아파트, 배민·쿠팡에 공문",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRTVaazNhZVQteE9nUi1CdVdnNHYzaDY0Wkp3YkZ4eGJjSy1WZjJxdXd3STFyU0pGZ21VN01NaUw3VktodnBselJsckg2cVJPZUlVei1oenRKckVNVWY0SENqR3h0QWs1a2RiVkhsUThzV3A2bHAyeWZZLVlYdE9wMA?oc=5",
    "source": "이데일리",
@@ -9149,6 +9279,16 @@
    "platforms": [
     "올리브영",
     "무신사"
+   ],
+   "feature": false
+  },
+  {
+   "title": "강남 아파트, 배민·쿠팡에 공문…\"집회로 입주민 피해\"",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TazEzZFpXYklBeUxTdWJsOTZvSGwtWXVIVHNTcDlGdU5Oay00YnpUbnBqOTBGYzVIVTU1TVotTDhkZlVpM2UzczFoVVhqV1FRYUVTeFg4TGdERm9xWF9mZg?oc=5",
+   "source": "아시아경제",
+   "date": "2026-12-16T18:58:31+09:00",
+   "platforms": [
+    "배달의민족"
    ],
    "feature": false
   },
@@ -10123,6 +10263,16 @@
    "date": "2026-12-16T16:19:22+09:00",
    "platforms": [
     "다이소몰"
+   ],
+   "feature": false
+  },
+  {
+   "title": "우아한형제들, 사명 '배민'으로 교체…자회사는 '배민커넥트'",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vZ1JWdmpFLUZZeThCNG5USUh4TmVKOGlhYWJoSWJ1UGhNeXpnZ1RnRVVqSVNaa2ltVFZRX0Jzb1lzdnlYRkU4c3hTSmZicEZ3MDZiRmVMSDVoalNrbVFrUXA2OHNkcERTdFHSAW5BVV95cUxPSDRxOXVFRVM3NlBPQVFCZGp6azMtMUFzOVZGZFZPYXVHLUVDZ0lJX2QxU2JyRVF0TE9NQnJiTFNpUE5lUTZKN05ST0RZMFVzRnI5dUlmdlRXUWt6VkVkLWFmTWpIc1cxVlo0OVNWUQ?oc=5",
+   "source": "뉴스드림",
+   "date": "2026-12-16T16:19:14+09:00",
+   "platforms": [
+    "배달의민족"
    ],
    "feature": false
   },
@@ -12353,6 +12503,16 @@
    "date": "2026-12-16T00:00:00+09:00",
    "platforms": [
     "오늘의집"
+   ],
+   "feature": false
+  },
+  {
+   "title": "어센틱브랜즈그룹, 내년 상반기 IPO 추진",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TdTRGRUFPSG5kcFVxLVZWSDZzcVZ0ZXI5ZkRoSzVPc0o3WEVSRUNKcUJqdkxaV3hSNlMtNV82NkJOcTlvaGxUbUJZQ1lQY0dULTY4cFlyUWttdkVEZzgxdHRGb3pHX28?oc=5",
+   "source": "어패럴뉴스",
+   "date": "2026-12-16T00:00:00+09:00",
+   "platforms": [
+    "에이블리"
    ],
    "feature": false
   },
@@ -30150,167 +30310,6 @@
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VdFdmdDFnX2xnVTBUTHZxaERZVmFlTmxPa2RMSXBLdlNDdDU1aFpCM01RWXZ5RkJKd29xNFNVMmRqXzJ6VldlQmZuck8wVk0wT3REbQ?oc=5",
    "source": "JTBC",
    "date": "2026-12-09T16:57:00+09:00",
-   "platforms": [
-    "AliExpress"
-   ],
-   "feature": false
-  },
-  {
-   "title": "내 스탬프 맘대로 소멸시킨 컴포즈커피, 과징금 13억",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BakplT0NZa1Nzb2pnVVNEamFxOE1nTHBkYlpZVVp5amd5LS03R1VJWEpqSFpESDNpSXFFWEhaMXRnaFZXZFlCR0VlM3Awc3Q2V0NiUjV3OU9SRzh4Z1BJ?oc=5",
-   "source": "뉴스1",
-   "date": "2026-12-09T16:54:25+09:00",
-   "platforms": [
-    "AliExpress"
-   ],
-   "feature": false
-  },
-  {
-   "title": "방미통위, 中 알리·컴포즈커피에 13억 원대 과징금",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFByT3EybEd0ZDF3T3R3Mzl4WVNCcE15ckR4d3BoazN6NXhDX0hsQ1NMR183WTY3TjAzVVoxbUpnejE1Ty1vUkxLbWZ0UUxzYTBlSXl1Vw?oc=5",
-   "source": "이투데이",
-   "date": "2026-12-09T16:53:00+09:00",
-   "platforms": [
-    "AliExpress"
-   ],
-   "feature": false
-  },
-  {
-   "title": "쿠팡, 납품가·광고 계약 분리… 정산 주기도 35일로 단축한다",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaVkFjUEpiZGJaQVdwOGxyLVpEb0lhYXh5Sm52aFZkcTFtUzFQTUlQNnppVUVtYUxfWDB1NWt5b1RSR0szajQzbFdPTHpxRms2R1FuZktodnhRdFRuRW5yOHZxTGlvYnBUaWc?oc=5",
-   "source": "천지일보",
-   "date": "2026-12-09T16:51:30+09:00",
-   "platforms": [
-    "쿠팡"
-   ],
-   "feature": false
-  },
-  {
-   "title": "요기요, 동반성장위원회와 맞손…입점업체 경영 지원 강화",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94Y29VSUZMenVKVVJKZkZ2b21odHBOMGczNld2dlpHUDR5MnJqbjNsM1dpLW9TOF9mVk1JenhraWplenBMMkVIT0JrV2lkWWpDTkhWV29CRkpkNXlqeHd5bmpySmU?oc=5",
-   "source": "디지털데일리",
-   "date": "2026-12-09T16:50:33+09:00",
-   "platforms": [
-    "요기요"
-   ],
-   "feature": false
-  },
-  {
-   "title": "공공배달앱에 1240억원 쏟는 정부…배민·쿠팡이츠 ′아성′ 넘어 경쟁력 갖출까",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5PNkVWSVVFM1FFejZFOEFxZVNOcG9YeVRDdmcyVnlYYzRHTjB0S0l4WENFczE5MUpkdUl0V3hSQVY1dk5ZdzgwWjR5dW01bmRjUVhiei12R3dKNmZFai1WYWxkMNIBbEFVX3lxTE5fNjFyZjNxRGhiVFg0aDFZd25HYnFlT2RWd0RTZVhmb05JV0o5U1AzZTlJNWM4ZnVnRW9sZDJJRjZHOFpfaUdFX3NBcFV4cnREZkd2aU9yN0xuTlk1MFFLeFdSMER6LThwUmJFTg?oc=5",
-   "source": "소셜밸류",
-   "date": "2026-12-09T16:50:18+09:00",
-   "platforms": [
-    "쿠팡이츠"
-   ],
-   "feature": false
-  },
-  {
-   "title": "스타벅스 노조 \"구자욱 계약에 308억? 참담한 박탈감·분노\"",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04dWJqR0l5T1F3TUp3RlpDNHFrY1JxNFNZUmVXczVTLXJRN1VaQU9FNDBPSmhCbGxzencyT21QMVhTLVpGVnNPcUdJLW1fMDZDSF96NjVLUlZYdVllWWJNZDJqM3lxQ2VGam5ONC1yQWl3RW5GUGc?oc=5",
-   "source": "YTN",
-   "date": "2026-12-09T16:50:00+09:00",
-   "platforms": [
-    "스타벅스"
-   ],
-   "feature": false
-  },
-  {
-   "title": "무신사 vs 올리브영, '입점 방해 의혹' 두고 공방…갈등 심화",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RSjFkdEc2XzRJYzFoVXJtX3dhNXJTMGlHcXZ2cjdRR1gwZFlfU2NDRllfb080Vng1UXhHM0tYMlIzVHNmUDFIQnNvNUtsSllLc2JoeHB0VEhiV1Z0Zm5zU2J1M0dHdjdX?oc=5",
-   "source": "FETV",
-   "date": "2026-12-09T16:49:58+09:00",
-   "platforms": [
-    "무신사",
-    "올리브영"
-   ],
-   "feature": false
-  },
-  {
-   "title": "쿠팡, 경북도와 문화복지 사각지대 해소 '맞손'···뮤지컬·영화 관람 지원",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nTjVMUXBqbkRUZXBETFQ4THNNQUtXLUFBa0tQdkp3NzFtOGZUOHpZSGtkR2ViYUxBZXBrdjdDb1JBQk1CMEh0Q1VBekdRdw?oc=5",
-   "source": "전자신문",
-   "date": "2026-12-09T16:48:52+09:00",
-   "platforms": [
-    "쿠팡"
-   ],
-   "feature": false
-  },
-  {
-   "title": "배민, 방학 중 돌봄 공백 덜어준다…아동 500명에 1만6천끼 지원",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfYXRwWnhYWGM0Qjd6c1h5d05QSUpodHA5dDB4SWVMalJuUmg0X1FOTkQ4UVlDd2lnYzEwam1Ba3ZvME1rVldwUWpqd1BSVGFmQk1JYWN2OEZ2U24xa3FRdVNvVi1UcGFCRWstT2ZyZjVxelFr?oc=5",
-   "source": "파이낸셜포스트",
-   "date": "2026-12-09T16:48:06+09:00",
-   "platforms": [
-    "배달의민족"
-   ],
-   "feature": false
-  },
-  {
-   "title": "알리익스프레스 과징금 13억···\"무료체험 미끼로 유료 결제 유도\"",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mOV9hRXlvQnVaRkdkalJMb2hSMlcwYmJ6UGx3Q3RTMGUxVkVuaGFWYkdyTHFLM0trM25mVnVmdFlhNlVoQmhyMERraV9MNnZoWWpYTzRhcExyUWJSdmIyeENjYWRqaVd4RklIMS13?oc=5",
-   "source": "더리포트",
-   "date": "2026-12-09T16:48:06+09:00",
-   "platforms": [
-    "AliExpress"
-   ],
-   "feature": false
-  },
-  {
-   "title": "방미통위, 알리익스프레스·컴포즈커피에 과징금 26억원",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HWWFjSnhOMzg3cTdVQWJ4eVhoMjdnQV82WEhwakV1c2RCQmtuODJ2ekZZLTlYaFR6LWVISjgtckxCSTJrb2dUWkVlUy16X08wQTVkRmtB?oc=5",
-   "source": "지디넷코리아",
-   "date": "2026-12-09T16:47:47+09:00",
-   "platforms": [
-    "AliExpress"
-   ],
-   "feature": false
-  },
-  {
-   "title": "쿠팡, 인천 물류센터 화재 피해 지역에 6억원 지원",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92QnZSZHVza1hOMldaNmtnWmkxWENyV3M5WXIzaG5YVHo5Q3lweTJpMDZLVWY4ci1ERDZHcVF5bVBQdW42NFBYVVdPZ2hLTkdjWkE5MUxWanVfNFduT040bHJXTTg?oc=5",
-   "source": "서울경제TV",
-   "date": "2026-12-09T16:45:10+09:00",
-   "platforms": [
-    "쿠팡"
-   ],
-   "feature": false
-  },
-  {
-   "title": "쿠폰 받기 눌렀더니 결제…알리·컴포즈에 26억 과징금",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MUkFBV0tLVUtqU1J4TldqY3diOFNqS2w1Qklaa0xlR3ByUUtzcFBoU3pRMThtWHRnQkhwdm1mdFY1TlZhdGF4QllOUUd1NWVrVGQw?oc=5",
-   "source": "유스연합",
-   "date": "2026-12-09T16:43:57+09:00",
-   "platforms": [
-    "AliExpress"
-   ],
-   "feature": false
-  },
-  {
-   "title": "동반위, 요기요와 '배달플랫폼 상생협력 생태계 조성' 업무협약",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43clptWHRjc2RoVENLaHNQTXZ3dUxnNDlzWGUtOE5xSG5feFZ0ajRNM2twejhmaWUyejM4aF9sV1RHV29xUWhBdUlsZklZLXcweWxBVWV5RlZWdnN6WEtveQ?oc=5",
-   "source": "아시아경제",
-   "date": "2026-12-09T16:43:14+09:00",
-   "platforms": [
-    "요기요"
-   ],
-   "feature": false
-  },
-  {
-   "title": "요기요, 동반성장위원회와 배달 플랫폼 상생협력 추진",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wZm0tM19DRWxkVFFrb2JFLXRzRGVOSzdVSjBQYjdtblhLWDhobnN3UTdKMGg0RG0tUTFtVDNZUXE0LUJsY2o3VEJ2OHVTMjFSd0HSAVNBVV95cUxOSS0wOEk5WjlnX0JnNkFjdWhaeTg1cEtFcW1vVTZ2NXoxOFE2SmphMW5iZFRIamw1VmpIOU5WV2ltaGQ5TGRhcWhoRG10dm1HNVI2WQ?oc=5",
-   "source": "서울경제",
-   "date": "2026-12-09T16:42:47+09:00",
-   "platforms": [
-    "요기요"
-   ],
-   "feature": false
-  },
-  {
-   "title": "알리익스프레스 ‘눈속임 멤버십’ 적발…과징금 13억원 철퇴",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE54a2dKMHJ6azVDNDczeHh2U0N1eG9yM2NBeURsUjFFYWdCVVYwckVsQzBoZnc0NllCRG1tRFdYODNMcG5FQTFoRlhQbnp3Zw?oc=5",
-   "source": "매일경제",
-   "date": "2026-12-09T16:42:33+09:00",
    "platforms": [
     "AliExpress"
    ],
