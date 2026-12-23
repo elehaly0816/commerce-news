@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T00:34:35.827882+09:00",
+ "updated": "2026-12-24T00:57:45.030425+09:00",
  "platforms": [
   "쿠팡",
   "당근",
@@ -92,6 +92,16 @@
     "에이블리"
    ],
    "feature": true
+  },
+  {
+   "title": "공정위, 쿠팡 '조사방해' 제재 착수…자료 열람 거부·제출 지연",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93OVVudmZKODZISzdaUjJOd3hOVWZyWkk5MS1XMU5qcWZHTTJLRWVvZHNuakUtclhyNzdmZ082LVFHbGVFczZQaTJGT2FjYlU4QlF5VEJzOEQ1WmI5bHFWZWRkMWR3NHlyekE?oc=5",
+   "source": "SBS 뉴스",
+   "date": "2026-12-23T22:47:32+09:00",
+   "platforms": [
+    "쿠팡"
+   ],
+   "feature": false
   },
   {
    "title": "메모파리, 협업 향수 시향 행사…누그레이, 에이블리 단독 선론칭",
@@ -1731,6 +1741,16 @@
    "feature": false
   },
   {
+   "title": "배달 노동자들 “스타벅스 배달 안 한다”…불매 선언",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zOC1jM0l2ZW1YY1BSRXFNaTBpZGFOWkNuSmxBV19LWEpkWnFMSndDeUtLaU4wMV90VUZQQk5UVEpkbjNxeVMwYUE2WnBqWlpOLUVlbTJiUkJzNVlJekJmcm5RR0F5X0Nrc3hKNU05V0hvMDQ?oc=5",
+   "source": "KBS 뉴스",
+   "date": "2026-12-23T08:37:37+09:00",
+   "platforms": [
+    "스타벅스"
+   ],
+   "feature": false
+  },
+  {
    "title": "스타벅스, 상생기금 활용 경동·광장시장 노후시설 개선",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QS0hrUksxNXpZcUdJVG41cTBSc1d5clFiZnE2NWNtNTFKUFJmVUsyZEZqc0JEODhZblFqYXVUT0xqTVllTUlhSkFOaU1OWkFkUWdvN0NkZGRVT05wNGs3bGFnaGtjdGp4SHF5UU9B?oc=5",
    "source": "뉴스후플러스",
@@ -2276,6 +2296,16 @@
    "feature": false
   },
   {
+   "title": "G마켓, 거래액 반등에도 수익성 고민···'G마켓배송' 승부수",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Zc3hLVGotbF9DaHlQa1d1TTRwZGhDMVZkMWkzMDdTR2FhMlF2TUhpMEE3SmFHeE9RQmtad2JkNWRyNnYwdjRaamZ5Vk4zSUU3M3pNR2l3TmhUbU43RjZKN1h2ZXo3SDTSAWtBVV95cUxPcDVqa3ZaRGdGWkt6Ul91UGdOa1U2cnpuWEFwRFI5WlAxbkc0QmlzYWY2eXpCTmw3WHVJanBUZ2FPM2tOLXhTZHBMTDlGWF9ZalkyZjNYV0NQYlpPR29CZkFuWC1KdFA2MXBPZw?oc=5",
+   "source": "현대경제신문",
+   "date": "2026-12-22T18:42:08+09:00",
+   "platforms": [
+    "G마켓"
+   ],
+   "feature": false
+  },
+  {
    "title": "\"화가 날 정도예요\"…미국서 40억 쓴 쿠팡에 한국 급기야",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EdEFGeWNXVWhQWVVINHFHOHo2ck9BTkRhSmpHbVB3TTE4bFluLUxfTFAzUGFmSHhuZ2wycGxTVERldTdwU0hXOUluUC1PQkxQN2pOXy1EdW82Zw?oc=5",
    "source": "한국경제",
@@ -2675,6 +2705,16 @@
    "date": "2026-12-22T15:39:41+09:00",
    "platforms": [
     "쿠팡"
+   ],
+   "feature": false
+  },
+  {
+   "title": "배민 장보기·쇼핑, 디자이너 SPA ‘제너럴아이디어’ 입점…수도권 5곳 즉시 배달",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJTFJZcS1uQWRmdExnTDlENEhGNWdRcjY2QVhzQUxPSGF6MTNEakotNmRjaEhFRmlLN0hVU2J0c1ExMW14RHN2VGdUMVhaeTByWHlaNno4ckpfUk9ScnpLVGMxcEdEdw?oc=5",
+   "source": "열린뉴스통신",
+   "date": "2026-12-22T15:27:50+09:00",
+   "platforms": [
+    "배달의민족"
    ],
    "feature": false
   },
@@ -30197,46 +30237,6 @@
    "date": "2026-12-14T07:52:53+09:00",
    "platforms": [
     "스타벅스"
-   ],
-   "feature": false
-  },
-  {
-   "title": "G마켓, 티빙서 실시간 쇼핑 방송… OTT 연계해 고객 접점 넓힌다",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXMVdkaUhqdHhJQUEwSk15VHR5OE1BS2lTZ3hScUU4Zk9CMGpLRTFyZTRLOWVONF9FZkVBbG5BY3M3bjBoaERYMW1WbVVNZmw4QzhIVmFIWjFPQQ?oc=5",
-   "source": "브릿지경제",
-   "date": "2026-12-14T07:50:00+09:00",
-   "platforms": [
-    "G마켓"
-   ],
-   "feature": false
-  },
-  {
-   "title": "스타벅스 자주 가는 사람은 꼭 확인하세요…음료 20% 할인에 네이버페이 20% 적립까지 시작됐다",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQczNqMGptWWhXUWhrOEQwMEpzcmpMMEg4bzRKSWtheVBUeFlrVjB1OWhYZ2VtMDlzTTVCVng0UEgwNGhQaXgyYXpHd1o4QUtvTk9tR3NXT01RNlpULXQzTmlnZ2RkeFRRa1dfYzRfNndkMTlZdlBVN0pBb2hXMHNaamRYMjB1dThIbUFn?oc=5",
-   "source": "네이버 프리미엄콘텐츠",
-   "date": "2026-12-14T07:30:00+09:00",
-   "platforms": [
-    "스타벅스"
-   ],
-   "feature": false
-  },
-  {
-   "title": "신인감독 김연경2, 부산 팝업 개최",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5melpJdVc1TWdNTjk1MVk1QnZhaFZLUEtUUVZJdlNVeV9UczBtckNZaWpneXY3QUU0VjFndDA1cUFlbXRSdjZpZk1aY3Z0alh5SWlnanh4T1ZfV3NHMjZwVnhrV1Q?oc=5",
-   "source": "bnt뉴스",
-   "date": "2026-12-14T07:23:06+09:00",
-   "platforms": [
-    "오늘의집"
-   ],
-   "feature": false
-  },
-  {
-   "title": "G마켓, 티빙과 라이브커머스 제휴로 쇼핑 접점 확대",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4ya2JWUi0yR2FKXzRBMVFYc1g1c1ZzRHc2RkVlYzF0a29xUVRjRVFCQklPbjlPUTdhRHNlbmdpQ3hyc1FiTDJubHdaWVJldzZvMGtaTU1jNUZQREdMeW4xVC1hZ1N2X3RZQ01sVUln?oc=5",
-   "source": "뉴스후플러스",
-   "date": "2026-12-14T07:20:14+09:00",
-   "platforms": [
-    "G마켓"
    ],
    "feature": false
   }
